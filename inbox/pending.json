@@ -1,1 +1,1203 @@
-[]
+[
+ {
+  "pmid": "43166820",
+  "title": "N70 Suppression with Maintained N20 Detectability During Propofol Anaesthesia in Neurologically Intact Surgical Probands: Implications for SSEP-Based Neuroprognostication.",
+  "abstract": "AIM: Somatosensory evoked potentials (SSEPs) are incorporated into multimodal neurological prognostication after cardiac arrest. The short-latency N20 response is well established, while later cortical components such as N70 may provide complementary information. However, their susceptibility to anaesthetic and sedative agents represents an important potential confounder. We evaluated N20 and N70 responses in neurologically intact surgical probands before and during propofol anaesthesia.\nMETHODS: Bilateral median-nerve SSEPs were recorded in 11 neurologically intact participants before and during propofol anaesthesia. N20 and N70 amplitudes and latencies were measured from reproducible averaged waveforms. For participant-level paired analyses, right- and left-sided measurements were averaged, and pre- and post-propofol values were compared using the Wilcoxon signed-rank test. An N70 response that was unidentifiable during propofol anaesthesia was classified as suppressed, and no numerical latency was assigned.\nRESULTS: N20 and N70 responses were identifiable at baseline in all participants. During propofol anaesthesia, N20 remained identifiable in all probands; quantitative changes in N20 amplitude, duration and latency did not reach statistical significance. In contrast, N70 became unrecordable bilaterally in 10 of 11 probands and was markedly attenuated in the remaining proband.\nCONCLUSIONS: Transition from the awake state to propofol anaesthesia was associated with marked suppression of N70, whereas N20 remained identifiable in all probands. These findings suggest that anaesthetic state may confound the interpretation of middle-latency SSEPs during neurological prognostication.",
+  "authors": [
+   "Tello-Valdés A",
+   "Rodríguez-Rodríguez P",
+   "Sánchez-Sánchez J",
+   "Castillo IA",
+   "Gerez-Malo M"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 10",
+  "doi": "10.1016/j.resuscitation.2026.111428",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43166819",
+  "title": "Elapsed time alone achieves event-level discrimination similar to a published ROSC prediction model, but not cycle-level discrimination.",
+  "abstract": "",
+  "authors": [
+   "Kumar R",
+   "Bansal U"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 10",
+  "doi": "10.1016/j.resuscitation.2026.111425",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43169088",
+  "title": "Reversible S-Shaped Tracheal Deformation Caused by a Giant Hiatal Hernia.",
+  "abstract": "",
+  "authors": [
+   "Chan M",
+   "Ono Y",
+   "Takata N",
+   "Moriyama N"
+  ],
+  "journal": "Acute Med Surg",
+  "journal_full": "Acute medicine & surgery",
+  "pubdate": "2026",
+  "doi": "10.1002/ams2.70188",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43160292",
+  "title": "Reply to: \"Elapsed time alone achieves event-level discrimination similar to a published ROSC prediction model, but not cycle-level discrimination\".",
+  "abstract": "",
+  "authors": [
+   "Huang CH",
+   "Wang C",
+   "Sung CW"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 09",
+  "doi": "10.1016/j.resuscitation.2026.111427",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43160291",
+  "title": "Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan.",
+  "abstract": "BACKGROUND: In-hospital cardiac arrest (IHCA) is associated with high mortality, and survival reportedly varies according to the IHCA location, partly because of varying nurse-to-patient ratios and monitoring capabilities. Focusing on the high-dependency unit (HDU), an intermediate unit between the operating room and general ward, we investigated whether a stepwise relationship exists between the treatment intensity at the IHCA location and survival.\nMETHODS: This retrospective cohort study used the Japanese Intensive care PAtient Database (April 2015-March 2024). Adults emergently admitted to intensive care units (ICUs) after cardiac arrest in general wards, HDUs, or operating rooms were included. The primary outcome was survival to hospital discharge, compared across pre-ICU locations by using generalized estimating equations with adjustment for patient and hospital characteristics and accounting for within-hospital clustering.\nRESULTS: Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms. The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1). After adjustment, this stepwise pattern persisted in the point estimates, with adjusted odds ratios of 1.18 (0.89-1.56) for HDUs and 1.60 (1.37-1.88) for operating rooms compared to general wards.\nCONCLUSION: Survival rates of patients admitted to the ICU after IHCA increased stepwise across the pre-ICU locations, being lowest for general wards, intermediate for HDUs, and highest for the operating room. The pre-ICU location of IHCAs may reflect differences in patient characteristics, monitoring, and resuscitation capacity.",
+  "authors": [
+   "Takano H",
+   "Inokuchi R",
+   "Maeda A",
+   "Doi K"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 09",
+  "doi": "10.1016/j.resuscitation.2026.111424",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43160290",
+  "title": "Spatial effects of drone delivery of automated external defibrillators across urban, rural and regional contexts.",
+  "abstract": "BACKGROUND: Rapid defibrillation is critical to survival from out-of-hospital cardiac arrest (OHCA). Drone delivery of automated external defibrillators (AEDs) may shorten the time to defibrillator arrival, but the geographical settings in which drones outperform road ambulance, and the magnitude of any time savings, are not well understood.\nMETHODS: We modelled five New South Wales regions of varying settlement size and topography, using Census resident populations as potential patients. Defibrillator delivery times by road ambulance and by drone (using international medical drone specifications) were compared under two dispatch strategies: 1) from the nearest ambulance base or hospital and 2) only from the nearest hospital. Outcomes were population coverage, the population reached by drone at least 3 minutes sooner, and the mean time saved in this population. Sensitivity to the 3-minute threshold was tested.\nRESULTS: Among residents reached by drone at least 3 minutes sooner, mean time savings ranged from 5.6 - 12.8 minutes. The population coverage shows a trade-off between absolute reach and proportional benefit. Drone benefit was greatest in mountainous and coastal terrain and was sensitive to dispatch strategy in some regions. Benefits were observed in all regions regardless of the time advantage threshold.\nCONCLUSIONS: Drone delivery may reduce time to defibrillator arrival across urban, regional and rural settings. The magnitude of benefit depends on both the built environment (residential density and road network) and the natural environment (terrain and geographic features).",
+  "authors": [
+   "Song C",
+   "Dennis M",
+   "Bray J",
+   "Burns B",
+   "Evens T",
+   "Claesson A",
+   "Sukkarieh S",
+   "Moylan E"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 09",
+  "doi": "10.1016/j.resuscitation.2026.111426",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43153570",
+  "title": "Early warning scores in the prehospital setting to predict pediatric patient admission to hospital, ICU or mortality: A systematic review.",
+  "abstract": "OBJECTIVES: Clinical deterioration in hospitalized children is often preceded by observable clinical and physiological changes that can be detected through vital signs. Early Warning Scores (EWS) are utilized to support emergency medical service practitioners' assessment of prehospital pediatric patients. Our objective was to collate evidence on the use of EWS in prehospital settings for pediatric patients and synthesize EWS predictive accuracy for hospital admission, intensive care unit (ICU) admission and mortality.\nMETHODS: Six databases searched from inception to 27th July 2026 (PubMed, MEDLINE, CINAHL, EMBASE, Scopus and CENTRAL). Two authors independently screened sources against predetermined criteria (PROSPERO CRD420251148625), where studies were eligible if they reported predictive accuracy of EWS for pediatric populations (<18 years old) in the prehospital setting for hospital or ICU admission or mortality. Risk of bias was assessed using the Prediction model Risk of Bias ASsessment Tool (PROBAST). Findings were synthesized narratively due to heterogeneity.\nRESULTS: Of 5,148 initial search records, eight articles were eligible, a total of 265,296 prehospital patients/presentations. Five composite scores were included: 8-point and 7-point pediatric EWS (PEWS); shock index pediatric adjusted score (SIPA); physiological parameters; and reverse shock index times Glasgow Coma Scale (rSIG). Reporting and findings were heterogeneous with two articles reporting hospital admission, three ICU admission, two mortality and three reporting a composite outcome of ICU admission or mortality. Hospital admission was poorly discriminated by PEWS. Physiological parameters demonstrated association with ICU admission with decreased levels of consciousness demonstrating the largest effect (odds ratio [OR] = 9.35, 95% confidence interval [CI] 7.79-11.22). Shock index (SIPA) showed higher predictability in mortality for older children (10-14 years-old) compared to younger children (1-4-years-old), whereas rSIG had no association. Pediatric EWS was moderately predictive of combined ICU admission and/or mortality (OR = 1.40, 95% CI 1.35-1.46).\nCONCLUSIONS: In the prehospital setting, EWS demonstrated moderate ability to predict ICU admission and mortality. Score performance to predict hospital admission was insufficient. However, there was substantial heterogeneity across the small number of articles with inconsistencies in reporting. Further work should explore individual aspects of EWS suitability for the prehospital setting and incorporation of SIPA or rSIG calculations into the PEWS framework.",
+  "authors": [
+   "Aldridge E",
+   "Zhou H",
+   "Majewski D",
+   "Borland ML",
+   "Belcher J",
+   "Finn J",
+   "Leslie GD",
+   "Gill FJ"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 08",
+  "doi": "10.1080/10903127.2026.2775520",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43152682",
+  "title": "Prehospital identification of neurologic emergencies in patients \"found down\".",
+  "abstract": "OBJECTIVES: Neurologic emergencies, including stroke, seizure, and traumatic brain injury (TBI), require rapid prehospital identification and intervention to optimize outcomes. Seemingly unconscious patients encountered without witnesses (\"found down\") present diagnostic challenges in the prehospital setting. The prevalence of underlying neurologic emergencies and the factors contributing to under-recognition in this population remain unclear. We describe prehospital identification of neurologic emergencies among patients \"found down\" and evaluate whether factors that might influence the availability of pertinent information on scene were associated with identification.\nMETHODS: This retrospective analysis used linked prehospital and hospital records from the ESO Data Collaborative. We included emergency medical services (EMS) transports following 9-1-1 dispatch for \"unknown problem/person down\" from 1/1/2019-12/31/2023. Neurologic emergencies were defined by primary emergency department ICD-10 codes. Our primary outcome was prehospital identification of a neurologic emergency, determined by EMS-documented diagnostic impression. We evaluated the risk of unidentified neurologic emergencies and fit generalized linear models to determine whether Glasgow Coma Scale (GCS), suspected alcohol/drug use, and the relationship between the patient and 9-1-1 caller were associated with prehospital identification.\nRESULTS: Among 34,810 EMS transports dispatched for \"unknown problem/person down,\" 3.3% were found to have neurologic emergencies (stroke n = 295, seizure n = 737, TBI n = 134). Twenty-six percent of all neurologic emergencies were not identified by EMS, including 37% with stroke, 21% with seizure, and 24% with TBI. Compared to patients with GCS of 13-15, the risk of unidentified prehospital neurologic emergencies was lower in patients with GCS of 9-12 (aRD -0.09, 95% CI -0.16, -0.03) and GCS <9 (aRD -0.08, 95% CI -0.15, -0.01) while the risk was increased for those with suspected alcohol/drug use (aRD 0.12, 95% CI 0.03, 0.21). Having an unknown bystander call 9-1-1 was not significantly associated with neurologic emergency identification (aRD -0.05, 95% CI -0.10, 0.01).\nCONCLUSIONS: More than one in four neurologic emergencies were not identified in the prehospital setting among patients \"found down.\" Higher GCS and suspected substance use were linked to a lower likelihood of identification. These findings highlight the need for interventions that can aid in the prehospital identification of neurologic emergencies in patients with undifferentiated presentations.",
+  "authors": [
+   "Uhr LE",
+   "Wood AJ",
+   "Crowe R",
+   "Mercer MP",
+   "Guterman EL"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 08",
+  "doi": "10.1080/10903127.2026.2771928",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43150388",
+  "title": "London Trauma Conference 2026.",
+  "abstract": "",
+  "authors": [],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Dec 08",
+  "doi": "10.1186/s13049-026-01727-w",
+  "pub_types": [
+   "Conference Proceedings"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43167790",
+  "title": "Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies.",
+  "abstract": "BACKGROUND: Blood-based biomarkers may help reduce unnecessary computed tomography (CT) imaging in adults with mild traumatic brain injury (mTBI), but their comparative diagnostic performance and safety implications remain uncertain.\nOBJECTIVE: To evaluate whether S100 calcium-binding protein B (S100B), glial fibrillary acidic protein (GFAP), ubiquitin C-terminal hydrolase L1 (UCH-L1), neurofilament light (NF-L), or the combination of GFAP and UCH-L1 can predict trauma-related intracranial CT findings in adults with mTBI presenting to emergency care within 24 hours of injury.\nMETHODS: A PRISMA-DTA-compliant systematic review and meta-analysis was conducted. MEDLINE, Embase and Cochrane databases were searched for eligible studies published from 2000 onwards. Studies enrolling adults with GCS 14-15 after head injury, biomarker sampling within 24 hours, and CT as the reference standard were included.\nRESULTS: Twenty-six studies involving emergency department mTBI populations from Europe and the United States with a total of 16 571 patients were included. The meta-analysis for S100B within six hours at 0.095-0.105 µg/L found a sensitivity of 93% (95% CI 86-97%) and specificity 28% (95% CI 23-35%). For GFAP within 24 hours at 30-35 pg/mL, sensitivity was 96% (95% CI 92-98%), and specificity 36% (95% CI 29-44%). UCH-L1 alone, applying a threshold of 360-400 pg/mL, showed lower sensitivity at 63% (95% CI 49-74%), with higher specificity at 56% (95% CI 45-66%). GFAP combined with UCH-L1 had a sensitivity of 95% (95% CI 92-97%), and specificity of 29% (95% CI 24-35%). Across all biomarkers, three patients with concentrations below the rule-out threshold required neurosurgical intervention, and no TBI-related deaths were reported.\nCONCLUSION: The pooled estimates suggest that GFAP and S100B support the safe rule-out of CT-detectable traumatic intracranial injury in adult ED patients with mTBI, although specificity is modest. UCH-L1 does not add any diagnostic advantages in this setting. GFAP had the most favorable balance of sensitivity, specificity, sampling window, and evidence certainty, supporting prospective implementation studies to assess its impact on CT use and risk of missing clinically relevant injury.\nPROSPERO REGISTRATION: CRD420251144079.",
+  "authors": [
+   "Yang LJ",
+   "Ahl E",
+   "Bondesson E",
+   "Wikström E",
+   "Sandqvist K",
+   "Oredsson S",
+   "Becker C",
+   "Undén J",
+   "Lundager Forberg J"
+  ],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Dec 07",
+  "doi": "10.1186/s13049-026-01734-x",
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43151834",
+  "title": "Coagulation Abnormalities and Neurological Outcomes in Pediatric Patients With Isolated Traumatic Brain Injury: A Single-Center Retrospective Study.",
+  "abstract": "AIM: Early prognostic assessment in pediatric traumatic brain injury remains challenging, and this study aimed to evaluate whether objective biomarkers available at admission are associated with neurological outcomes and acute interventions in children with isolated traumatic brain injury.\nMETHODS: We conducted a single-center retrospective observational study of pediatric patients younger than 18 years admitted with isolated traumatic brain injury between April 2012 and March 2024. The primary outcome was neurological status at hospital discharge, defined as a Pediatric Cerebral Performance Category score of 3 or higher. Secondary outcomes were transfusion within 24 h and craniotomy. Admission laboratory tests and injury severity scores were evaluated. Univariable and multivariable logistic regression analyses were performed, and receiver operating characteristic analysis assessed discriminatory performance.\nRESULTS: A total of 73 patients were included, of whom 10 (13.7%) had unfavorable neurological outcomes. In univariable analyses, the Glasgow Coma Scale score on admission, Injury Severity Score, fibrinogen, and D-dimer were associated with outcome. Receiver operating characteristic analysis demonstrated moderate discriminatory performance for fibrinogen and D-dimer, with areas under the curve of 0.74 for both markers. In multivariable analysis, only Glasgow Coma Scale score remained independently associated.\nCONCLUSION: In this limited single-center cohort, admission coagulation abnormalities appeared to reflect injury severity, but independent prognostic value beyond neurological status was not clearly demonstrated.",
+  "authors": [
+   "Miyagawa T",
+   "Shinohara M",
+   "Abe T",
+   "Takeuchi I"
+  ],
+  "journal": "Acute Med Surg",
+  "journal_full": "Acute medicine & surgery",
+  "pubdate": "2026",
+  "doi": "10.1002/ams2.70187",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43148040",
+  "title": "Association of Breathing Verification Diagnostic Tool Use and Time to Telecommunicator-Assisted Cardiopulmonary Resuscitation in Out-of-Hospital Cardiac Arrest.",
+  "abstract": "OBJECTIVES: Recognition of out-of-hospital cardiac arrest (OHCA) can be challenging when an unconscious patient appears to be breathing. We evaluated whether breathing verification tool use was associated with time to telecommunicator-assisted cardiopulmonary resuscitation CPR (T-CPR), arrest recognition, and clinical outcomes.\nMETHODS: We conducted a single-center observational retrospective cohort study of OHCA calls from 2016-2025 involving unconscious patients with uncertain breathing for whom T-CPR was indicated. Calls with bystander-initiated CPR, absent or reportedly normal breathing, or incomplete assessments were excluded. The primary outcome was time to first chest compression. Secondary outcomes included recognition, time to recognition, T-CPR initiation, and survival. Cox regression was used for time-to-event analyses and logistic regression for clinical outcomes.\nRESULTS: Of all 921 nontraumatic treated OHCA calls, 224 met inclusion criteria. The breathing verification tool was used in 132 (58.9%) calls. Recognition was similar in the breathing verification tool and non-breathing verification tool groups (84.8% vs 81.5%; adjusted OR, 1.52; 95% CI, 0.72-3.21). Among 186 calls, recognition occurred later in the breathing verification tool group (3.1 vs 2.1 minutes; adjusted HR, 0.61; 95% CI, 0.44-0.83). T-CPR was initiated in 165 (73.7%) of all calls with evidence of breathing, 99 (75.0%) in the breathing verification tool group versus 66 (71.7%) in the non-breathing verification tool group. Time to chest compression was 4.7 versus 3.9 minutes. Breathing verification tool use was not associated with time to first chest compression (adjusted HR, 0.89; 95% CI, 0.65-1.22).\nCONCLUSIONS: Breathing verification tool use was not significantly associated with time to first telecommunicator-assisted chest compression. Among recognized calls, breathing verification tool use was associated with longer recognition time. Future studies should determine when the breathing verification tool is most useful and how it can be incorporated without unnecessary delay to CPR.",
+  "authors": [
+   "Palatinus HN",
+   "Wagstaff HM",
+   "Brant-Zawadzki GM",
+   "Wilde BM",
+   "Youngquist ST"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 07",
+  "doi": "10.1080/10903127.2026.2774325",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43148036",
+  "title": "Prehospital Trauma Compendium: Medically Directed Rescue: A position statement of NAEMSP.",
+  "abstract": "\"Medically directed rescue\" is the integration of medical decision-making and clinical interventions into technical rescue operations to improve patient outcomes. The term represents an important paradigm shift from traditional operationally-driven rescue to a more patient-centered approach for management of patients who are entrapped, entangled, entombed, or located in austere environments. Traditionally, rescue operations for such patients follow a two-phase model in which technical teams first access and extricate the patient, and only afterward do medical teams begin clinical assessment and treatment. This separation can delay identification of life threats, slow delivery of critical interventions, and limit timely pain management that could facilitate extrication. Because rescue and medical functions are often handled by different agencies, communication gaps, siloed command structures, and mismatched priorities may also hinder patient care. To address these issues, a more integrated, patient-centered model is needed. We performed a structured review of the literature to investigate the existing evidence in support of this evolution in rescue from an operationally directed to a medically directed intervention.The National Association of Emergency Medical Services Physicians (NAEMSP) recommends:EMS systems should adopt a medically directed rescue approach, which is patient-centered and integrates stabilization of critical medical issues into rescue operations.Rescue operations should synergistically combine technical and clinical resources to facilitate early clinical assessment and provision of time-sensitive clinical care.EMS clinicians should tailor on-scene clinical assessments and interventions to environmental and operational constraints.Communication between medical and rescue teams must be structured, dynamic and continuous, and inclusive of the patient when appropriate.Direct medical oversight by EMS Physicians adds value in delivering quality patient care in complex situations.EMS clinicians performing medically directed rescue must have appropriate training and safety equipment to be integrated into the rescue operation.",
+  "authors": [
+   "Abo BN",
+   "Steenberg MF",
+   "Wilhelm K",
+   "Fifer D",
+   "Bosson N",
+   "Lyng JW"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 07",
+  "doi": "10.1080/10903127.2026.2770139",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43148030",
+  "title": "Using commercially available beverages to treat hypoglycemia in the prehospital setting: choosing wisely from the patient's fridge.",
+  "abstract": "OBJECTIVES: Sugar-containing beverages are commonly used to treat episodes of hypoglycemia by both patients and emergency medical services (EMS) clinicians in the prehospital setting. Limited data describes the volumes of commercially available beverages necessary to deliver clinically relevant amounts of glucose.\nMETHODS: Because National Association of State EMS Officials model guidelines recommend an initial oral dose of 25 grams of glucose for the treatment of hypoglycemia, we calculated the volume of 33 popular beverages required to deliver this dose using previously published spectrometry and chromatography data. Beverages were selected based on their popularity as reported by Beverage Digest and by random sampling from online shopping databases for Walmart and other similar retail stores. Because sucrose is almost immediately metabolized to glucose and fructose by the brush border enzyme sucrase in the small intestine, we calculated the glucose content of each beverage using the formula ( glucose mass per L+0.5263(sucrose mass per L)).\nRESULTS: We found wide variation in the ingested volume of beverage required to deliver 25 grams of glucose. Among carbonated soft drinks, the volume required to ingest 25 grams of glucose ranged from 420 mL (1.2 cans, Super Chill Cola) to 632 mL (1.8 cans, Dr. Pepper). Among fruit juices and other noncarbonated beverages, the volume ranged from 348 mL (1.5 cups, Welch's Passion Fruit) to 1360 mL (5.7 cups, Ocean Spray Light Cranberry Juice).\nCONCLUSIONS: To maximize the speed of symptom resolution and minimize ingested volume, we recommend the use of beverages with the highest available glucose to correct hypoglycemia if other oral sources of glucose are unavailable.",
+  "authors": [
+   "Smida T",
+   "Shukis M"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 07",
+  "doi": "10.1080/10903127.2026.2773050",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43148028",
+  "title": "Beyond the Chatbot: Artificial Intelligence in Paramedic Education.",
+  "abstract": "OBJECTIVES: Artificial intelligence, and large language models in particular, are increasingly visible in health professions education, including paramedic and emergency medical services training. The pertinent question is no longer whether artificial intelligence will be used in paramedic education, but how it can be integrated in ways that support learner competence without substituting for sound pedagogy.\nMETHODS: This Education and Practice article presents a narrative, practice-oriented synthesis for paramedic educators, drawing on resuscitation education guidelines, peer-reviewed studies of generative artificial intelligence in health professions education, relevant evidence from emergency medicine and resuscitation education, and references from the German-language article on which this manuscript is based. Literature selection was narrative and purposive rather than systematic. We focus on education and training, not clinical decision-making or active patient care, with responsibility remaining with human educators.\nRESULTS: We identify four domains in which artificial intelligence may offer educational value for paramedic education: scenario variation for prehospital simulation, structured debriefing, adaptive preparation for oral and practical examinations, and educator-side preparation of teaching materials and literature updates. Claims should be tempered for artificial intelligence translation and pill-identification applications, which are better framed as teaching prompts about communication and medication safety than as unsupervised field tools. Persistent risks include hallucination, bias, opaque data handling, and displacement of effortful learning.\nCONCLUSIONS: Artificial intelligence will neither replace paramedic education nor automate clinical judgment. Used as a tool, not as an authority, it may extend the reach of simulation, individualize practice, and support educators. The decisive variable is pedagogy, not software.",
+  "authors": [
+   "Schröder T",
+   "Ehlers JP",
+   "Thal S",
+   "Burisch C",
+   "Sellmann T"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 07",
+  "doi": "10.1080/10903127.2026.2765890",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43169116",
+  "title": "Rescue interventions for aortopulmonary shunt or stent obstruction in children: a scoping review.",
+  "abstract": "BACKGROUND: Acute obstruction of an aortopulmonary shunt or patent ductus arteriosus stent is a time-critical, potentially reversible cause of profound hypoxemia and in-hospital cardiac arrest in children with congenital heart disease. We aimed to map interventions reported for suspected shunt or stent obstruction in children before or during in-hospital cardiac arrest.\nMETHODS: This scoping review, conducted for the International Liaison Committee on Resuscitation, followed PRISMA-ScR guidance. Ovid MEDLINE, Embase, and the Cochrane Central Register of Controlled Trials were searched from inception through May 1, 2026. Studies of any design describing any intervention in children (<18 years) were eligible. Screening and data charting were performed in duplicate, with narrative synthesis.\nRESULTS: Of 13,820 records screened, 41 observational studies (9 case reports, 17 case series, 15 retrospective cohorts; 16 countries; 1986-2025) were included; no randomized or comparative studies were identified. Catheter-based recanalization was described in 33 studies, with early procedural success of 79-96% in larger series. Extracorporeal membrane oxygenation was described in 12 studies; survival to discharge was 81% among patients cannulated for hypoxemia (83% for shunt obstruction) versus 29% for circulatory collapse. Cohort studies consistently showed higher in-hospital mortality with obstruction than without. No study reported neurological outcomes using a validated pediatric scale.\nCONCLUSIONS: Current evidence cannot establish the superiority of any single intervention or treatment sequence over standard resuscitation. Prompt recognition, concurrent stabilization, and urgent multidisciplinary mobilization of catheterization, surgical, and extracorporeal support resources are warranted. Prospective multicenter registries and comparative studies using standardized outcomes are needed.",
+  "authors": [
+   "Raymond TT",
+   "Guerguerian AM",
+   "Thiagarajan RR",
+   "Lasa JJ",
+   "Dhillon GS",
+   "Ghose A",
+   "Rech L",
+   "Kataoka K",
+   "Acworth J",
+   "Scholefield BR",
+   "Atkins DL",
+   "International Liaison Committee on Resuscitation Pediatric Life Support Task Force"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101568",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43169106",
+  "title": "Adjunctive levosimendan during targeted temperature management in comatose patients after cardiac arrest: a pilot study.",
+  "abstract": "BACKGROUND: Experimental studies suggest that adjunctive levosimendan during targeted temperature management (TTM) may improve post-resuscitation haemodynamics, but clinical evidence remains limited.\nMETHODS: In this single-center, open-label, randomized controlled pilot trial, adult comatose survivors of cardiac arrest undergoing TTM were randomized (1:1) to receive levosimendan plus TTM or TTM alone. Levosimendan was administered as 0.1 μg/kg/min for 24 h. All patients underwent intravascular TTM targeting 34°C for 72 h, followed by controlled rewarming over 24 h. The primary outcome was 28-day all-cause mortality. Secondary outcomes included favorable neurologic outcome (defined as Cerebral Performance Category [CPC] 1-2) at 28 days, cardiac function, myocardial injury and systemic inflammation, assessed using relevant circulating biomarkers, in-hospital major adverse cardiovascular events (MACE), and healthcare resource utilization.\nRESULTS: Thirty-nine patients were included in the final analysis (20 in the levosimendan group and 19 in the control group). Death by day 28 occurred in 8/20 (40.0%) versus 14/19 (73.7%) participants, respectively (hazard ratio, 0.37; 95% confidence interval, 0.15-0.88; log-rank P = 0.019). No statistically significant differences were observed in secondary outcomes, although a trend toward lower median CPC scores at 28 days was noted in the levosimendan group (4 [IQR 2.25-5] vs. 5 [IQR 4.5-5]; P = 0.058). Adverse events and healthcare resource use did not differ significantly between groups.\nCONCLUSIONS: In this pilot study, adjunctive levosimendan during TTM was associated with a lower estimated hazard of 28-day all-cause mortality in comatose patients after cardiac arrest, while no statistically significant difference in neurological outcomes was observed. Given the small sample size and exploratory nature of the study, these findings should be considered hypothesis-generating and require confirmation in larger, adequately powered randomized trials.  Trial registration:ClinicalTrials.gov, NCT05479162.",
+  "authors": [
+   "Yang X",
+   "Wang Y",
+   "Gu J",
+   "Jiang L",
+   "Tian S",
+   "Lin H",
+   "Zhai R",
+   "Li C",
+   "Bian Y",
+   "Chen Y"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101569",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43169000",
+  "title": "Assessment, delivery and reported barriers and facilitators to rehabilitation after out-of-hospital cardiac arrest (OHCA): a scoping review.",
+  "abstract": "BACKGROUND: Out-of-hospital cardiac arrest (OHCA) survivors commonly experience a combination of physical, neurocognitive and affective challenges. We mapped how rehabilitation needs are assessed, how rehabilitation is delivered, and what barriers and facilitators are reported for adult OHCA survivors.\nMETHODS: We searched seven databases from inception until 22 August 2026 for observational studies and randomised trials, in English and without time restriction, reporting rehabilitation-relevant data. Narrative synthesis was performed across three key dimensions: needs identification, rehabilitation delivery, and barriers and facilitators.\nRESULTS: We included 17 studies (15 observational, two randomised trials; 2301 participants), all from high-income countries, and one from Asia. Study inclusion/exclusion criteria, and documentation of pre-rehabilitation functional status varied markedly. Eleven of fifteen eligible studies (73.3%) conducted pre-rehabilitation assessments, mainly single domain (n = 6; 54.5%), using varying methods. Eight (89.9%) of nine eligible studies reported type of rehabilitation delivered, most commonly targeting physical/cardiopulmonary domain (n = 7; 87.5%). Where both assessed and targeted domains were reported (n = 6), two (33.3%) were discordant. Six (66.7%) studies reported rehabilitation completion rates, all ≥65%. In fourteen eligible studies, domain-specific impairments were measured in seven (50%) while multi-dimensional health status was assessed in seven (50.0%), using diverse tools. Fourteen (82.4%) of seventeen studies reported barriers or facilitators, most frequently at the system level (n = 11; 78.6%).\nCONCLUSIONS: We found marked heterogeneity in how rehabilitation needs were assessed, interventions delivered, and outcomes measured across studies; rehabilitation addressing survivors' multi-domain impairments were uncommon. Future studies would benefit from more consistent reporting to enable clearer synthesis of the evidence base.",
+  "authors": [
+   "Low AJA",
+   "Praveen D",
+   "Yap V",
+   "Loi KZK",
+   "Wagner MK",
+   "Winkel BG",
+   "Agarwal S",
+   "Mion M",
+   "Ong MEH",
+   "Siddiqui FJ",
+   "Lim SL"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101566",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43163856",
+  "title": "Feasibility and operational performance of out-of-hospital ECPR delivered by a two-physician team: an 18-month observational cohort study.",
+  "abstract": "AIM: To evaluate the feasibility and operational performance of a continuously available out-of-hospital extracorporeal cardiopulmonary resuscitation (OHeCPR) service delivered by a two-physician Medical Intervention Car team.\nMETHODS: This retrospective observational cohort study included all activations with potential ECPR involvement between 2 December 2024 and 31 May 2026. Patient-level analyses included all patients in whom OHeCPR was initiated. The primary endpoint was procedural feasibility, defined as adequate extracorporeal blood flow permitting discontinuation of chest compressions. Operational intervals, complications, clinical outcomes, activation pathways, and standby models were assessed. Primary activation was defined as direct dispatch of the MIC by the emergency medical dispatch center for suspected eligible OHCA; secondary activation was defined as a subsequent MIC request by the on-scene EMS team after initial patient assessment.\nRESULTS: Among 334 activations, 189 resulted in an on-scene assessment. OHeCPR was initiated in 67 of these cases and was not initiated in 122. Vascular cannulation was completed in all patients (100%; 95% confidence interval [CI] 94.6-100), and adequate extracorporeal flow was established in 61 (91.0%; 95% CI 81.5-96.6). All six patients without adequate flow had aortic dissection. Median cannulation duration was 10 min (interquartile range [IQR] 9-11), and the median professional-CPR-to-ECMO interval was 48 min (IQR 38-56.5). The median interval was 43.5 min after primary activation and 51 min after secondary activation. Seventeen patients (25.4%) survived to hospital discharge, including 12 (17.9%) with a favorable neurological outcome. Procedures involved 38 different two-physician combinations.\nCONCLUSIONS: A continuously available OHeCPR service delivered by a two-physician team was feasible, with procedures performed by multiple team combinations under two standby models. Primary activation was associated with a shorter professional-CPR-to-ECMO interval in exploratory analysis.",
+  "authors": [
+   "Breitkopf M",
+   "Ott M",
+   "Heymer J",
+   "Bent D",
+   "Okano M",
+   "Wihler C",
+   "Walther A",
+   "Räpple D"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101567",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43168956",
+  "title": "Heterogeneity of data download interfaces and software platforms in automated external defibrillators: implications for cardiac arrest data management.",
+  "abstract": "OBJECTIVE: The objective of this study was to collate and analyze the hardware interfaces and software platforms currently employed for Automated External Defibrillator (AED) data retrieval across European countries, with a view to characterizing their technical heterogeneity and software accessibility.\nMETHODS: This observational study evaluated AEDs in Italy, Slovenia, Spain, and Norway between March and June 2026. Data retrieval interfaces were classified as legacy, transitional or modern technologies. Software availability and licensing were verified through manufacturers' official websites. The data are presented in the form of descriptive statistics.\nRESULTS: A total of 60 AEDs from 24 manufacturers were evaluated. Transitional technologies were the most frequent interface category, identified in 25 AEDs (41.6%), relying primarily on removable storage media and standard USB cables. Modern interface technologies were identified in 22 AEDs (36.7%), with USB flash drives as the predominant method. Legacy interfaces, including infrared, proprietary serial cables, and proprietary connectors, persisted in 13 AEDs (21.7%). Freely available software was identified for 26 AEDs (43.3%), while 16 (26.7%) required paid software and eight (13.3%) required access through authorized distributors.\nCONCLUSIONS: AED data retrieval is highly heterogeneous, with substantial variation in hardware interfaces, software availability, and interoperability. This fragmentation may hinder integration into resuscitation registries and clinical workflows, limiting its value for patient care, quality improvement, and research. Standardized, interoperable data management solutions are needed.",
+  "authors": [
+   "Imbriaco G",
+   "Alm-Kruse K",
+   "Damilano A",
+   "Molas JC",
+   "Greif R",
+   "Cazorla-Calderón S",
+   "Fijačko N"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101562",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43168954",
+  "title": "Reproducible measurement of ventilation rate during cardiopulmonary resuscitation using capnography in out-of-hospital cardiac arrest: a cohort study.",
+  "abstract": "BACKGROUND: Guidelines recommend 10 breaths/min during CPR with an advanced airway on limited evidence, and measuring the ventilation rate during chest compressions is difficult. We developed a reproducible capnography-based framework for measuring ventilation rate, assessed its agreement with an independent implementation and, as a secondary aim, explored the association between ventilation rate and return of spontaneous circulation (ROSC).\nMETHODS: Cohort study of adults with out-of-hospital cardiac arrest attended by a physician-staffed mobile emergency unit. Breaths were detected by capnographic valley detection with artefact rejection. Agreement with two independent Vitabel detectors was assessed by intraclass correlation and Bland-Altman analysis, and associations with ROSC by cluster-robust logistic regression.\nRESULTS: Among 83 CPR segments (31 ROSC) from 75 resuscitation attempts, agreement with Vitabel (81 paired episodes) was moderate to good (intraclass correlation 0.82 and 0.72 for the published and unpublished detectors), but individual rates differed by up to about 7 breaths/min (95% limits of agreement ± 6.8 breaths/min). We found no evidence of an association between ventilation rate and ROSC (odds ratio 1.09 per 2 breaths/min, 95% CI 0.91-1.30).\nCONCLUSIONS: A transparent, reproducible capnography-based framework showed moderate to good agreement with an independent implementation, but individual rates depended partly on the detection algorithm; studies should report their detection method, and pooled analyses should harmonise it. In this exploratory analysis, no association between ventilation rate and ROSC was found, but the minimum detectable odds ratio was at least 1.27 per 2 breaths/min, so clinically relevant effects cannot be excluded.",
+  "authors": [
+   "Tackaert T",
+   "Van Den Berghe MH",
+   "Duchatelet C",
+   "Vanwulpen M",
+   "Hachimi-Idrissi S"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101564",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43163428",
+  "title": "Group size matters: a systematic review comparing smaller versus larger group teaching in resuscitation training.",
+  "abstract": "BACKGROUND: Resuscitation training is commonly delivered in groups, but the educational implications of group size are uncertain. We compared smaller versus larger groups, including different learner-to-instructor ratios.\nMETHODS: This systematic review was conducted within the European Resuscitation Council Course Strategy Project. PubMed, Scopus, and CINAHL were searched for studies published between 1 January 2000 and 3 February 2026. Eligible studies evaluated resuscitation teaching in groups of different sizes and reported patient, clinical, educational, or instructor-related outcomes. Risk of bias was assessed using the Cochrane Risk of Bias 2 tool for randomised controlled trials (RCTs) and the Newcastle-Ottawa Scale (NOS) for non-randomised studies. Narrative synthesis followed Synthesis Without Meta-Analysis guidance.\nRESULTS: Of 405 records screened, eight studies were included: seven RCTs (one cluster-randomised) and one non-randomised curriculum evaluation. Heterogeneity precluded meta-analysis. One RCT had low risk of bias, and six had some concerns, mainly due to infeasible blinding and incomplete reporting; the non-randomised study was of fair quality (NOS). No patient or clinical outcomes were reported. Immediate post-course cardiopulmonary resuscitation (CPR) performance and test scores were similar across group sizes and teaching formats. Smaller instructor-led groups offered more hands-on practice, interaction, questions, and individualised feedback. In one basic life support (BLS) simulation trial, instructors' error detection declined when they supervised more than six learners. Learners preferred active, blended, or collaborative approaches.\nCONCLUSIONS: Smaller groups did not improve immediate CPR performance but offered more practice, interaction, and feedback and were preferred by learners. Up to six learners per instructor may be a pragmatic limit for supervised BLS skills training, but this relies on limited evidence.",
+  "authors": [
+   "Karageorgos V",
+   "Elshaer A",
+   "Lauridsen KG",
+   "Lockey AS",
+   "Lott C",
+   "Greif R",
+   "Nabecker S"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101565",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43163875",
+  "title": "Out-of-hospital cardiac death in Appalachian and lower-income Ohio counties: a CDC WONDER analysis.",
+  "abstract": "",
+  "authors": [
+   "Nambi TH"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2026 Nov",
+  "doi": "10.1016/j.resplu.2026.101560",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43155717",
+  "title": "Effect of modern technologies on ICU resource management in disasters: a systematic review.",
+  "abstract": "INTRODUCTION: During disasters, Intensive Care Units (ICUs) face immense strain due to a surge in critically ill patients, resource scarcity, and potential infrastructure damage. These conditions often lead to overwhelming operational challenges, difficult triage decisions, and complex patient evacuations. However, the role and effectiveness of modern technologies in ICU disaster scenarios remain systematically underexplored.\nSTUDY OBJECTIVE: This study systematically identified and mapped the technologies applied to ICU resource management during disasters and the phases in which they were used.\nMETHODS: This systematic review was conducted in accordance with the PRISMA guideline. A comprehensive search was performed in PubMed, Web of Science, Scopus, and IEEE databases. The search included all publications available up to May 2025, without date restrictions, and combined four main concepts-ICU, resource management, technologies, and disasters-along with their related keywords.\nRESULTS: A total of 2,244 relevant citations were retrieved. Of these, 71 full-text publications were assessed, and finally 25 studies met all inclusion criteria. Most of the studies focused on software solutions (e.g., machine learning and deep learning), while some addressed hardware solutions (e.g., low-cost or portable ventilators). The main objectives of these innovations were to increase capacity and availability (24%), support forecasting and demand prediction (20%), optimize resource allocation (20%), and improve efficiency and management (20%). The vast majority of solutions were scalable, targeted the response phase, and 96% were assessed as having high or moderate feasibility for implementation in low- and middle-income countries.\nCONCLUSIONS: This study showed that most technology solutions were primarily reactive, with a strong focus on the response phase in disasters. Most studies focused on software-based interventions with a smaller proportion emphasizing hardware solutions. Most solutions have the potential to be used in low- and middle-income countries to increase capacity and accessibility in line with equity goals. However, future efforts must pivot from proof-of-concept studies to rigorous, real-world implementation research that actively tests the recovery-phase utility of these technologies and their capacity to fundamentally strengthen healthcare systems for all future disasters.\nCLINICAL TRIAL NUMBER: Not applicable.",
+  "authors": [
+   "Mohammadebrahimi H",
+   "Zareiyan A",
+   "Sharififar S",
+   "Teymouri F",
+   "Zargar Balaye Jame S"
+  ],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Sep 16",
+  "doi": "10.1186/s13049-026-01700-7",
+  "pub_types": [
+   "Systematic Review",
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43150393",
+  "title": "Discovery of eight stable subgroups of sepsis in the emergency department with consensus clustering.",
+  "abstract": "PURPOSE: Sepsis heterogeneity is an obstacle to therapeutic advances, which may be addressed by identifying more homogenous patient subgroups. We aimed to validate the four subgroups previously identified in the SENECA study in our cohort of patients with sepsis in the emergency department (ED) and potentially propose new subphenotypes.\nMATERIALS AND METHODS: This was a retrospective cohort study with laboratory and clinical data from patients admitted to the ED at Oslo University hospital with sepsis according to the Sepsis-3 definition. 953 adult patients admitted between January 4, 2019 to October 09, 2023 were included. As in SENECA, Consensus clustering was used to subgroup patients, with minor methodological adjustments.\nRESULTS: Four subgroups could be identified in our dataset, but they differed from the SENECA phenotypes. Eight subgroups were stable with more granular and distinct characteristics, described as: (1) Mild young, (2) Mild older, (3) Mild respiratory failure, (4) Severe respiratory failure, (5) Inflammatory, (6) Renal and multiorgan failure, (7) Hepatic and (8) Cytopenic. When using the inclusion criteria from SENECA in the Oslo cohort, only 49% were \"true\" sepsis patients according to Sepsis-3 criteria.\nCONCLUSIONS: We were unable to replicate the four phenotypes identified in the SENECA study. In our data, eight subgroups were stable and demonstrated more granular characteristics. When defining sepsis cohorts, ensuring included patients fulfil current sepsis criteria will facilitate cross-cohort validation, which is essential for clinical applications.",
+  "authors": [
+   "Wickstrøm KE",
+   "Prebensen C",
+   "Köhn-Luque A",
+   "Flemmen PTK",
+   "Holten AR",
+   "Amundsen EK",
+   "Vitelli V"
+  ],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Sep 04",
+  "doi": "10.1186/s13049-026-01688-0",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43150327",
+  "title": "Prediction of acute kidney injury in traumatic shock patients using machine learning methods.",
+  "abstract": "BACKGROUND: Acute kidney injury (AKI) represents a common and potentially fatal complication in patients with traumatic shock. Early and accurate prediction of AKI plays a critical role in guiding individualized therapeutic strategies and improving patient prognosis. The present study aimed to develop an interpretable machine learning model for the early prediction of new-onset AKI within 48 h after admission in this high-risk population.\nMETHODS: A cohort of 407 patients with traumatic shock was retrospectively enrolled and randomly assigned to training and testing cohorts at a 7:3 ratio. A three-step feature selection strategy-incorporating the Boruta algorithm, the least absolute shrinkage and selection operator (LASSO), and multivariable logistic regression-was employed to identify key predictors. These predictors were then used to construct eight machine learning models, including Logistic Regression (LR), K-Nearest Neighbors (KNN), Naive Bayes (NB), Decision Tree (DT), Support Vector Machine (SVM), Random Forest (RF), Extreme Gradient Boosting (XGBoost) and Light Gradient Boosting Machine (LGBM). Model performance was evaluated using receiver operating characteristic (ROC) curves, calibration plots, and decision curve analysis (DCA). Discrimination was quantified using the mean area under the curve (AUC) with 95% confidence intervals (CIs) derived from 500 bootstrap resamples. Additional metrics including specificity, sensitivity, precision, recall, and F1-score were also calculated. SHapley Additive exPlanations (SHAP) were applied to enhance model interpretability and quantify the contribution of individual predictors.\nRESULTS: Eight variables, including the Sequential Organ Failure Assessment (SOFA) score, procalcitonin (PCT), lactate (Lac), serum potassium (K), coefficient of variation of red blood cell distribution width (RDW-CV), standard deviation of red blood cell distribution width (RDW-SD), Glasgow Coma Scale (GCS) score, and C-reactive protein (CRP), were identified as key predictors of 48-hour-onset AKI. Among the evaluated models, XGBoost demonstrated relatively balanced predictive performance during internal validation, achieving AUC values of 0.979 in the training cohort and 0.898 in the testing cohort. Calibration analysis demonstrated good agreement between predicted and observed outcomes, while Decision curve analysis suggested a favorable net clinical benefit across a range of clinically relevant threshold probabilities. SHAP analysis identified PCT and the SOFA score as the most influential contributors to model predictions.\nCONCLUSIONS: This study developed an interpretable machine learning model for predicting 48-hour-onset AKI in patients with traumatic shock. The model demonstrated favorable predictive performance during internal validation and may assist in identifying patients at increased risk of AKI. However, prospective multicenter studies with external validation are required before routine clinical implementation.\nCLINICAL TRIAL NUMBER: Not applicable.",
+  "authors": [
+   "Wang D",
+   "Gu S",
+   "Li Y",
+   "Wang S"
+  ],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Aug 26",
+  "doi": "10.1186/s13049-026-01684-4",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43147917",
+  "title": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces.",
+  "abstract": "This is the annual summary of the International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations; a comprehensive review was completed in 2025. This latest summary addresses the most recent published resuscitation evidence reviewed by International Liaison Committee on Resuscitation task forces, including Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid. Members from these 6 task forces assessed the certainty of the evidence using Grading of Recommendations Assessment, Development, and Evaluation criteria, and their statements include consensus treatment recommendations. Highlights from task force discussions and insights into how decisions regarding treatment recommendations were made are provided in the Justification and Evidence-to-Decision Framework Highlights sections. The task forces also listed priority knowledge gaps for further research.",
+  "authors": [
+   "Bray JE",
+   "Djarv T",
+   "Drennan IR",
+   "Greif R",
+   "Liley HG",
+   "Scholefield BR",
+   "Acworth J",
+   "Cheng A",
+   "Douma MJ",
+   "Johnson NJ",
+   "Moskowitz A",
+   "Smyth MA",
+   "Weiner GM",
+   "Abelairas-Gómez C",
+   "Abiramalatha T",
+   "Allan KS",
+   "Ambunda ES",
+   "Aneman A",
+   "Antoine J",
+   "Atkins DL",
+   "Bansal A",
+   "Berry DC",
+   "Bhanji F",
+   "Böttiger BW",
+   "Boulton A",
+   "Bradfield M",
+   "Bradley RN",
+   "Breckwoldt J",
+   "Brooks SC",
+   "Carballo-Fazanes A",
+   "Carlson JN",
+   "Cash RE",
+   "Cassan P",
+   "Chang WT",
+   "Charlton NP",
+   "Woon Chia Y",
+   "Christoff A",
+   "Phil Chung S",
+   "Cimpoesu D",
+   "Considine J",
+   "Cortegiani A",
+   "Costa-Nobre DT",
+   "Couper K",
+   "Bittencourt Couto T",
+   "Crowley C",
+   "Dainty KN",
+   "D'Arrigo S",
+   "Dassanayake V",
+   "Davis PG",
+   "Dawson JA",
+   "Deakin CD",
+   "de Almeida MF",
+   "Debaty G",
+   "de Caen AR",
+   "Del Castillo J",
+   "Dewan M",
+   "Dicker B",
+   "Dodge N",
+   "Donoghue AJ",
+   "Eastwood KJ",
+   "Ersdal H",
+   "El-Naggar W",
+   "Fabres JG",
+   "Farquharson B",
+   "Fawke J",
+   "Fernando SM",
+   "Finn J",
+   "Flores GE",
+   "Foglia EE",
+   "Folke F",
+   "Fuerch J",
+   "Granfeldt A",
+   "Gray JM",
+   "Grunau B",
+   "Guerguerian AM",
+   "Guinsburg R",
+   "Malta Hansen C",
+   "Hirsch KG",
+   "Hogeveen M",
+   "Holmberg MJ",
+   "Honeyman D",
+   "Hooper SB",
+   "Hsieh MJ",
+   "Ikeyama T",
+   "Isayama T",
+   "Kamlin CO",
+   "Katzenschlager S",
+   "Kawakami MD",
+   "Kidd T",
+   "Klaassen B",
+   "Kleinman M",
+   "Ko YC",
+   "Yee Kong J",
+   "Kudenchuk PJ",
+   "Kule A",
+   "Kurosawa H",
+   "Laermans J",
+   "Lagina A",
+   "Lauridsen KG",
+   "Lavonas EJ",
+   "Lee HC",
+   "Kah-Lai Leong C",
+   "Han Lim S",
+   "Lin KW",
+   "Lin Y",
+   "Lindkvist-Viggers S",
+   "Thio M",
+   "Lockey AS",
+   "Lukas G",
+   "Macneil F",
+   "Madar RJ",
+   "Martinez-Mejias A",
+   "Masterson S",
+   "Matsuyama T",
+   "McDonald N",
+   "McKinlay CJD",
+   "Meyran D",
+   "Monnelly VJ",
+   "Montgomery WH",
+   "Morgan RW",
+   "Morley PT",
+   "Morrison LJ",
+   "Myburgh MC",
+   "Nabecker S",
+   "Nadkarni VM",
+   "Nakwa FL",
+   "Nation KJ",
+   "Nehme Z",
+   "Neumar RW",
+   "Nguyen PT",
+   "Nicholson TC",
+   "Nikolaou NI",
+   "Nimbalkar S",
+   "Norii T",
+   "Nuthall G",
+   "Ohshimo S",
+   "Okubo M",
+   "Olasveengen TM",
+   "Olaussen A",
+   "O'Neil BJ",
+   "Yong-Kwang Ong G",
+   "Orkin AM",
+   "Parr M",
+   "Pek JH",
+   "Perkins GD",
+   "Pocock H",
+   "Rabi Y",
+   "Raffay V",
+   "Vadakkencherry Ramaswamy V",
+   "Raymond TT",
+   "Rech L",
+   "Ristagno G",
+   "Rogers J",
+   "Rossano J",
+   "Rϋdiger M",
+   "Samantaray A",
+   "Sandroni C",
+   "Sawyer T",
+   "Schexnayder SM",
+   "Schmölzer GM",
+   "Schnaubelt S",
+   "Scquizzato T",
+   "Semeraro F",
+   "Singh B",
+   "Singletary EM",
+   "Skrifvars MB",
+   "Smith CM",
+   "Soar J",
+   "Lee Solevåg A",
+   "Spartinou A",
+   "Sugiura T",
+   "Szyld E",
+   "Te Pas A",
+   "Thiagarajan R",
+   "Thilakasiri K",
+   "Tijssen JA",
+   "Kumar Tiwari L",
+   "Topjian A",
+   "Trevisanuto D",
+   "Vaillancourt C",
+   "Vlok N",
+   "Wagner M",
+   "Welsford M",
+   "Williamson F",
+   "Wyckoff MH",
+   "Yamada NK",
+   "Yang CW",
+   "Yeung J",
+   "Zelop CM",
+   "Nolan JP",
+   "Berg KM",
+   "New Collective Author"
+  ],
+  "journal": "Circulation",
+  "journal_full": "Circulation",
+  "pubdate": "2026 Dec 08",
+  "doi": "10.1161/CIR.0000000000001473",
+  "pub_types": [
+   "Journal Article",
+   "Consensus Statement",
+   "Review"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43147909",
+  "title": "Symptoms Preceding Sudden Cardiac Arrest: A Mixed-Methods Study of Survivors After Hospital Discharge.",
+  "abstract": "",
+  "authors": [
+   "Pope MK",
+   "Heckard E",
+   "Chugh H",
+   "Sargsyan A",
+   "Uy-Evanado A",
+   "Nakamura K",
+   "Salvucci A",
+   "Jui J",
+   "Reinier K",
+   "Chugh SS"
+  ],
+  "journal": "Circulation",
+  "journal_full": "Circulation",
+  "pubdate": "2026 Dec 08",
+  "doi": "10.1161/CIRCULATIONAHA.126.081389",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43159092",
+  "title": "Bystander Cardiopulmonary Resuscitation and Automated External Defibrillator Use.",
+  "abstract": "",
+  "authors": [
+   "Coggins AR",
+   "Munot S"
+  ],
+  "journal": "JAMA Netw Open",
+  "journal_full": "JAMA network open",
+  "pubdate": "2026 Dec 01",
+  "doi": "10.1001/jamanetworkopen.2026.48058",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43159089",
+  "title": "Public Awareness of and Willingness to Use Cardiopulmonary Resuscitation and Automated External Defibrillators.",
+  "abstract": "IMPORTANCE: Public cardiopulmonary resuscitation (CPR) and automated external defibrillator (AED) programs aim to improve bystander readiness, but awareness, training, and reported willingness may change differently.\nOBJECTIVE: To compare CPR- and AED-related awareness, training, reported willingness, perceived barriers, and responses after a legal protection statement in Taiwan in 2013 and 2021.\nDESIGN, SETTING, AND PARTICIPANTS: This survey study included 2 nationwide cross-sectional telephone surveys of adults aged 20 years or older in Taiwan in April 2013 and April 2021. The 2013 survey used a landline frame, and the 2021 survey used landline and mobile frames. Data were analyzed from November 2025 to August 2026.\nMAIN OUTCOMES AND MEASURES: Principal outcomes were changes in CPR and/or AED awareness, self-reported familiarity, confidence, training, attitudes, reported willingness, barriers, and legal-protection responses. Analyses used poststratification weights, sensitivity classification, demographic standardization, and exploratory regression.\nRESULTS: Among 2156 respondents (1073 in 2013; 1083 in 2021), weighted proportions of female respondents were 607 (50.5%) and 569 (51.0%), and there were 226 (21.5%) and 321 (28.6%) aged 60 years or older, respectively. AED awareness increased from 461 individuals (42.6%) to 795 (69.9%). Among respondents aware of AEDs, confidence in recognizing an AED (difference, 40.2; 95% CI, 34.3 to 46.2 percentage points [pp]) and self-reported familiarity with its operation (difference, 22.5; 95% CI, 17.4 to 27.6 pp) were higher in 2021. In the primary analysis, reported willingness was similar between waves for CPR (difference, -1.3; 95% CI, -4.5 to 1.9 pp) and AED use (difference, 0.1; 95% CI, -2.9 to 3.2 pp). With neutral responses classified as nonaffirmative, willingness was higher in 2021 for CPR (difference, 6.7; 95% CI, 3.0 to 10.5 pp) and AED use (difference, 8.0; 95% CI, 4.5 to 11.6 pp).\nCONCLUSIONS AND RELEVANCE: In this survey study of 2156 respondents, AED-related awareness, confidence, self-reported familiarity, and training were higher in 2021, whereas reported willingness under the primary classification was similar between waves. Temporal comparisons of reported willingness depended on neutral-response classification.",
+  "authors": [
+   "Huang CT",
+   "Chen CH",
+   "Chen JW",
+   "Huang SK",
+   "Chang JH",
+   "Fan CY",
+   "Sung CW",
+   "Ma MH",
+   "Huang EP"
+  ],
+  "journal": "JAMA Netw Open",
+  "journal_full": "JAMA network open",
+  "pubdate": "2026 Dec 01",
+  "doi": "10.1001/jamanetworkopen.2026.48045",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43145488",
+  "title": "Time-dependent effects of positive end-expiratory pressure on hemodynamics, respiratory mechanics and clinical outcomes in patients receiving veno-arterial extracorporeal membrane oxygenation.",
+  "abstract": "BACKGROUND: Over 50% of patients receiving veno-arterial extracorporeal membrane oxygenation (VA-ECMO) die, mostly due to inadequate cardiac recovery. Moderate-to-high positive end-expiratory pressure (PEEP) may positively influence cardiac recovery and survival by optimizing biventricular loading conditions through improved heart-lung interaction.\nMETHODS: Participants in the multicenter observational cohort study (PRECISE-ECLS) were eligible if they received VA-ECMO support for more than 24 h in one of the six participating Dutch ICUs (2016-2024) and had longitudinal PEEP data for the first 48 h. Hemodynamic and respiratory parameters were assessed over 5 days, stratified by PEEP group. Associations between cumulative PEEP exposure and outcomes, including 30-day VA-ECMO weaning failure as primary endpoint and mortality, were assessed using time-dependent joint models integrating longitudinal PEEP trajectories with time-to-event analyses.\nRESULTS: 409 VA-ECMO-supported patients (mean age 59 years, 70% male) were categorized into a low (≤ 8 cmH₂O; n = 191), intermediate (8.1-13.9 cmH₂O; n = 169), and high (≥ 14 cmH₂O; n = 49) PEEP group. PEEP levels were comparable before versus after VA-ECMO initiation (median difference 0 cmH₂O; IQR - 1 to 2). Compared with low PEEP, higher PEEP levels were applied to sicker patients and were not accompanied by clear adverse temporal trends in the hemodynamic or respiratory variables examined. Higher cumulative PEEP exposure was not significantly associated with the hazard of 30-day VA-ECMO weaning failure (HR 0.97, 95% CI 0.92-1.01) and mortality (HR 0.96, 95% CI 0.90-1.02).\nCONCLUSIONS: PEEP levels remained largely unchanged after VA-ECMO initiation. Higher PEEP was preferentially applied to patients with greater illness severity, and no consistent adverse temporal trends were observed in the measured hemodynamic or respiratory variables. Among patients surviving beyond the first 24 h, cumulative PEEP exposure was not significantly associated with 30-day risks of VA-ECMO weaning failure and mortality.\nTRIAL REGISTRATION: ClinicalTrials.gov; NCT05444764; first posted on July 6th, 2022.",
+  "authors": [
+   "Protti I",
+   "van Steenwijk MPJ",
+   "Pladet LCA",
+   "van Esch A",
+   "Grasselli G",
+   "Juffermans NP",
+   "Ter Horst M",
+   "Bokhoven K",
+   "Kimman JR",
+   "Meani P",
+   "Kraemer CVE",
+   "Maas JJ",
+   "Van Mieghem N",
+   "Montenij LJ",
+   "Otterspoor LC",
+   "Scholten E",
+   "van Koppenhagen L",
+   "Rizopoulos D",
+   "Donker DW",
+   "Gommers D",
+   "Jonkman AH",
+   "Meuwese CL"
+  ],
+  "journal": "Crit Care",
+  "journal_full": "Critical care (London, England)",
+  "pubdate": "2026 Sep 15",
+  "doi": "10.1186/s13054-026-06332-y",
+  "pub_types": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43167601",
+  "title": "The recovery position may kill - in out-of-hospital cardiac arrest: layperson CPR courses need to highlight the context when applying the recovery position.",
+  "abstract": "BACKGROUND: The recovery position (RP) is designed to be used for unconscious patients with stable circulation. However, in out-of-hospital cardiac arrest (OHCA) the RP may conflict with the priority of immediate chest compressions. This contribution reassesses risks of RP use by lay rescuers and implications for cardiopulmonary resuscitation (CPR) education.\nMETHODS: Narrative review of the available literature.\nRESULTS: Evidence supporting RP use is limited and indirect, with very low certainty and no established causal benefit. In contrast, reports of OHCA demonstrate inappropriate RP use by laypersons instead of CPR, occurring in more than 20% of cases in one study and paradoxically being more frequent among recently trained rescuers. Several mechanisms may contribute. Cardiac arrest is often poorly recognized, particularly when agonal breathing is present, and lateral positioning may impede recognition of absent normal breathing. CPR courses may allocate substantial time to RP, reinforce it through practical rehearsal, and fail to correct inappropriate use in simulation. Additionally, the term \"recovery position\" may provide misleading reassurance through framing.\nCONCLUSIONS: Given the importance of chest compressions in OHCA and the uncertain benefits of RP for unconscious patients, risks of inappropriate RP use may outweigh potential benefits. Basic CPR courses should prioritize cardiac-arrest recognition, dispatcher guidance, and chest compressions, while RP should not be a learning objective at the basic level. In extended courses, RP should be contextualized and taught only after CPR competence. The terms 'lateral position' or 'patent airway position' may reduce this effect. Sequential training and further research are needed.",
+  "authors": [
+   "Breckwoldt J",
+   "Mansfeld T",
+   "Böttiger BW"
+  ],
+  "journal": "Int J Emerg Med",
+  "journal_full": "International journal of emergency medicine",
+  "pubdate": "2026 Dec 10",
+  "doi": "10.1186/s12245-026-01458-w",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43166672",
+  "title": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study.",
+  "abstract": "BACKGROUND: Data regarding post-arrest anaesthesia (PAA) and prehospital survival after out-of-hospital cardiac arrest (OHCA) are lacking. We investigated the association between PAA, survival of the event and re-arrest following return of spontaneous circulation (ROSC).\nMETHODS: In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08 million inhabitants from 01/2022 to 12/2024 were screened for OHCA and complemented with German Resuscitation Registry data. Unconscious adults after ROSC were included. Patients with traumatic or anaesthetic-induced cardiac arrest, do-not-resuscitate orders, palliative treatment limitations, or incomplete data were excluded. PAA exposure was defined as administration of any analgesic, hypnotic, or neuromuscular blocking agent after ROSC. The primary outcome was survived event, defined as hospital arrival with ongoing spontaneous circulation. Re-arrest was assessed as a secondary outcome. Propensity score analysis with overlap weights was performed to adjust for baseline differences.\nRESULTS: Among 750 eligible patients, 520 (69.3%) received PAA. In the complete-case population (n = 655), PAA was associated with higher odds of survived event (n = 508 (77.6%); odds ratio (OR): 4.30, 95% confidence interval (CI): 2.34-7.90, p <  0.0001). PAA was also associated with lower odds of re-arrest (n = 262 (40.0%); OR: 0.35, 95% CI: 0.21-0.59, p <  0.0001).\nCONCLUSIONS: PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest. These findings do not suggest an excess risk of reduced early prehospital survival associated with PAA.",
+  "authors": [
+   "Sónyi-Reinker J",
+   "Deicke M",
+   "Fischer D",
+   "Grannemann J",
+   "Hoyer A",
+   "Lohmann J",
+   "Kobiella A",
+   "Varghese LJK",
+   "Strickmann B",
+   "Vaseekaran M",
+   "Pilarczyk K",
+   "Feth M",
+   "Jansen G",
+   "Bökamp J"
+  ],
+  "journal": "Anaesth Crit Care Pain Med",
+  "journal_full": "Anaesthesia, critical care & pain medicine",
+  "pubdate": "2026 Dec 10",
+  "doi": "10.1016/j.accpm.2026.102015",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43164119",
+  "title": "Heat Stroke Management in the Emergency Department: A Protocolized Approach to Rapid Cooling.",
+  "abstract": "Heat stroke is a time-critical environmental emergency in which rapid reduction of core temperature is essential to reduce morbidity and mortality. Although cold-water immersion is the preferred cooling strategy for exertional heat stroke, implementation remains inconsistent due to logistical barriers, including lack of standardized protocols, equipment, and team workflows. We developed a multidisciplinary \"Code Heat Stroke\" protocol to translate emergency medical services and wilderness medicine principles into a practical emergency department response system. The protocol incorporates standardized activation criteria, predefined team roles, dedicated equipment, continuous core temperature monitoring, and rapid cold-water immersion using a standard \"body bag\"/cooling bag with continuous water agitation. This protocol prioritizes immediate cooling for patients with suspected heat stroke and emphasizes that treatment should not be delayed for advanced airway interventions, laboratory testing, imaging, vascular access, or other diagnostic processes. The workflow provides a reproducible approach for team activation, equipment preparation, patient monitoring during immersion, and transition to postcooling management. Practical considerations include ice procurement, monitoring capabilities during immersion, staff education, and adaptation to available resources. The authors describe a case of nonexertional heat stroke utilizing this protocol with a good patient outcome. Rapid cold-water immersion can be integrated into an emergency medicine environment using a standardized, scalable approach. The Code Heat Stroke protocol provides a framework adaptable to urban emergency departments, rural hospitals, athletic venues, military settings, and wilderness medical operations, helping overcome barriers to delivery of timely, evidence-based heat stroke care.",
+  "authors": [
+   "Hanson CG",
+   "Diederich T",
+   "Meyer G",
+   "Briggs AM",
+   "Green K",
+   "Koch E",
+   "Garrett M",
+   "Dodson N",
+   "Dangers J",
+   "Jacobsen R"
+  ],
+  "journal": "Wilderness Environ Med",
+  "journal_full": "Wilderness & environmental medicine",
+  "pubdate": "2026 Dec 10",
+  "doi": "10.1177/10806032261511010",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43159343",
+  "title": "Structuring Paper-Based Japanese Emergency Medical Services Verification Records With Multimodal Large Language Models: Retrospective Evaluation Study.",
+  "abstract": "BACKGROUND: Paper-based emergency medical services (EMS) verification records are widely used for prehospital quality assurance but are difficult to reuse for epidemiological analysis, quality improvement, and downstream clinical data integration. Multimodal large language models (LLMs) may enable direct extraction of structured data from scanned paper forms; however, safe use requires field-level error analysis, identification of high-risk fields, and explicit human verification safeguards.\nOBJECTIVE: This study aimed to develop a pipeline for converting scanned Japanese EMS postevent verification records into structured data sets and to characterize extraction performance, error profiles, and human verification priorities for 2 cloud-based multimodal LLMs and one locally deployed vision-language model under their respective deployment settings.\nMETHODS: We conducted a retrospective evaluation study using 630 ambulance activity verification records from 5 fire departments in Japan, collected from January to December 2024. Gemini 2.5 Pro, Claude Opus 4.6, and Qwen2.5-VL 32B processed the same scanned images using a common prompt and JSON schema covering 183 fields. Two board-certified emergency physicians created the reference standard. We calculated macro accuracy, micro accuracy, restricted-cell micro accuracy, and five-way error counts. Cell-based Wilson CIs were descriptive and did not account for clustering within documents or fields.\nRESULTS: The evaluation included 115,290 document-field cells per model. Preconsensus observed agreement was 94.1% (structured-field Cohen κ 0.94). Micro accuracy was 89.2% (95% CI 89.0%-89.4%) for Gemini 2.5 Pro (Google), 84.2% (95% CI 84.0%-84.4%) for Claude Opus 4.6 (Anthropic), and 80.0% (95% CI 79.8%-80.2%) for Qwen2.5-VL 32B (Qwen Team). Restricted-cell micro accuracy was 84.3% (95% CI 84.0%-84.5%), 77.0% (95% CI 76.7%-77.3%), and 70.0% (95% CI 69.7%-70.3%), respectively. Accuracy was highest for numeric and time-and-distance fields and lowest for free-text and resuscitation-related fields. Restricted-cell accuracy in resuscitation and treatment was 50.4%, 33.9%, and 11.5%, respectively. Hallucination rates were 1.7% (95% CI 1.6%-1.8%), 2.6% (95% CI 2.4%-2.7%), and 1.7% (95% CI 1.5%-1.8%); omission rates were 7.2% (95% CI 7.0%-7.3%), 12.2% (95% CI 11.9%-12.4%), and 18.2% (95% CI 18.0%-18.5%).\nCONCLUSIONS: Multimodal LLMs generated draft structured data from paper-based Japanese EMS verification records, but the results do not support unsupervised clinical or quality-assurance use. Correct empty-cell matches can inflate overall accuracy. Restricted-cell and error-type analyses identify priorities for source-image verification, including free-text, checkbox, circled-selection, and resuscitation-related fields, the last of which should be verified in full before any secondary use. The proposed workflow requires prospective evaluation of reviewer workload and residual error before deployment.",
+  "authors": [
+   "Okamoto J",
+   "Hanato I",
+   "Sekine Y",
+   "Kiyozumi T"
+  ],
+  "journal": "JMIR Med Inform",
+  "journal_full": "JMIR medical informatics",
+  "pubdate": "2026 Dec 09",
+  "doi": "10.2196/112371",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43159012",
+  "title": "Current prehospital STEMI practices in Canada: a survey of paramedic services and partners.",
+  "abstract": "OBJECTIVES: Acute myocardial infarction (MI) is a leading cause of morbidity and mortality in Canada. Patients with an ST-elevation MI (STEMI) require time-sensitive therapy, and paramedics play a key role in their rapid identification and transport. This study aimed to describe current prehospital STEMI practices in Canada.\nMETHODS: We conducted a cross-sectional online survey in 2024 of Canadian partners from both prehospital and in-hospital STEMI care. The survey was developed using prior literature and the Canadian Cardiovascular Society guidelines. We analysed the data using descriptive statistics.\nRESULTS: Of 205 invitations, 130 (63.4% response rate) agreed to participate. Overall, 86.5% of pre-hospital participants reported having a STEMI bypass program/system, with an additional 5.5% indicating a program was in development. Among those with a STEMI program, 90% reported they could transport STEMI patients directly for percutaneous coronary intervention. Prehospital treatment protocols varied widely, with 65% employing multiple prehospital transport protocols. Almost all (97%) prehospital providers could acquire and/or interpret ECGs. There was significant regional variation in how the cardiac catheterization team was activated following STEMI diagnosis. Common reported barriers included ECG transmission issues (56%), catheterization lab staffing (46%), infrastructure support (36%), and timing/availability of percutaneous coronary intervention staff (33%). Over two-thirds of participants reported that their program had a quality assurance component, while 44% received individualized patient outcome data, and 42% contributed data to a STEMI registry.\nCONCLUSION: We found that virtually all paramedic services can acquire a prehospital ECG, and almost all have a STEMI program in place or under development. Most can transport STEMI patients directly for percutaneous coronary intervention. Reported areas for improvement included ECG transmission, catheterization lab staffing/availability, and development of paramedic quality improvement programs. These results can guide future work that builds on these improvements, to further strengthen prehospital STEMI systems and improve patient outcomes.",
+  "authors": [
+   "Buick JE",
+   "Cheskes S",
+   "Austin PC",
+   "Ko DT",
+   "Atzema CL"
+  ],
+  "journal": "CJEM",
+  "journal_full": "CJEM",
+  "pubdate": "2026 Dec 09",
+  "doi": "10.1007/s43678-026-01326-9",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43158144",
+  "title": "Implementation of a Rural Emergency Medical Services Severity-Based Stroke Triage Protocol and Its Association With Destination Selection and Early Care Processes.",
+  "abstract": "BACKGROUND: Bypassing closer hospitals for rural patients with suspected large vessel occlusion stroke may expedite mechanical thrombectomy; however, unnecessary bypass can delay thrombolysis and strain emergency medical services (EMS) resources. We implemented a severity-based EMS stroke triage protocol to optimize destination decisions across 5 rural Michigan counties.\nMETHODS: We conducted a pilot quasiexperimental pre-post study of suspected or confirmed patients with stroke transported by 4 rural EMS agencies following implementation of a severity-based triage protocol. The protocol recommended bypassing local facilities if the Los Angeles Motor Scale score was ≥4, comprehensive stroke center transport time was ≤60 minutes, and thrombolysis would not be delayed. The primary outcome was optimal destination selection (transport to the correct hospital as specified by the protocol). Multilevel logistic regression accounted for patient-level factors and clustering by EMS agency.\nRESULTS: Among 825 EMS-transported cases (538 preimplementation and 287 postimplementation), optimal destination selection increased (66.2% versus 73.2%, P=0.039), whereas overall bypass rates decreased (33.3% versus 24.4%, P=0.008). Following implementation, the odds of computed tomography within 60 minutes of EMS contact increased (adjusted odds ratio [aOR], 1.9 [95% CI, 1.3-2.6]). Among ischemic strokes, thrombolysis delivery increased (aOR, 2.3 [95% CI, 1.2-4.5]), and EMS-to-needle times ≤90 minutes became more frequent (aOR, 3.7 [95% CI, 1.6-8.6]). Mechanical thrombectomy use and timing were unchanged.\nCONCLUSIONS: Implementation of a rural, severity-based EMS triage protocol was associated with improved adherence to guideline-recommended destination selection, reduced local hospital bypass, and accelerated imaging and thrombolysis treatment, without changes in mechanical thrombectomy-related metrics.",
+  "authors": [
+   "Oostema JA",
+   "Miller M",
+   "Khan N",
+   "Khan M",
+   "Reeves MJ"
+  ],
+  "journal": "J Am Heart Assoc",
+  "journal_full": "Journal of the American Heart Association",
+  "pubdate": "2026 Dec 09",
+  "doi": "10.1161/JAHA.126.053959",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43155035",
+  "title": "Exertional heat illness risk factors: A prospective cohort study.",
+  "abstract": "Strenuous activity increases the risk of exertional heat illness (EHI), which can be fatal. Risk factors for EHI are poorly understood, and empirical evidence relies upon retrospective clinical case reviews that lack objective measures and comparator controls. This prospective cohort study investigated the association between risk factors and EHI. Eight hundred and seven military recruits (805 males and 2 females) completed a 10.3 km loaded march [wet bulb globe temperature (WBGT) 11.2°C ± 3.6°C]. In the preceding 3 days, hydration (urine osmolality) and sleep (e.g., actigraphy) were objectively assessed. Questionnaires assessed previous EHI symptoms, acclimatisation, motivation, perceived stress, anxiety and sleep quality, and training records were accessed to determine 4 km fitness time. Mild EHI cases reported exercise-induced headache, dizziness or nausea, and severe EHI cases exhibited CNS disturbance plus hyperthermia (gastrointestinal temperature ≥39.5°C) and/or clinical evidence of end-organ damage. Multinomial logistic regression was adjusted for widely reported EHI risk factors and presented as odds ratios (OR) per interquartile range change (25th-75th percentile) for continuous variables or OR for binary variables. Of the 790 participants included in the analysis, 118 were classified as mild EHI and 40 as severe EHI. Associated with mild EHI were WBGT (OR = 1.471, P = 0.016), 4 km fitness time (OR = 1.747, P = 0.001), previous EHI symptoms (OR = 2.507, P < 0.001), perceived stress (OR = 1.734, P < 0.001) and pre-exercise anxiety (cognitive anxiety OR = 1.975, P < 0.001). Associated with severe EHI were WBGT (OR = 2.411, P < 0.001) and pre-exercise somatic anxiety (OR = 1.676, P = 0.042); there were suggestive associations for 4 km fitness time (OR = 1.652, P = 0.069) and pre-exercise cognitive anxiety (OR = 1.635, P = 0.066). Neither poor pre-exercise hydration nor poor recent sleep were associated with EHI. In conclusion, in a prospective cohort design, EHI was associated with elevated WBGT, lower aerobic fitness and previous EHI symptoms, but not with poor pre-exercise hydration or poor sleep. We also present preliminary evidence that perceived stress and anxiety were associated with EHI after adjustment for other risk factors.",
+  "authors": [
+   "Robinson MR",
+   "Zurawlew MJ",
+   "Tyson HC",
+   "Hemingway R",
+   "Corbett J",
+   "Tipton MJ",
+   "Gould AAM",
+   "Fowler A",
+   "Rawcliffe AJ",
+   "Izard RM",
+   "Roberts AJ",
+   "Walsh NP"
+  ],
+  "journal": "Exp Physiol",
+  "journal_full": "Experimental physiology",
+  "pubdate": "2026 Dec 08",
+  "doi": "10.1113/EP093672",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43175551",
+  "title": "Final Documented Airway Use and Device Transitions in Adult Out-of-Hospital Cardiac Arrest: A Retrospective Descriptive Emergency Medical Services Study.",
+  "abstract": "Background/Objectives: Regional emergency medical services (EMS) records can describe airway use and device transitions during out-of-hospital cardiac arrest (OHCA). We examined final documented endotracheal intubation (ETI) and laryngeal tube (LT) use, their distribution by EMS team type, and documented transitions in adult OHCA. Methods: This retrospective descriptive study used EMS records from Wroclaw and surrounding districts in 2023. Two investigators independently reviewed records, with third-investigator adjudication, and records from the same event were combined. Analyses focused on device distributions and transitions. Death and discontinuation flags were described separately; exploratory regression analyses are reported in the supplement. Results: Screening 1042 EMS response records yielded 823 events: 248 (30.1%) classified as ETI and 575 (69.9%) as LT. LT was recorded in 467/651 (71.7%) basic-team events and 108/172 (62.8%) specialist-team events. Failed ETI followed by LT was documented in 27 events, representing 4.7% of final-LT events and 3.3% of the cohort. A post hoc narrative review identified LT followed by ETI in 13/248 (5.2%) final-ETI events. Complete procedure sequences were not reconstructed for the cohort. Conclusions: LT was the more frequent final documented device in this selected regional cohort. The recorded transitions show that final-device groups include different sequences of care. These findings describe regional airway practice but do not establish comparative device effectiveness.",
+  "authors": [
+   "Raczyński A",
+   "Szarpak L",
+   "Wroblewski P",
+   "Smereka J"
+  ],
+  "journal": "J Clin Med",
+  "journal_full": "Journal of clinical medicine",
+  "pubdate": "2026 Dec 07",
+  "doi": "10.3390/jcm15239600",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43173725",
+  "title": "VR and Game-Based Training for Long-Term Retention of Bystander CPR Skills: A Narrative Review of Randomised Controlled Trials.",
+  "abstract": "Background: Bystander CPR skills decline within months of conventional training. Virtual reality (VR), augmented or mixed reality (AR/MR) and serious games are promoted as scalable training tools, but their effect on long-term retention is uncertain. Methods: We reviewed randomised trials in lay or novice learners comparing VR, AR/MR or game-based CPR training with conventional training, with outcomes ≥1 month after training. Four databases were searched to 1 October 2026; risk of bias was appraised with RoB 2. Results: Six randomised trials (eight reports) were included. After headset VR without a manikin, compressions were shallower than after face-to-face training (-7.7 mm), and willingness to perform CPR was lower at 6 months (71% vs. 81%). A serious game alone caught up with face-to-face training by 3-6 months, and combined with instructor-led training it performed best. VR linked to a manikin gave similar or better skills at 3-12 months. Knowledge and self-efficacy were similar or higher after VR. Five trials were at high risk of bias. Conclusions: VR and games appear comparable to conventional training for retaining knowledge and self-efficacy, but not for psychomotor skill or willingness unless hands-on manikin practice is maintained. They should supplement, not replace, manikin training with spaced refreshers.",
+  "authors": [
+   "Ciorcan M",
+   "Samfireag M",
+   "Hoinoiu B",
+   "Ciudoiu A",
+   "Heredea RE",
+   "Tănase AD",
+   "Popa VT",
+   "Hoinoiu T"
+  ],
+  "journal": "Healthcare (Basel)",
+  "journal_full": "Healthcare (Basel, Switzerland)",
+  "pubdate": "2026 Dec 03",
+  "doi": "10.3390/healthcare14234191",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43181030",
+  "title": "Comparative effectiveness of therapeutic interventions for heatstroke: A systematic review and network meta-analysis.",
+  "abstract": "ObjectiveHeatstroke is a life-threatening condition associated with high mortality, and the comparative effectiveness of available therapeutic interventions has not been quantitatively evaluated. We aimed to compare and rank the associations between therapeutic interventions and all-cause mortality in patients with heatstroke.MethodsWe conducted a systematic review and network meta-analysis of patients with classic or exertional heatstroke. We searched PubMed, Embase, the Cochrane Central Register of Controlled Trials, Web of Science and China National Knowledge Infrastructure from database inception to 3 August 2026. Eligible study designs included randomized controlled trials, prospective and retrospective cohort studies and comparative observational studies. The primary outcome was all-cause mortality. A frequentist random-effects consistency model was used, with a prespecified acknowledgement that the star-shaped network geometry precluded formal inconsistency testing. Surface under the cumulative ranking curve probabilities were calculated to rank interventions. Between-study heterogeneity was assessed using the I2 statistic and τ2. Funnel plot asymmetry was explored solely to assess small-study effects, and the certainty of evidence was rated using the Confidence in Network Meta-Analysis framework.ResultsEight studies involving 2079 patients were included. Seven studies involving 2043 patients and five interventions formed a connected network, and all seven reported in-hospital mortality. Compared with standard care, blood purification was associated with lower mortality (odds ratio, 0.188; 95% confidence interval, 0.072-0.495; P = 0.001), and this association persisted across all sensitivity analyses (odds ratio range, 0.141-0.249; all P ≤ 0.018). A mortality benefit associated with active cooling was observed in the primary analysis (odds ratio, 0.463; 95% confidence interval, 0.225-0.953; P = 0.037) but was not robust. After excluding one study whose control group received rehydration without cooling, the estimate was 0.348 (95% confidence interval, 0.070-1.727; P = 0.196), based on one remaining small study. Dantrolene sodium yielded an inconclusive estimate (odds ratio, 0.321; 95% confidence interval, 0.012-8.244; P = 0.492) derived from a single trial with a zero-event cell; therefore, its ranking does not represent a stable treatment hierarchy. Anticoagulant therapy with antithrombin or thrombomodulin was associated with increased mortality in the crude analysis (odds ratio, 1.336; 95% confidence interval, 1.042-1.713; P = 0.022), but this finding was very likely attributable to confounding by indication and should not be interpreted as a causal effect. Blood purification ranked highest (88.7%), followed by dantrolene sodium (63.2%), active cooling (61.6%), standard care (31.3%) and anticoagulant therapy (5.2%), according to the ranking probabilities; interventions informed by a single study were identified separately to highlight the limited evidence supporting their estimates. No statistical heterogeneity was detected (I2 = 0%, Q = 1.31, df = 3, P = 0.726), although the small number of studies per comparison precludes concluding that clinical homogeneity was established. Funnel plot asymmetry was observed (Egger test, P = 0.005); given the seven studies, this finding was considered exploratory and interpreted only as an assessment of small-study effects. The certainty of evidence was low for blood purification and very low for all other comparisons. A network restricted to randomized controlled trials reproduced the association between blood purification and lower mortality without observational evidence (odds ratio, 0.249; 95% confidence interval, 0.078-0.792; P = 0.018).ConclusionsBlood purification ranked highest according to the ranking probabilities and showed a mortality association that persisted across all sensitivity analyses, although the certainty of this evidence was low. The mortality benefit associated with active cooling in the primary analysis was not robust to the exclusion of a single study with a rehydration-only comparator and should therefore be interpreted with substantial caution. This finding does not undermine the established clinical imperative for rapid cooling. Dantrolene sodium and anticoagulant therapy cannot be ranked reliably based on the available evidence. These findings are preliminary and hypothesis-generating, highlighting the urgent need for large-scale randomized controlled trials.PROSPERO registration: CRD42026154941 (registered 3 August 2026).",
+  "authors": [
+   "Wang D",
+   "Luo J"
+  ],
+  "journal": "J Int Med Res",
+  "journal_full": "The Journal of international medical research",
+  "pubdate": "2026 Dec",
+  "doi": "10.1177/03000605261508907",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43169130",
+  "title": "Ataxia secondary to a different type of stroke: heat stroke-induced cerebellar syndrome - a clinical case report.",
+  "abstract": "Heat stroke is a life-threatening condition associated with multiorgan dysfunction and neurological complications, with the cerebellum being particularly vulnerable to hyperthermic injury. Cerebellar syndrome secondary to heat stroke remains an under-recognized cause of acute ataxia, often mimicking more common etiologies such as stroke or intoxication. We report the case of a previously healthy 50-year-old male pilgrim who collapsed during the annual Hajj pilgrimage in Makkah amid extreme heat (50 °C). He presented with a core body temperature of 41 °C, altered mental status requiring intubation, and elevated liver transaminases. Following recovery of consciousness, the patient developed severe cerebellar signs including ataxic dysarthria, dysmetria, intention tremor, titubation, dysdiadochokinesia, and a profoundly ataxic gait. Comprehensive workup-including brain CT and MRI, autoimmune serology, and thiamine levels (111 nmol/L; normal range: 70-180 nmol/L)-was unremarkable, excluding alternative causes such as stroke, intoxication, or immune-mediated ataxia. Liver enzymes normalized during hospitalization, and the patient showed partial improvement in dysarthria and tremors, though significant axial ataxia persisted. This case highlights the importance of maintaining a high index of suspicion for heat stroke-induced cerebellar syndrome in individuals exposed to extreme environmental heat, even when neuroimaging is normal. Prompt recognition and supportive management are critical. Early diagnosis prevents unnecessary interventions and facilitates appropriate rehabilitation.",
+  "authors": [
+   "Almuntashri FA",
+   "Sef BG",
+   "Algarni MA"
+  ],
+  "journal": "Clin Park Relat Disord",
+  "journal_full": "Clinical parkinsonism & related disorders",
+  "pubdate": "2026",
+  "doi": "10.1016/j.prdoa.2026.100515",
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43168935",
+  "title": "Sex differences in out-of-hospital cardiac arrest outcomes before and during the COVID-19 pandemic: a cohort study from Zhengzhou, China.",
+  "abstract": "BACKGROUND: Studies prior to the COVID-19 pandemic have demonstrated significant sex disparities in out-of-hospital cardiac arrest (OHCA) outcomes, with women experiencing lower survival rates despite comparable rates of return of spontaneous circulation (ROSC). The COVID-19 pandemic profoundly disrupted emergency medical services and reshaped the epidemiology of OHCA. However, whether the pandemic period was associated with changes in the magnitude or pattern of sex disparities remains unknown. This study aimed to compare sex-based differences in OHCA characteristics and outcomes between the pre-pandemic and pandemic periods in Zhengzhou, China. Given China's OHCA survival-to-discharge rate of <1%, prehospital ROSC serves as an early and meaningful endpoint for evaluating resuscitation effectiveness in this setting.\nMETHODS: We conducted a retrospective cohort study of adult non-traumatic OHCA patients treated by the Zhengzhou Emergency Medical Rescue Center. The pre-pandemic cohort included 3,272 patients (July 2017-June 2020) from our previously published study; the pandemic cohort included 1,432 patients (July 2020-December 2022) from newly collected data. Patient characteristics, Utstein variables, and prehospital ROSC were compared between sexes within each period and across periods. The pre-specified primary model was a parsimonious logistic regression model adjusted for age, arrest location, witnessed status, and EMS response time. Bystander CPR, AED use, initial rhythm, and tracheal intubation were considered potential intermediates and were added sequentially. The sex × pandemic period interaction was tested in the parsimonious model. Subgroup analyses stratified by age and initial rhythm were exploratory.\nRESULTS: In the pre-pandemic cohort, women accounted for 27.6% of OHCA patients and had significantly lower ROSC rates than men (1.4% vs. 7.5%, adjusted OR 0.26, 95% CI 0.13-0.53 in the fully adjusted model). In the pandemic cohort, the proportion of female patients increased to 44.2%; ROSC rates for women increased to 3.5% while rates for men decreased to 2.6%. The sex × period interaction was statistically significant in the prespecified parsimonious model (P for interaction = 0.02); the fully adjusted model yielded p = 0.03. This indicates that the observed sex-ROSC association differed across periods; it is interpreted as a temporal association rather than evidence of a specific SARS-CoV-2 biological effect. Sex disparities in bystander CPR, shockable rhythm, and witnessed status persisted during the pandemic, with women continuing to receive lower rates of bystander interventions. Age-stratified analysis suggested that the sex gap narrowing was most pronounced in patients aged ≥65 years; these subgroup estimates are exploratory.\nCONCLUSION: The COVID-19 pandemic period was temporally associated with a significant increase in the proportion of female OHCA patients and a narrowing of the sex gap in prehospital ROSC in Zhengzhou. This narrowing reflected a combination of a relative improvement in ROSC among women (from 1.4% to 3.5%) and a more pronounced deterioration among men (from 7.5% to 2.6%). Although direct data on patients' COVID-19 infection status were unavailable, the observed changes are temporally consistent with the pandemic's differential impact and may reflect a combination of biological, behavioral, and healthcare-system factors. These findings are hypothesis-generating and do not establish that the pandemic itself modified the biological effect of sex. Despite the narrowing of the sex gap, persistent disparities in bystander CPR and Utstein predictors underscore the urgent need for targeted interventions to ensure equitable care.",
+  "authors": [
+   "Zhang R",
+   "Zhang C",
+   "Zhang Z",
+   "Cui R",
+   "Liu X",
+   "Pang F",
+   "Gao J",
+   "Zhang S"
+  ],
+  "journal": "Front Public Health",
+  "journal_full": "Frontiers in public health",
+  "pubdate": "2026",
+  "doi": "10.3389/fpubh.2026.1963627",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43163004",
+  "title": "Participatory action research for a comprehensive multi-level assessment of heat-related illness among Florida's farmworkers.",
+  "abstract": "INTRODUCTION: Heat-related illness (HRI) is a recurring occupational hazard for farmworkers performing demanding outdoor labor. In the United States, crop workers experience heat-related mortality at rates exceeding other industries, yet binding regulatory protections are nonexistent. In Florida, the absence of a finalized federal heat standard and the complete lack of enforceable state requirements or safety enforcement highlight the urgent need for effective interventions. This study used a Participatory Action Research (PAR) approach to evaluate farmworkers' heat stress experiences and inform practical, culturally grounded prevention strategies.\nMATERIALS AND METHODS: A qualitative PAR design engaged farmworkers as co-researchers. Data collection occurred in late 2025 across Florida through 31 individual interviews and 11 focus groups with farmworkers (n = 103), along with 38 interviews with supervisors (total N = 141). Sessions were conducted in English and Spanish to examine risk perceptions and stakeholder knowledge. Transcripts were analyzed using inductive thematic analysis and member checking. A Microsoft Copilot Agent provided structured support for thematic synthesis and cross-stratum comparison, while final interpretation remained author-led.\nRESULTS: Farmworkers reported overlapping stressors that increased HRI vulnerability, including low wages and job insecurity. Immigration concerns and chronic health conditions compounded these risks. Workers recognized common symptoms like dizziness and cramps, but employer-provided training was inconsistent. Supervisors emphasized hydration and rest breaks, yet noted challenges with worker compliance and language barriers. Access to medical care and shade was inequitable. Synthesis showed convergence across workers and supervisors around three barriers: heat prevention depended on supervisory permission and workplace culture; shade and water functioned as essential safety infrastructure; and fear of lost wages discouraged early symptom reporting.\nDISCUSSION: Structural and personal factors jointly shape HRI risk. Although heat awareness exists, workplace pressures and unequal resource access restrict prevention. Workers rely on informal coping mechanisms and peer support, which cannot substitute for systematic protections. Supervisors identified the need for clearer policies and bilingual education. Reducing HRI requires combining worker-centered education with reliable worksite resources. Enforceable policy protections and supportive workplace practices are needed to protect outdoor labor forces.",
+  "authors": [
+   "Diaz J",
+   "Polanco Y",
+   "Christensen C",
+   "López-Quintero C",
+   "Villagomez A"
+  ],
+  "journal": "Front Public Health",
+  "journal_full": "Frontiers in public health",
+  "pubdate": "2026",
+  "doi": "10.3389/fpubh.2026.2002896",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43175156",
+  "title": "Clinical and Anatomical Correlates of Out-of-Hospital Cardiac Arrest in Patients with ST-Elevation Myocardial Infarction.",
+  "abstract": "Background: Out-of-hospital cardiac arrest (OHCA) is a severe manifestation of ST-elevation myocardial infarction (STEMI). This study evaluates clinical and angiographic factors associated with OHCA in STEMI patients undergoing primary percutaneous coronary intervention (PCI). Methods: This retrospective study included consecutive STEMI patients undergoing primary PCI at Rambam Health Care Campus between 2010 and 2024. Clinical and angiographic characteristics were compared by pre-hospital OHCA status using multivariable logistic regression. Results: Among 2176 STEMI patients undergoing primary PCI, 135 (6.2%) experienced pre-hospital OHCA. OHCA patients were younger and had higher admission serum creatinine levels. Infarct-related artery distribution differed significantly (p = 0.005), with more frequent LMCA and LAD and less frequent RCA involvement among OHCA patients. Factors independently associated with OHCA were LMCA (OR 6.03, 95% CI 1.16-31.2), LAD (OR 1.81, 95% CI 1.16-2.8), and higher creatinine (OR 1.44, 95% CI 1.17-1.77). Increasing age (OR 0.97 per year, 95% CI 0.95-0.98) and smoking (OR 0.62, 95% CI 0.42-0.90) were inversely associated with OHCA, potentially reflecting survivor bias and residual confounding. Culprit-lesion location, initial TIMI flow, and number of diseased vessels (one, two, or three), did not differ significantly between groups. 30-day mortality was higher with OHCA (21.5% vs. 5.2%, p < 0.001; adjusted HR 6.00, 95% CI 3.86-9.35). Conclusions: Among STEMI patients undergoing primary PCI, resuscitated OHCA was associated with younger age, higher serum creatinine, and more frequent LMCA or LAD involvementm, as well as higher 30-day mortality. Findings may not be generalizable beyond patients who survived to coronary intervention.",
+  "authors": [
+   "Habib M",
+   "Saad S",
+   "Aronson D"
+  ],
+  "journal": "J Clin Med",
+  "journal_full": "Journal of clinical medicine",
+  "pubdate": "2026 Nov 23",
+  "doi": "10.3390/jcm15239200",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43167821",
+  "title": "Higher temperatures, greater demand for emergency medical services: a case-crossover study in a large urban system.",
+  "abstract": "BACKGROUND: Extreme heat is an increasing public health concern that elevates acute health risks and places additional pressure on emergency medical services (EMS). However, evidence on diagnosis-specific EMS demand during extreme heat remains limited and inconsistent, particularly for identifying vulnerable population subgroups and informing population health preparedness. This study assessed the short-term effects of extreme heat on EMS demand in Wuhan, China, and explored demographic vulnerabilities across heat-sensitive emergency conditions.\nMETHODS: We obtained 43,366 ambulance dispatch records from the citywide EMS system in Wuhan, China, between 1 January 2018 and 30 November 2019. A case-crossover study was used to assess the short-term association between extreme heat and EMS demand. Six diagnostic categories (heart disease, stroke, hypertension, syncope, dyspnea, and convulsion) were grouped into chronic-disease-related emergencies (CREs) or symptom-related emergencies (SREs). Conditional logistic regression with distributed lag nonlinear models was applied to estimate the associations between temperature and EMS demand, with stratified analyses by sex and age. Associations were reported as odds ratios (ORs) with 95% confidence intervals (CIs).\nRESULTS: Extreme heat was associated with increased EMS demand for hypertension (OR = 1.83, 95% CI: 1.33-2.52), syncope (1.55, 1.39-1.74), stroke (1.37, 1.09-1.71), and convulsion (1.33, 1.03-1.70), with a weaker positive association for dyspnea (1.26, 1.01-1.56). The estimate for heart disease (1.18, 0.96-1.46) was positive, although the association was not statistically significant. Stratified analyses suggested generally higher point estimates for CREs among women and participants aged ≥ 65 years, whereas higher estimates for SREs were more often observed among men and participants aged 15-64 years. Formal interaction tests further identified significant sex differences for syncope and convulsion and an age difference for convulsion.\nCONCLUSIONS: This study provides population-based evidence that extreme heat is associated with diagnosis-specific and subgroup-specific patterns of EMS demand. Citywide EMS dispatch data may serve as a useful health information source for heat-related population health monitoring and emergency preparedness. These findings support targeted heat-health prevention strategies, including early warning, protection of vulnerable groups, and adaptive allocation of prehospital emergency resources during extreme heat events.",
+  "authors": [
+   "Zhang T",
+   "Zou Y",
+   "Liu Y",
+   "Feng X",
+   "Xu Y",
+   "Li G"
+  ],
+  "journal": "BMC Health Serv Res",
+  "journal_full": "BMC health services research",
+  "pubdate": "2026 Sep 18",
+  "doi": "10.1186/s12913-026-15611-x",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43155578",
+  "title": "Potential use of double sequential external defibrillation (DSED) in out-of-hospital cardiac arrest as initial strategy - a nationwide assessment.",
+  "abstract": "BACKGROUND: Defibrillation is important for survival in patients with cardiac arrest and shockable arrhythmia, such as ventricular fibrillation and pulseless ventricular tachycardia. Multiple defibrillation attempts may be necessary to achieve return of spontaneous circulation (ROSC), and each failed attempt prolongs time without ROSC. Methods to decrease the time to ROSC should be explored. Ongoing studies investigate early implementation of double sequential external defibrillation (DSED), but the potential effect of such strategies in the Norwegian cardiac arrest population remains unknown. This article investigates the number of patients that meet predefined criteria and represent a potential candidate population for future investigation of initial DSED in Norway.\nMETHODS: This is a retrospective observational cohort study that includes adult patients (aged 18 and older) who experienced out-of-hospital cardiac arrest (OHCA) in Norway over an eight-year period, from 2016 to 2023. The potential candidate population for treatment with initial DSED was identified as patients who received two or more defibrillations during cardiopulmonary resuscitation (CPR).\nRESULTS: Over the eight-year period, 7,280 patients were shocked during CPR. Of these, 4,591 (63%) patients, or 574 patients per year, received two or more defibrillation attempts. Within this group, 1,935 (42%) patients survived the event, and 1,282 (28%) patients survived to 30 days.\nCONCLUSION: Each year, approximately 574 patients required two or more defibrillation attempts and may represent a potential candidate population for future investigation of treatment with initial DSED. These findings indicate a small patient population in investigation of DSED as an initial intervention in OHCA treatment in Norway alone.",
+  "authors": [
+   "Nordviste V",
+   "Lode I",
+   "Tjelmeland IBM",
+   "Kramer-Johansen J",
+   "Rehn M",
+   "Brede JR"
+  ],
+  "journal": "BMC Emerg Med",
+  "journal_full": "BMC emergency medicine",
+  "pubdate": "2026 Sep 18",
+  "doi": "10.1186/s12873-026-01787-2",
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "tier": "any"
+ }
+]
