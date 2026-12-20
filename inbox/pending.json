@@ -544,6 +544,592 @@
   "tier": "all"
  },
  {
+  "pmid": "43214693",
+  "title": "Impact of the COVID-19 pandemic on outcomes in out-of-hospital cardiac arrest with an initial shockable rhythm and extracorporeal cardiopulmonary resuscitation practice in Osaka.",
+  "abstract": "BACKGROUND: The Coronavirus disease 2019 (COVID-19) pandemic has had a significant impact on clinical practices for out-of-hospital cardiac arrest (OHCA) patients. Although the practice of extracorporeal cardiopulmonary resuscitation (ECPR), which requires specialized equipment and resources, may have been affected during the COVID-19 pandemic, the evidence remains limited. This study aimed to evaluate the potential impact of COVID-19 on ECPR practice and patient outcomes in Osaka, Japan.\nMETHODS: This was a post hoc analysis of the Osaka CRITICAL database. We defined the period before 1 April 2020 as the pre-pandemic period and the period on and after 1 April 2020 as the post-pandemic period. We evaluated level change at 1 April 2020, and the trend change between the two periods using regression discontinuity design (RDD) analysis.\nRESULTS: From 1 January 2017 to 31 December 2022, 977 patients were included in the analysis. The median [IQR] age was 61 [50-68] years, and 847 (87%) were men. The level change in 30-day neurologically favourable survival was significantly lower (RR: 0.66 [95% CI: 0.44-0.99]), whereas the trend change was 1.01 [95% CI: 0.99-1.03]. In contrast, the proportion of patients treated with ECMO did not change significantly. The RR for level change was 0.83 [95% CI: 0.62-1.12] and RR for trend change was 1.01 [95% CI: 0.99-1.02].\nCONCLUSIONS: The COVID-19 period was associated with a decrease in 30-day neurologically favourable survival. However, the proportion of patients treated with ECMO did not change between the pre- and post- pandemic periods.",
+  "authors": [
+   "Hamai Y",
+   "Okada Y",
+   "Komukai S",
+   "Yoshimura S",
+   "Yamada T",
+   "Nakao S",
+   "Yoshiya K",
+   "Park C",
+   "Nishimura T",
+   "Ishibe T",
+   "Yamakawa K",
+   "Kiguchi T",
+   "Kishimoto M",
+   "Ninomiya K",
+   "Ito Y",
+   "Sogabe T",
+   "Morooka T",
+   "Sakamoto H",
+   "Hironaka Y",
+   "Onoe A",
+   "Matsuyama T",
+   "Matsui S",
+   "Nishioka N",
+   "Kimata S",
+   "Kawai S",
+   "Makino Y",
+   "Kitamura T",
+   "Iwami T",
+   "CRITICAL Study Group Investigators"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2027 Jan",
+  "doi": "10.1016/j.resplu.2026.101571",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43182538",
+  "title": "Factors associated with public-access defibrillator use in public venues: a retrospective registry-based study with field assessments.",
+  "abstract": "BACKGROUND: Early defibrillation is crucial for the survival of patients with out-of-hospital cardiac arrest (OHCA). Despite efforts toward the widespread installation of public access defibrillators (PADs) in crowded areas, bystander defibrillation rates remain low in many countries. This study aims to evaluate key factors associated with PAD utilization.\nMETHODS: This retrospective cohort study analyzed adult, non-traumatic public OHCA cases in Taichung City from 2023 to 2024 using data from the Taichung Fire Department registry system. AED data were collected from official government websites. Comprehensive on-site assessments of PADs and surveys regarding employee awareness of automated external defibrillators (AEDs) were conducted during field visits.\nRESULTS: Among 76 venues with registered PADs, 26 (34.2%) had documented PAD use before EMS arrival. Locations in the PAD-used group had a significantly higher number of AEDs per site (57.69% vs. 28.00%, p = 0.011), a greater presence of security staff (96.15% vs. 76.00%, p = 0.028), and higher daily human traffic volume (92.31% vs. 54.00%, p < 0.001). In multivariable logistic regression, none of venue-level factors was statistically significant with PAD use after adjustment. Staff in the PAD-used group demonstrated more positive attitudes toward AED operation by the general public (53.85% vs. 42.49%, p = 0.024).\nCONCLUSIONS: AED availability alone may be insufficient to ensure effective PAD utilization, with no venue-level factors reaching statistical significance after multivariable adjustment. Beyond hardware installation, future policies should focus on improving public and staff awareness and optimizing AED placement to facilitate timely AED retrieval and use.",
+  "authors": [
+   "Kang CW",
+   "Chen YJ",
+   "Chen CY",
+   "Ou JH",
+   "Cheng SW",
+   "Liu JY",
+   "Zhong GJ",
+   "Chung YT"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2027 Jan",
+  "doi": "10.1016/j.resplu.2026.101570",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43216611",
+  "title": "Beyond Duration: Hospital-Level Associations and the Sequential Decision to Stop CPR in In-Hospital Cardiac Arrest.",
+  "abstract": "",
+  "authors": [
+   "Artom N"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 19",
+  "doi": "10.1016/j.resuscitation.2026.111442",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43212555",
+  "title": "Reply to \"Daily emergency department volume and in-hospital mortality: the importance of temporal alignment\".",
+  "abstract": "",
+  "authors": [
+   "Raven W",
+   "Smit MD",
+   "Lassen AT",
+   "Candel BGJ",
+   "Gaakeer MI",
+   "Ter Avest E",
+   "Sir Ö",
+   "Lameijer H",
+   "Hessels RAPA",
+   "Reijnen R",
+   "van Zwet E",
+   "de Jonge E",
+   "de Groot B"
+  ],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Dec 18",
+  "doi": "10.1186/s13049-026-01738-7",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43210802",
+  "title": "Watch Out Below! A Comparison of Hiking and Rock Climbing Falls at a Level I Trauma Center.",
+  "abstract": "OBJECTIVES: Given the popularity of hiking and rock climbing, the injury patterns associated with these activities merit investigation. We hypothesize that lower extremity injuries would be more common in hiking and fewer head injuries would be seen in climbing due to helmet use.\nMETHODS: This is an observational study and retrospective review of patients injured in a \"fall from cliff\" (ICD-10 W15.xxx) at a single Level 1 Trauma Center from January 2017 to December 2024. Data collected included: initial vitals, interventions, and transport time/method from field to hospital. Hospital data included injuries, length of stay, interventions, and discharge disposition. The groups were compared using Stata with p < 0.05 as significant.\nRESULTS: The cohort consisted of 127 patients, 51 rock climbers and 76 hikers, with similar demographics. Climbers more frequently used a helmet (65.2% vs. 5.3%, p < 0.001). The median fall distance was similar (20 ft vs. 25 ft, p = 0.682). Field extrication was mostly by helicopter (62.6%) and transport to the hospital by ground ambulance (65.4%). Hikers had more upper extremity injuries (38.2% vs. 19.6%, p = 0.026) and more laceration repairs (39.5% vs 9.8%, p < 0.001). Of the cohort, 22 (17.3%) were discharged from the emergency department while the remainder were admitted to the hospital, with an average length of stay of 4.6 days. Discharge disposition was mainly to home (83.5%), with 12.6% requiring inpatient rehabilitation and 2 mortalities, both climbers.\nCONCLUSIONS: Despite differences in helmet use, the injury pattern and treatment for climbing and hiking were similar, except for hikers having higher rates of lacerations and upper extremity injuries.",
+  "authors": [
+   "Woods BM",
+   "Omidiji L",
+   "McNickle AG"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 18",
+  "doi": "10.1080/10903127.2026.2782727",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43205814",
+  "title": "Etiology-specific prognostic performance of rCAST for neurological outcomes in pediatric patients with post-cardiac arrest syndrome: a nationwide Japanese registry study.",
+  "abstract": "AIM: To assess whether poor neurological outcome risk differs between cardiac and non-cardiac etiologies at the same revised post-Cardiac Arrest Syndrome for Therapeutic hypothermia (rCAST) score after pediatric out-of-hospital cardiac arrest (OHCA).\nMETHODS: We analyzed Japanese Association for Acute Medicine OHCA Registry data (2014-2022) for patients aged <18 years with return of spontaneous circulation and complete rCAST data. Poor neurological outcome was defined as Pediatric Cerebral Performance Category 3-6 at 30 and 90 days. Logistic regression assessed the association of etiology with outcome after adjustment for rCAST. Secondary analyses examined rCAST discrimination, model comparisons, and temporal performance (2014-2017 derivation; 2018-2022 validation).\nRESULTS: Among 356 patients, 96 had cardiac and 260 non-cardiac etiologies. Poor outcomes occurred in 308/356 (86.5%) at 30 days and 280/316 (88.6%) at 90 days. At the same rCAST score, non-cardiac etiology was associated with higher odds of poor outcome (30-day odds ratio, 11.57; 95% CI, 4.11-32.59; 90-day odds ratio, 17.12; 95% CI, 4.86-60.29). At rCAST 14, estimated 30-day risks were 71.9% for cardiac and 96.7% for non-cardiac arrest. rCAST AUCs were 0.918 and 0.925 at 30 and 90 days, respectively. Adding etiology improved model fit in exploratory analyses (both P<0.001), although calibration slopes did not consistently improve. Temporal assessment identified etiology-specific miscalibration.\nCONCLUSION: Non-cardiac etiology was associated with higher model-estimated risk of poor neurological outcome at the same rCAST score. Independent pediatric validation using early bedside etiologic assessment is needed.",
+  "authors": [
+   "Minami S",
+   "Toida C",
+   "Abe T",
+   "Miyagawa T",
+   "Gakumazawa M",
+   "Shinohara M",
+   "Takeuchi I"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1016/j.resuscitation.2026.111439",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43205813",
+  "title": "Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms.",
+  "abstract": "INTRODUCTION: During cardiopulmonary resuscitation (CPR), diastolic blood pressure (DBP) is a key physiologic metric associated with outcomes but requires invasive arterial monitoring. We evaluated the photoplethysmography (PPG) signal acquired from pulse oximetry as a non-invasive indicator of DBP during pediatric in-hospital cardiac arrest (IHCA).\nMETHODS: Children in the ICU-RESUS trial with both invasive BP and pulse oximetry monitoring were studied during the first 10 minutes of CPR of their first event. Time-domain morphological PPG features were extracted from 5-second epochs (30-second as sensitivity analysis), and a Support Vector Machine (SVM) model was developed, with low DBP (<25mmHg in infants; <30mmHg in children ≥1 year) as the positive class. Models, overall and by age-group, were tested on a random 80:20 split and leave-one-site-out, with patient-clustered 95% CIs.\nRESULTS: Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients. Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP. On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52). Age-specific models achieved 0.68 - 0.77 on the random split but 0.40 - 0.52 across sites. Thirty-second epochs gave similar results (0.58 and 0.45).\nCONCLUSION: In this multicenter pilot investigation, PPG waveforms showed a modest signal for low DBP. Device-independent features and prospective validation are needed before clinical use.",
+  "authors": [
+   "Senboyejo TA",
+   "Hershey MA",
+   "Bender D",
+   "Graham K",
+   "Morgan RW",
+   "Reeder RW",
+   "Nadkarni VM",
+   "Berg RA",
+   "Sutton RM",
+   "Nataraj C"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1016/j.resuscitation.2026.111440",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43205812",
+  "title": "When AED Data Change Clinical Management: Clinical Consequences and Cost Implications of Systematic AED data retrieval After Out-of-Hospital Cardiac Arrest.",
+  "abstract": "",
+  "authors": [
+   "Sarkisian L",
+   "Bloch Jessen MM",
+   "Henriksen FL",
+   "Schakow H",
+   "Starck SM",
+   "Jensen JJ",
+   "Gerke O",
+   "Møller JE"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1016/j.resuscitation.2026.111441",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43204742",
+  "title": "Physical Activity Patterns Measured with Accelerometry Among Paramedics at a North Carolina Emergency Medical Services Agency.",
+  "abstract": "OBJECTIVES: Emergency medical services (EMS) clinicians often do not achieve guideline recommended moderate and vigorous physical activity (MVPA; ≥150 min per week). However, objective physical activity data in this population are limited. We investigated physical activity patterns among EMS clinicians using accelerometry.\nMETHODS: We conducted a prospective, observational cohort study among paramedics from a North Carolina third-service EMS agency from 2023 to 2024. Included paramedics actively performed 9-1-1 response patient care. Participants with dual public safety roles (e.g., firefighter) were not included. We collected self-reported demographics and anthropometrics; shift time was recorded from agency records. Participants continuously wore an ActivPAL 4 micro accelerometer on the midline anterior dominant thigh for 7 days, with a minimum valid continuous wear period of 4 days. We describe shift lengths using mode and range, and on-shift burden as median and interquartile range (IQR) proportion of total wear time. The primary outcome was MVPA minutes per 24-h period, described using median and IQR overall, off-shift and on-shift. The key secondary outcome was awake total sedentary time per 24-h period, described similarly.\nRESULTS: The 10 participants were a median age of 31.0 years (IQR 27.2-34.0) and 70% (7/10) were female. The ActivPAL was worn a median of 6 days (IQR 5-7, range 4-7). Most shifts were 12 h (range 5-48 h). The median proportion of wear time spent on-shift was 32% (IQR 20-36%). The overall median MVPA time was 14.2 min per 24-h period (IQR 8.1-18.2 min). The median MVPA off- and on-shift was 10.9 min per 24-h period (IQR 7.7-25.9) and 8.5 min per 24-h period (IQR 7.8-12.5 min), respectively. The median total sedentary time overall, off-shift, and on-shift was 10.8 h per 24-h period (IQR 10.1-12.2 h), 8.9 h per 24-h period (IQR 7.7-10.6 h), and 13.6 h per 24-h period (IQR 11.5-14.1 h), respectively.\nCONCLUSIONS: MVPA time was below guideline recommended duration and sedentary time was high with a pattern toward less activity and higher total sedentary time during on-shift periods. Further investigation is needed to describe the objective physical activity patterns of EMS clinicians, their association with shift burden, and plausible interventions.",
+  "authors": [
+   "Supples MW",
+   "Snavely AC",
+   "Ashburn NP",
+   "Stopyra JP",
+   "Moore JB",
+   "Mahler SA",
+   "Fanning J"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1080/10903127.2026.2757208",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43205937",
+  "title": "Elderly man with acute wrist drop.",
+  "abstract": "",
+  "authors": [
+   "Yasuda M",
+   "Yano H"
+  ],
+  "journal": "Emerg Med J",
+  "journal_full": "Emergency medicine journal : EMJ",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1136/emermed-2026-216354",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43199150",
+  "title": "Incidence, demographics, length of stay and mortality of patients experiencing escalation area and corridor care in UK emergency departments: a prospective observational study.",
+  "abstract": "BACKGROUND: Corridor or hallway care (collectively referred to as escalation areas) in emergency departments (EDs) affects the delivery of safe, high-quality care. Objectives were to quantify the incidence of ED escalation area care, describe affected patients and evaluate associations with hospital length of stay (LOS) and mortality.\nMETHODS: A prospective multicentre observational snapshot study in 139 EDs in England, Wales and Northern Ireland. Demographics were reported descriptively. Logistic regression was used to determine the association between demographics and placement in escalation areas. Instrumental variable analysis was used to describe the association between escalation area care and 28-day all-cause mortality and hospital LOS.\nRESULTS: 50 867 patients were present in EDs. Escalation area care occurred in 95.7% (n=133/139) of EDs, and 34.8% (n=17 718/50 867) of patients experienced this care. Remaining analyses were restricted to patients ≥16 years. Among admitted patients, 68.0% (IQR 40.9%-83.9%) of ED LOS was waiting for an inpatient bed. Older (OR 1.01 per year of age, 95% CIs 1.01 to 1.01) and socioeconomically deprived patients (OR 0.99 per decile less deprived, 95% CIs 0.98 to 1.00) had higher odds of experiencing escalation area care. 60.6% (n=11, 563/19,051) of admitted patients experienced escalation area care, associated with a 22% longer hospital LOS (95% CIs 8 to 40%). Each extra hour of escalation area care was associated with increased 28-day mortality (OR 1.06, 95% CIs 1.01 to 1.20); a number needed to harm of 68 (95% CIs 13 to 417) for every additional 4 hours. Of admitted patients who died within 28 days, 54.2% (n=682/1258) had experienced escalation areas.\nCONCLUSIONS: Escalation area care affected over a third of ED patients and the majority of admitted patients. It disproportionately affected older and socioeconomically deprived patients. It was associated with a longer hospital LOS. Longer times in escalation areas were associated with higher 28-day mortality, although residual confounding cannot be excluded.\nTRIAL REGISTRATION: ISRCTN-The UK's Clinical Study Registry (ref: ISRCTN16396025).",
+  "authors": [
+   "Trainee Emergency Research Network (TERN)"
+  ],
+  "journal": "Emerg Med J",
+  "journal_full": "Emergency medicine journal : EMJ",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1136/emermed-2026-215941",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43197802",
+  "title": "Three-Dimensional Spatiotemporal Modelling of Public Access Defibrillation Network Coverage: A Study of Hong Kong as a Prototype Dense Vertical City.",
+  "abstract": "OBJECTIVES: Public access defibrillation (PAD) coverage is commonly evaluated using two-dimensional (2D) pedestrian network analyses that do not account for floor-level access, multi-level pedestrian infrastructure, or terrain-related travel costs. The impact of these factors on coverage estimates remains unclear. We developed a three-dimensional (3D) spatiotemporal framework for PAD coverage evaluation, applied it to Hong Kong as a case study of a dense, vertically developed urban environment, and compared its results with conventional 2D approaches.\nMETHODS: We used an observational cross-sectional geospatial accessibility study design and analyzed 3,357 registered automated external defibrillators (AEDs) across Hong Kong's 18 districts. Coverage was defined as the proportion of pedestrian street length within high-risk zones reachable within a specified time threshold and was evaluated across 56 time slots over one week. Four scenarios combined two retrieval thresholds (bystander round-trip and dispatcher-activated first-aider one-way) with two time thresholds (180 s and 300 s). The model incorporated 3D pedestrian network topology, terrain-adjusted travel speeds, floor-level access costs, and AED operating hours. Coverage estimates were compared with the conventional 2D model.\nRESULTS: Under the 300-second round-trip retrieval scenario, mean coverage in high-risk zones was 48.1%, ranging from 27.6% in Yuen Long to 71.5% in Central and Western. Coverage declined from 55.7% during daytime hours to 40.5% overnight as AED availability decreased. The dispatcher-activated first-aider model achieved 59.0% coverage at 180 seconds, compared with 22.1% for bystander round-trip retrieval. Compared with the 3D model, the conventional 2D model classified 113.6 km of street segments as covered that were not covered in the 3D analysis, while failing to identify 58.9 km of covered segments.\nCONCLUSIONS: Incorporating vertical accessibility provides a more complete assessment of PAD coverage in complex urban environments. In Hong Kong, substantial spatial and temporal variation in coverage was observed, particularly in residential districts and outside daytime hours. Dispatcher-activated responder models substantially increased estimated coverage, highlighting the potential contribution of responder activation systems alongside AED deployment. The proposed framework is readily transferable to other cities with high-rise development, multi-level pedestrian infrastructure, or complex terrain.",
+  "authors": [
+   "Lo YH",
+   "Hung KK",
+   "Ong ME",
+   "Graham CA"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1080/10903127.2026.2779733",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43196846",
+  "title": "Prehospital Airway Control Trial (PACT): Design and Methods.",
+  "abstract": "OBJECTIVES: Endotracheal intubation (ETI) is the standard in prehospital airway management, yet it is prone to error. Alternatively, supraglottic airways (SGA) are easier to train, faster, and support adequate ventilation and oxygenation. This article describes a recently completed clinical trial protocol that compared standard strategies of invasive airway management to an SGA-first strategy in prehospital trauma patients.\nMETHODS: The Prehospital Airway Control Trial (PACT) was a prospective, open-label, stepped wedge trial of prehospital airway management in adult (≥15 years) trauma patients. We enrolled patients at 12 sites and 24 emergency medical services (EMS) agencies, divided into six steps over seven study periods. The sites were part of the Linking Investigations in Trauma and Emergency Services Network, a consortium of trauma centers that conducts prospective, multicenter, intervention and outcomes research relevant to the Department of Defense. The PACT trial used a stepped wedge study design in which all participating EMS agencies transitioned from their standard airway management strategy to the intervention arm, SGA-first strategy, with some agencies applying the intervention before others. The primary outcome was 24-hour survival among trauma patients with need for an invasive airway. Secondary outcomes included survival to hospital discharge, length of stay, airway management performance, need for rescue airway, and adverse events (pneumonia, acute respiratory distress syndrome, hypotension, hypoxia, superoxia, hypo- and hypercarbia).\nCONCLUSIONS: The PACT trial has implications for civilian and military trauma airway management. Demonstration of improved survival with either strategy would guide policies and resources to help reduce potentially preventable deaths from trauma.",
+  "authors": [
+   "Guyette FX",
+   "Wisniewski A",
+   "Rosario-Rivera B",
+   "Molinaro R",
+   "Silfies L",
+   "Jenkins JW",
+   "Wang HB",
+   "Loveranes MAH",
+   "Sperry JL",
+   "Vincent LE",
+   "Wisniewski SR"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1080/10903127.2026.2741267",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43193352",
+  "title": "A Christmas miracle? Estimating discretionary attendances at emergency departments in England.",
+  "abstract": "BACKGROUND: Demand for emergency care might be expected to reflect the unpredictable occurrence of acute illness and injury, and should therefore be relatively insensitive to social context.\nOBJECTIVE: To determine whether Emergency Department (ED) attendances in England change during the Christmas period, whether any observed changes differ across social groups and whether reductions in attendance are associated with changes in short-term population-level mortality.\nMETHODS: We analysed 8 723 240 adult attendances at National Health Service (NHS) EDs in England between 1 October 2024 and 28 February 2025. Negative binomial regression models estimated changes in daily attendances associated with Christmas and adjacent holidays, adjusting for demographic, clinical, service and temporal factors. National all-cause mortality data were analysed separately by date of occurrence, adjusting for winter trends.\nRESULTS: ED attendances showed a marked reduction on Christmas Day compared with non-holiday periods. In adjusted negative binomial regression models, attendances were 25.1% lower on Christmas Day, with smaller reductions on Christmas Eve (-11.2%), Boxing Day (-6.1%), New Year's Eve (-5.3%), and New Year's Day (-10.0%). Reductions were greatest among non-urgent presentations (triage category P5: -44.8%); and standard acuity (P4: -35.5%) and among walk-in attendances (-38.3%), whereas ambulance arrivals showed little change. A modest post-Christmas rebound did not fully offset the initial decline. Differences across socioeconomic groups were small, although attendance reductions varied more substantially between ethnic groups. Analysis of national mortality data adjusted for season-specific winter trends showed no evidence of excess mortality following Christmas (difference in mean deviation -1.7 deaths/day, 95% CI -10.7 to 7.2; p=0.71).\nCONCLUSION: Christmas Day is associated with a substantial reduction in ED attendances, particularly among lower-acuity and walk-in presentations, without evidence of increased short-term population-level mortality.",
+  "authors": [
+   "Metcalfe D",
+   "Madia J",
+   "Novak A",
+   "Boyle AA",
+   "Hughes TC",
+   "Ray J",
+   "Nicodemo C"
+  ],
+  "journal": "Emerg Med J",
+  "journal_full": "Emergency medicine journal : EMJ",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1136/emermed-2026-216728",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43192624",
+  "title": "Withdrawal of life-sustaining therapy as a mediator of illness severity and mortality after cardiac arrest.",
+  "abstract": "PURPOSE: Pittsburgh Cardiac Arrest Category (PCAC) is an early indicator of post-arrest illness severity. Assigning a higher PCAC (i.e., higher severity) may influence clinicians and surrogates toward choosing withdrawal of life-sustaining therapy (WLST), leading to death, even in patients who may have otherwise recovered. We hypothesized that the relative contribution of WLST to mortality would vary across the spectrum of PCAC and we aimed to quantify the relative contributions of each pathway.\nMETHODS: In this observational cohort study, we identified patients enrolled in our prospective post-arrest registry. We used a chi-square test to determine whether proportions of WLST differ across PCAC scores. We used Fisher's exact test to compare odds of in-hospital mortality between subjects exposed and not exposed to WLST. We then decomposed the total effect of PCAC on mortality into direct biological effects and indirect effects mediated through WLST using causal mediation analysis, adjusting for age, Charlson Comorbidity Index, duration, arrest location, rhythm, witnessed status, bystander CPR, etiology, and initial brain CT features.\nRESULTS: We included 4,715 patients with median age 62 [IQR 51-71] years old, 1,887 (40%) were female, and 3,739 (79%) arrested outside the hospital. The proportion of WLST increased with increasing PCAC score (p < 0.0001), and patients exposed to WLST had substantially lower odds of survival (OR 0.04; 95%CI 0.03 - 0.06). We observed a direct effect that rose substantially with increasing PCAC and an indirect effect that remained constant, thus the proportion mediated by WLST decreased as PCAC scores increased.\nCONCLUSIONS: Given that illness severity was associated with WLST, which was strongly associated with mortality, it is plausible that WLST mediated some of the relationship between PCAC and mortality. While we observed a significant indirect effect, it is unlikely that propensity for WLST in patients with higher PCAC scores explains the association between PCAC and mortality.",
+  "authors": [
+   "Tam J",
+   "Ratay C",
+   "Coppler PJ",
+   "Case N",
+   "Elmer J",
+   "Faiver L",
+   "Steinberg A",
+   "Callaway CW",
+   "Pittsburgh Post-Cardiac Arrest Service Investigators"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1016/j.resuscitation.2026.111430",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43192623",
+  "title": "Cardiac Arrest and Acute Circulatory Collapse in Patients Supported With Durable Left Ventricular Assist Devices: Insights From the FDA MAUDE Database.",
+  "abstract": "AIM: To characterise reports of cardiac arrest and acute circulatory collapse in recipients of durable left ventricular assist devices, focusing on pump status at the event.\nMETHODS: We retrospectively analysed all 114,604 reports in the United States Food and Drug Administration Manufacturer and User Facility Device Experience database for the HeartMate 3 (2017-2026) and the HeartWare ventricular assist device (2012-2026). The principal measure, a power-related pump stop, was defined by a deterministic rule combining device problem codes and narrative terms; other variables were abstracted by a large language model. Two authors reviewed 200 reports (rule positive predictive value 85%, sensitivity 44%).\nRESULTS: Overall, 2,429 reports described cardiac arrest, acute collapse or a patient found deceased; 81.6% had a documented fatal outcome and 47.0% occurred out of hospital. Excluding 105 reports of collapse after planned withdrawal of support or deliberate interruption, the rule identified a power-related pump stop in 577 of 2,324 reports (24.8%; 22.1% of linked events; 20.3% of cardiac-arrest reports), and in 36.3% of out-of-hospital versus 12.2% of in-hospital reports. Among 691 stops identified by the language model, most involved disconnection of the driveline or power sources (63.4%) or battery depletion (25.0%); as abstracted by the model, the stop was stated to precede the collapse in 170, and recovery after pump restart was documented in 134.\nCONCLUSIONS: In these reports, a power-related pump stop was documented in about one in four. The findings are consistent with current guidance to check pump function and power at the outset of resuscitation.",
+  "authors": [
+   "Haskiah F",
+   "Hamza S",
+   "Yassin M",
+   "Murad O",
+   "Arow Z",
+   "Younis A"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1016/j.resuscitation.2026.111429",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43192622",
+  "title": "Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.",
+  "abstract": "BACKGROUND: Microbiologically confirmed infectious complications in the intensive care unit (ICU) after cardiac arrest and temperature management are incompletely characterized. The targeted hypothermia versus targeted normothermia after out-of-hospital cardiac arrest trial (TTM2) provides an opportunity to describe these infections in a large international cohort. This study aimed to describe the microbiological etiology and temporal patterns of sepsis and pneumonia in out-of-hospital cardiac arrest (OHCA) patients.\nMETHODS: This was a post hoc analysis of the TTM2 trial randomizing OHCA patients to hypothermia at 33°C or to normothermia with early treatment of fever (defined as ≥ 37.8°C). Criteria for defining severe infectious complications were established prior to the trial, and microbiological samples were obtained at discretion of the treating physician at each site. Microbiology results were reviewed to assess clinical significance.\nRESULTS: Of 1,861 patients, 182 patients (10%) were diagnosed with sepsis or septic shock, and 652 patients (35%) were diagnosed with pneumonia. Among 182 patients with sepsis or septic shock, 76 (42%) had at least one clinically relevant pathogen in blood cultures. Of the 652 patients with diagnosed pneumonia, 412 (63%) had a confirmed pathogen with clinical relevance in lower respiratory cultures. Staphylococcus aureus was the most frequently identified pathogen, while Gram-negative bacteria were most common overall among positive cultures.\nCONCLUSION: In this large post hoc analysis of OHCA patients, infectious complications were common, with substantial microbiological heterogeneity. Staphylococcus aureus was the most prevalent pathogen while Gram-negative bacteria were most common among positive cultures. These findings may inform empirical antimicrobial strategies.",
+  "authors": [
+   "Rahim R",
+   "Dankiewicz J",
+   "Nielsen N",
+   "Ljungquist O",
+   "Wise MP",
+   "Keeble TR",
+   "Jakobsen JC",
+   "Haenggi M",
+   "Cariou A",
+   "Levin H",
+   "Friberg H",
+   "Thomas M"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1016/j.resuscitation.2026.111432",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43192621",
+  "title": "Start of resuscitation before arrival of the emergency medical services (EMS) system determines survival after out-of-hospital cardiac arrest (OHCA): Cohort analysis of bystander and first responder CPR from the German Resuscitation Registry.",
+  "abstract": "",
+  "authors": [
+   "Harding U",
+   "Seewald S",
+   "Fischer M",
+   "Genzwürker H",
+   "Popp E",
+   "Knapp J",
+   "Gretenkort P",
+   "Reifferscheid F",
+   "Bathe J"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1016/j.resuscitation.2026.111431",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43191868",
+  "title": "Association of Ambulance Transport With Acute Coronary Syndrome and Exploratory Evaluation of Its Addition to HEART and TIMI Scores: A Retrospective Study.",
+  "abstract": "OBJECTIVES: Early identification of acute coronary syndrome (ACS) remains challenging, and established clinical risk scores, including HEART and TIMI, do not incorporate prehospital characteristics such as mode of arrival. This study aimed to evaluate the association between ambulance transport and ACS diagnosed during the index emergency department (ED) evaluation among adults presenting with chest pain and to explore whether incorporating ambulance transport into HEART and TIMI scores improves discrimination.\nMETHODS: This retrospective study included adults presenting to a tertiary ED with chest pain between July 2024 and April 2025. Patients were categorized according to ambulance transport or self-presentation. The independent association between ambulance transport and ACS was assessed using multivariable logistic regression. In a secondary exploratory analysis, one point for ambulance transport was added to the original HEART and TIMI scores. Original and modified scores were compared as continuous variables using receiver operating characteristic curve analysis. Modified scores were not used for clinical risk stratification, disposition decisions, or ACS diagnosis.\nRESULTS: Among 670 patients, 337 (50.3%) were transported by ambulance and 333 (49.7%) presented independently. Overall, 289 patients (43.1%) were diagnosed with ACS. ACS prevalence was significantly higher among ambulance-transported patients (62.3% vs. 23.7%, p < 0.001). Ambulance transport was independently associated with ACS (adjusted OR, 4.87, 95% CI, 3.34-7.12, p < 0.001). The AUCs for HEART and modified HEART were 0.943 (95% CI, 0.926-0.960) and 0.946 (95% CI, 0.926-0.962), respectively. Corresponding AUCs for TIMI and modified TIMI were 0.878 (95% CI, 0.853-0.902) and 0.897 (95% CI, 0.875-0.920), respectively.\nCONCLUSIONS: Ambulance transport was independently associated with ACS diagnosed during the index ED evaluation among patients presenting with chest pain. Adding ambulance transport resulted in a small, nonsignificant increase in the AUC of HEART and a statistically significant increase in the AUC of TIMI. These exploratory findings do not support modification of established HEART or TIMI clinical risk categories without prospective and independent validation.",
+  "authors": [
+   "Baysal R",
+   "Çolak T",
+   "Şener K",
+   "Çakır A",
+   "Polatdemir E",
+   "Veske S",
+   "Paltacı S",
+   "Beydilli İ"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1080/10903127.2026.2780823",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43191863",
+  "title": "The Paramedic Evaluation for Acute COPD Exacerbation (PEACE) Intervention: A Pilot Clinical Trial.",
+  "abstract": "OBJECTIVES: Chronic obstructive pulmonary disease (COPD) is the third leading cause of death worldwide. Timely, guideline-concordant care reduces exacerbation severity, hospitalization, and mortality, but longitudinal COPD care remains reactive and fragmented. Mobile integrated health care (MIH) programs recognize and operationalize the historically undesignated overlap of longitudinal and episodic care by deploying clinicians such as community paramedics (CPs) to deliver care directly in the home, extending both routine monitoring and on-demand acute response beyond traditional ambulatory infrastructure. Few trials have evaluated MIH-delivered COPD care. This study evaluates the feasibility of the Paramedic Evaluation for Acute COPD Exacerbation (PEACE) intervention, an MIH program delivering structured home visits to adults with COPD as a supplement to ambulatory care.\nMETHODS: This pragmatic, single-arm, nonrandomized experimental feasibility study enrolled adults ≥40 years old recently hospitalized for COPD exacerbation during a 12-month pilot period. Post-acute (targeted for day 1-3 after discharge), monitoring (day 30), and on-demand acute (ad hoc) home visits were delivered by CPs. Primary feasibility outcomes, reported descriptively, were recruitment, retention, and adverse event (AE) rate and relatedness. Secondary outcomes included protocol fidelity. Exploratory clinical outcomes, summarized descriptively, included change in emergency department (ED) visits over 6 months and in COPD Assessment Test (CAT) score.\nRESULTS: Of 33 patients screened, 25 (75.8%; 4.2 participants/month) enrolled. Twenty (80%) completed all study activities. Ten AEs occurred (5 hospitalizations, 2 ED visits, 2 deaths, 1 other); none were attributed to the study protocol. Documented protocol fidelity was 96.4% when rated for completion of clinical activities across visit types. Median change in CAT score was -3 points (95% CI -5.5 to -1; n = 18), and median change in ED visits was -0.5 (95% CI -1 to 0; n = 22).\nCONCLUSIONS: The PEACE pilot trial demonstrated the feasibility of embedding a clinical trial leveraging a CP-delivered COPD intervention within an MIH program. It met prespecified benchmarks for recruitment, retention, fidelity, and safety. These findings support proceeding to a fully powered randomized controlled trial. (NCT07072039).",
+  "authors": [
+   "O'Connor L",
+   "Ferranto J",
+   "Perinne R",
+   "Frieswick A",
+   "Li X",
+   "Ulintz A",
+   "Rowe J",
+   "Moreland K",
+   "Soni A"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1080/10903127.2026.2780824",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43191862",
+  "title": "Agency-level analgesia practices are associated with pain relief following injury: an ecological analysis.",
+  "abstract": "OBJECTIVES: Pain management is a core component of prehospital trauma care, yet oligoanalgesia is common and substantial variability in the achievement of pain relief exists between EMS agencies. The agency-level factors associated with clinically significant pain relief remain poorly understood. We aimed to evaluate the association between agency-level delivery of pharmacologic and non-pharmacologic analgesia and the proportion of injured patients with severe pain who achieved clinically significant pain relief in the prehospital setting.\nMETHODS: We performed an observational study and retrospective ecological analysis using the 2024 ESO Data Collaborative research dataset. We included trauma patients encountered during 9-1-1 responses who had an initial pain severity score >7/10 and were transported by EMS. We defined clinically significant pain relief as a reduction of >2 points on a 0-10 numeric rating scale. To estimate the association between agency-level delivery of pharmacologic and non-pharmacologic analgesia and the proportion of patients achieving clinically significant pain relief, we fit generalized linear models adjusted for patient, encounter, and agency-level characteristics.\nRESULTS: The primary analysis included 2,071 EMS agencies. The median agency-level proportion of patients who achieved clinically significant pain relief was 34% (IQR 19-50%). Each 10% increase in pharmacologic and non-pharmacologic analgesia administration was associated with absolute increases in clinically significant pain relief of 6.6% (95% CI 5.5-7.8) and 11.8% (95% CI 9.7-12.9), respectively. Findings were consistent in analyses restricted to patients with at least two documented pain severity scores. Opioids were administered more often than any other pharmacologic treatment and splinting was performed more often than other non-pharmacologic interventions.\nCONCLUSIONS: Agencies that delivered more pharmacologic and non-pharmacologic analgesia achieved higher rates of clinically significant pain relief among injured patients with severe pain. Wide variability in agency-level performance appeared to reflect differences in whether patients received pain management rather than differences in pain reassessment documentation.",
+  "authors": [
+   "Smida T",
+   "Murphy S",
+   "Washick M",
+   "Jarvis J",
+   "Redlener M",
+   "Corey L",
+   "Wyatt S",
+   "Cordi H",
+   "Crowe RP",
+   "Dorsett M"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1080/10903127.2026.2759768",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43191855",
+  "title": "A response to \"Between Hemorrhage and Harm: Complications of the Abdominal Aortic and Junctional Tourniquet-Stabilized\".",
+  "abstract": "",
+  "authors": [
+   "Taylor CR",
+   "Smith TN",
+   "Parker P"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1080/10903127.2026.2779732",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43191854",
+  "title": "Prehospital Tourniquets in Civilian Trauma Care: Ten Years of Experience from the Central Denmark Region, a Scandinavian EMS System.",
+  "abstract": "OBJECTIVES: To describe civilian prehospital tourniquet (PHTQ) use in the Central Denmark Region and explore differences in patient characteristics, subsequent management, and outcomes according to the initial applier.\nMETHODS: This observational retrospective regional cohort study included patients with documented PHTQ application for extremity haemorrhage between April 1, 2015, and November 30, 2024. Cases were identified through searches of prehospital records and confirmed by manual review of prehospital and hospital records, including applications removed or converted before hospital arrival. Patient characteristics, bleeding control, subsequent management, interventions, complications, and survival were compared across emergency medical services (EMS), police, and layperson groups. Comparisons were exploratory and unadjusted.\nRESULTS: Among 211 patients, initial PHTQs were applied by EMS in 111 (52.6%), police in 44 (20.9%), and laypeople in 56 (26.5%). Police applications more often involved violence, whereas layperson applications predominantly involved accidents. Self-harm accounted for 38 cases (18.0%) and non-traumatic bleeding for eight (3.8%). Initial bleeding control was documented in 91.0%, 95.5%, and 75.0% of EMS, police, and layperson applications, respectively (p = 0.004). The corresponding proportions undergoing prehospital loosening were 18.3%, 39.5%, and 53.6% (p < 0.001), and conversion or replacement occurred in 0.0%, 4.5%, and 39.3% (p < 0.001). Bleeding control after all tourniquet (TQ) interventions was recorded in 79.3%, 68.2%, and 83.9%, respectively (p = 0.16). Median TQ duration was 55, 40, and 29 minutes, respectively (p = 0.008). Subsequent treatment and resource use differed across groups. Two nerve injuries were considered potentially related to TQ use. Thirty-day survival was 199/210 (94.8%). Identified applications increased over the study period.\nCONCLUSIONS: Civilian PHTQ use occurred in different clinical circumstances across initial-applier groups. Layperson-applied TQs had lower documented initial bleeding control and more frequent subsequent modification, without evidence of a between-group difference in bleeding control after all TQ interventions. These findings support attention to application technique, appropriate indication, EMS reassessment, and structured documentation.",
+  "authors": [
+   "Forslund Hoberg von Benzon K",
+   "Fjølner J",
+   "Gude MF"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1080/10903127.2026.2780112",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43186844",
+  "title": "Prognostic and Physiological Interpretation of EtCO2 During i-gel Ventilation Remains Uncertain.",
+  "abstract": "",
+  "authors": [
+   "Serfözö PD",
+   "Beysard N",
+   "Pasquier M"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 14",
+  "doi": "10.1016/j.resuscitation.2026.111433",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43189564",
+  "title": "Comparative Performance of Hs-cTnT and Hs-cTnI in the ESC 0/1-Hour Algorithm in Rural Northern Japan: A Multicenter Prospective Study.",
+  "abstract": "AIM: Rural regions in northern Japan often lack on-site cardiologists and require long-distance inter-hospital transport, making early rule-out of non-ST-elevation myocardial infarction (NSTEMI) essential. Although the European Society of Cardiology (ESC) 0/1-hour algorithm using high-sensitivity cardiac troponin (hs-cTn) is validated internationally, evidence from Japanese rural emergency departments (EDs) and direct comparisons of hs-cTnT and hs-cTnI within the same cohort remain limited. This study evaluated the diagnostic performance and clinical utility of the ESC 0/1-hour algorithm using both assays in geographically isolated EDs.\nMETHODS: We conducted a prospective multicenter study at four rural hospitals from 2019 to 2023. Adult patients with suspected ischemic chest pain without ST elevation were enrolled. hs-cTnT and hs-cTnI were measured at presentation and 1 h later, and patients were classified into rule-out, observe, or rule-in categories. Primary outcomes were sensitivity and negative predictive value (NPV) for NSTEMI; secondary outcomes were 30-day major adverse cardiovascular events (MACE).\nRESULTS: Among 121 patients, 11 (9.1%) had NSTEMI. Using hs-cTnT, 43.2% were triaged to rule-out with an NPV of 100%. Using hs-cTnI, 28.1% were triaged to rule-out, also with an NPV of 100%. No rule-out patients experienced 30-day MACE. The rule-in group included non-ischemic diagnoses. hs-cTnT classified more patients into rule-out than hs-cTnI.\nCONCLUSION: The ESC 0/1-hour algorithm safely ruled out NSTEMI, though the small number of events limits precision. hs-cTnT identified more patients suitable for early discharge, suggesting operational advantages in resource-limited settings.",
+  "authors": [
+   "Sato H",
+   "Kawaguchi S",
+   "Ito A",
+   "Sunada D",
+   "Okada M"
+  ],
+  "journal": "Acute Med Surg",
+  "journal_full": "Acute medicine & surgery",
+  "pubdate": "2026",
+  "doi": "10.1002/ams2.70185",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43188256",
+  "title": "Validation, clinical utility, and strategic implementation of the Pediatric Polytrauma CT-Indication (PePCI) score: a multicenter analysis of the TraumaRegister DGU®.",
+  "abstract": "BACKGROUND: Injuries remain the leading cause of death in children and adolescents across high-income countries. Whole-body computed tomography (WBCT) is widely utilized in pediatric trauma resuscitation, yet its liberal application exposes children to cumulative ionizing radiation and an elevated lifetime attributable malignancy risk. Existing criteria rely heavily on the injury mechanism, which demonstrates low specificity for identifying life-threatening anatomical lesions. We previously developed the Pediatric Polytrauma CT-Indication (PePCI) score, a physiology-based algorithm designed to guide imaging utilization. This study externally validates the PePCI score in a large multicenter registry cohort.\nMETHODS: A retrospective multicenter registry analysis was conducted using the TraumaRegister DGU® (TR-DGU), including pediatric and adolescent patients (≤16 years, Abbreviated Injury Scale ≥ 2) treated in Germany, Austria, or Switzerland between 2014 and 2023. Sequential exclusions comprised documentation via basic dataset only, age > 16 years, inter-hospital transfers, and records with incomplete data on any PePCI component. The PePCI score (range 0-17 points) integrates the corrected Glasgow Coma Scale (cGCS), BE, initial unconsciousness, eFAST status, and the number of affected body regions. Patients were stratified into three risk categories: low (score 0-4), intermediate (5-10), and high (>10). The primary discriminative endpoint was severe anatomical injury (Injury Severity Score [ISS] ≥24).\nRESULTS: Of 8,041 included patients (mean age 11.2 years; 65.8% male), 4,330 (53.9%), 2,089 (26.0%), and 1,622 (20.2%) were classified as low-, intermediate-, and high-risk, respectively. Mean ISS increased progressively from 11.0 ± 6.2 (low-risk) to 18.2 ± 9.4 (intermediate-risk) and 28.4 ± 15.7 (high-risk), with ISS ≥ 24 present in 5.7%, 25.9%, and 62.6% of cases, respectively. Mortality was 0.1%, 1.2%, and 24.7%, respectively, with 93.0% of all deaths occurring in the high-risk group. The PePCI score discriminated severe injury (ISS ≥ 24) with an AUC of 0.844 (95% CI 0.832-0.856). A PePCI threshold > 4 demonstrated a sensitivity of 86.4% and an NPV of 94.3% for ISS ≥ 24, while higher threshold > 10 achieved high specificity of 90.3%. Despite near-zero mortality in the low-risk group, 53.9% of these patients underwent WBCT (n = 2,334). WBCT utilization rates increased across tiers to 75.1% in the intermediate-risk group and 78.5% in the high-risk group.\nCONCLUSIONS: The PePCI score demonstrates external validity for stratifying injury severity and mortality in pediatric trauma room activations. Stratification effectively discriminates high-risk patients requiring immediate WBCT from a low-risk cohort exhibiting minimal mortality in whom conservative or selective diagnostics may be safely considered. Implementing physiology-based scoring aligns pediatric trauma workflows with ALARA and ALADAIP radiation protection principles.",
+  "authors": [
+   "Wintges K",
+   "Maack C",
+   "Strahl A",
+   "Frosch KH",
+   "Lefering R",
+   "Cramer C"
+  ],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Dec 11",
+  "doi": "10.1186/s13049-026-01729-8",
+  "pub_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Validation Study"
+  ],
+  "tier": "all"
+ },
+ {
   "pmid": "43147917",
   "title": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces.",
   "abstract": "This is the annual summary of the International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations; a comprehensive review was completed in 2025. This latest summary addresses the most recent published resuscitation evidence reviewed by International Liaison Committee on Resuscitation task forces, including Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid. Members from these 6 task forces assessed the certainty of the evidence using Grading of Recommendations Assessment, Development, and Evaluation criteria, and their statements include consensus treatment recommendations. Highlights from task force discussions and insights into how decisions regarding treatment recommendations were made are provided in the Justification and Evidence-to-Decision Framework Highlights sections. The task forces also listed priority knowledge gaps for further research.",
@@ -854,6 +1440,140 @@
    "Journal Article",
    "Observational Study",
    "Multicenter Study"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43206013",
+  "title": "Interpreting Social Vulnerability and Out-of-Hospital Neurologic Emergency Identification.",
+  "abstract": "",
+  "authors": [
+   "Öner M",
+   "Altundağ İ"
+  ],
+  "journal": "Ann Emerg Med",
+  "journal_full": "Annals of emergency medicine",
+  "pubdate": "2027 Jan",
+  "doi": "10.1016/j.annemergmed.2026.07.035",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43203494",
+  "title": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF.",
+  "abstract": "",
+  "authors": [
+   "Muser D",
+   "Frankel DS",
+   "Marchlinski FE"
+  ],
+  "journal": "JAMA",
+  "journal_full": "JAMA",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1001/jama.2026.26077",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43203467",
+  "title": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF.",
+  "abstract": "",
+  "authors": [
+   "Gräni C"
+  ],
+  "journal": "JAMA",
+  "journal_full": "JAMA",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1001/jama.2026.26080",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43203448",
+  "title": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF-Reply.",
+  "abstract": "",
+  "authors": [
+   "Selvanayagam JB",
+   "Ganesan A",
+   "Hillis GS"
+  ],
+  "journal": "JAMA",
+  "journal_full": "JAMA",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1001/jama.2026.26083",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43186068",
+  "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+  "abstract": "AIM: The \"2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy\" provides recommendations to guide clinicians in the management of patients with hypertrophic cardiomyopathy.\nMETHODS: A comprehensive literature search was conducted from September 14, 2022, to November 22, 2022, encompassing studies, reviews, and other evidence on human subjects that were published in English from PubMed, EMBASE, the Cochrane Library, the Agency for Healthcare Research and Quality, and other selected databases relevant to this guideline. Additional relevant studies, published through May 23, 2023, during the guideline writing process, were also considered by the writing committee and added to the evidence tables, where appropriate.\nSTRUCTURE: Hypertrophic cardiomyopathy remains a common genetic heart disease reported in populations globally. Recommendations from the \"2020 AHA/ACC Guideline for the Diagnosis and Treatment of Patients With Hypertrophic Cardiomyopathy\" have been updated with new evidence to guide clinicians.",
+  "authors": [
+   "Ommen SR",
+   "Ho CY",
+   "Asif IM",
+   "Balaji S",
+   "Burke MA",
+   "Day SM",
+   "Dearani JA",
+   "Epps KC",
+   "Evanovich L",
+   "Ferrari VA",
+   "Joglar JA",
+   "Khan SS",
+   "Kim JJ",
+   "Kittleson MM",
+   "Krittanawong C",
+   "Martinez MW",
+   "Mital S",
+   "Naidu SS",
+   "Saberi S",
+   "Semsarian C",
+   "Times S",
+   "Waldman CB"
+  ],
+  "journal": "Circulation",
+  "journal_full": "Circulation",
+  "pubdate": "2026 Dec 14",
+  "doi": "10.1161/CIR.0000000000001499",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43197445",
+  "title": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial.",
+  "abstract": "IMPORTANCE: Fentanyl overdoses are a major contributor to premature mortality in the US. Prior research has demonstrated that fentanyl test strips (FTSs) have high acceptability among people who use drugs (PWUD), yet few studies have evaluated their effect on overdose.\nOBJECTIVE: To determine whether a behavioral intervention involving standardized overdose prevention education plus FTS training and distribution for personal use could reduce rates of nonfatal overdose among PWUD compared with standardized overdose prevention alone.\nDESIGN, SETTING, AND PARTICIPANTS: This randomized clinical trial was conducted in Rhode Island. Participants were enrolled between September 3, 2020, and February 24, 2023, and followed up for 15 months. Participants, who were recruited from 2 community-based syringe services programs, were aged 18 to 65 years and self-reported use of unregulated substances in the past 30 days. A modified intention-to-treat (mITT) analysis was performed from November 2024 to December 2025.\nINTERVENTION: Participants were randomly assigned 1:1 to the intervention or a control condition. Individuals in the intervention group received approximately 30 minutes of fentanyl overdose education with FTS training and distribution. Participants in the control group received brief (<15 minutes) standardized overdose prevention education. All participants received up to 3 booster sessions.\nMAIN OUTCOMES AND MEASURES: The primary end point was 1 or more nonfatal, unintentional drug overdoses during the 15-month follow-up period. Incidence of nonfatal overdose from 3 data sources was compared: self-reported overdoses at the 6-month and 12-month visits and linked administrative data to statewide emergency medical services records and emergency department encounters for nonfatal overdoses. Kaplan-Meier methods were used to compare the cumulative incidence of nonfatal overdose between the 2 treatment arms, and accelerated failure time models were used to estimate hazard ratios (HRs). Secondary analyses considered drug overdose deaths.\nRESULTS: A total of 491 participants (mean [SD] age, 43.2 [11.2] years; 314 cisgender men [64.2%]) were included in the mITT analysis. The 15-month cumulative incidence of nonfatal overdose was 19.5% (95% CI, 14.4%-24.4%) in the intervention group and 13.7% (95% CI, 9.2%-17.9%) in the control group, resulting in a risk difference of 5.9 (95% CI, -0.6 to 12.4) percentage points (P = .08). Multivariable models suggested no effect of the intervention on nonfatal overdose (adjusted HR, 1.23; 95% CI, 0.75-2.03; P = .41). In secondary end point analyses, drug overdose deaths were 68% lower in the intervention group, but the finding was not statistically significant (adjusted HR, 0.32; 95% CI, 0.10-1.05; P = .06).\nCONCLUSIONS AND RELEVANCE: In this randomized clinical trial of PWUD, an intervention involving FTS distribution did not decrease rates of nonfatal overdose in a setting where fentanyl is commonly consumed.\nTRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT04372238.",
+  "authors": [
+   "Marshall BDL",
+   "Li Y",
+   "Goldman JE",
+   "Park CJ",
+   "Macmadu A",
+   "Rich JD",
+   "Green TC",
+   "Buxton JA",
+   "Hadland SE",
+   "Sherman SG",
+   "Biello KB"
+  ],
+  "journal": "JAMA Netw Open",
+  "journal_full": "JAMA network open",
+  "pubdate": "2026 Dec 01",
+  "doi": "10.1001/jamanetworkopen.2026.48847",
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
   ],
   "tier": "filtered"
  },
@@ -1197,6 +1917,368 @@
   "pub_types": [
    "Journal Article",
    "Observational Study"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43213395",
+  "title": "Predicting 2-day mortality in the pre-hospital setting: A retrospective cohort study comparing the New Zealand Early Warning Score (NZEWS) and paramedic triage Status Codes.",
+  "abstract": "OBJECTIVE: To investigate whether the New Zealand Early Warning Score (NZEWS) has greater diagnostic accuracy than current clinical triage Status Codes for predicting 2-day mortality in the Aotearoa New Zealand pre-hospital setting.\nMETHODS: A retrospective cohort study used de-identified data from the Aotearoa New Zealand Paramedic Care Collection. Records from patients attended by the Hato Hone St John ambulance service between 1 July 2022 and 31 December 2022 were screened for eligibility. Included patients were adults (≥15 years) transported to hospital with a complete set of initial vital signs and an initial clinical triage Status Code. NZEWS was applied retrospectively and compared with clinical triage Status Codes for predicting 2-day mortality using area under the receiver operating characteristic curve (AUROC), sensitivity, specificity, positive predictive value and negative predictive value. The optimal NZEWS threshold was identified using the best balance of sensitivity and specificity. Secondary analyses used Chi-square and Mann-Whitney U tests to describe demographic differences, while logistic regression examined associations between demographic and contextual factors and 2-day mortality.\nRESULTS: The study included 125,278 patients. Both NZEWS and clinical triage Status Codes were strongly associated with 2-day mortality. NZEWS demonstrated superior diagnostic accuracy (AUROC 0.80, 95% CI 0.79-0.81) compared with clinical triage Status Codes (AUROC 0.74, 95% CI 0.73-0.76; DeLong test: Z = 9.66, p < 0.001). The optimal NZEWS threshold for predicting 2-day mortality was lower than previously reported high-risk thresholds (score of 6), identifying more at-risk patients but increasing over-triage. Older age, Māori and Pacific ethnicity and rurality were independently associated with increased 2-day mortality.\nCONCLUSION: NZEWS outperformed clinical triage Status Codes in predicting 2-day mortality, identifying more at-risk patients at the cost of increased over-triage. NZEWS may support earlier recognition of high-risk patients in the pre-hospital setting, although further research is needed to refine thresholds and guide implementation.",
+  "authors": [
+   "Naylor D",
+   "Dicker B",
+   "Howie G",
+   "Swain A",
+   "Todd V"
+  ],
+  "journal": "Paramedicine",
+  "journal_full": "Paramedicine",
+  "pubdate": "2027 Jan",
+  "doi": "10.1177/27536386261484073",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43213385",
+  "title": "Conceptualisations of the roles and competencies of ambulance drivers in emergency medical services: A scoping review.",
+  "abstract": "BACKGROUND: The ambulance-driving function is essential to safe and timely emergency medical services (EMS). However, competencies associated with ambulance driving remain fragmented and vary across EMS workforce models, in which driving may be performed by dedicated ambulance drivers or incorporated into broader roles such as emergency medical technicians and paramedics.\nAIM: This scoping review aimed to map and synthesise how the roles and competencies associated with ambulance driving are conceptualised across EMS systems.\nMETHOD: The review followed the Joanna Briggs Institute methodology and Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews guidelines. PubMed, Scopus, ScienceDirect, GARUDA and Google Scholar were searched. Studies involving ambulance drivers or other prehospital personnel were included when ambulance driving or emergency vehicle operation was explicitly addressed. Data were synthesised using descriptive mapping, thematic synthesis, conceptual framework mapping and gap analysis.\nRESULTS: Nineteen studies published between 2007 and 2026 were included from Europe, Asia, the Middle East and South America. Seven competency domains were identified: technical driving; safety and risk management; cognitive and decision-making; communication and teamwork; stress and emotional management; professional and personal attributes and work ability and fitness. Additional competencies included first aid, basic life support, emergency response and patient-related responsibilities, although these varied across workforce models. Overall, ambulance-driving competency was conceptualised as a multidimensional and context-dependent construct extending beyond vehicle-handling skills to include non-technical skills, human factors and adaptive performance. No comprehensive and standardised competency framework specific to the ambulance-driving function was identified.\nCONCLUSIONS: Ambulance driving involves multiple competency domains, while the capability to adapt and apply these competencies is influenced by professional role and EMS context. The seven domains identified provide an evidence-derived conceptual structure rather than a definitive competency framework. Future research should explore how capability, adaptive expertise, human factors and system context can inform competency framework development, education, assessment, workforce development and safety.",
+  "authors": [
+   "Wahyuningsih I",
+   "Achmad BF",
+   "Kosim MY",
+   "Sari D"
+  ],
+  "journal": "Paramedicine",
+  "journal_full": "Paramedicine",
+  "pubdate": "2027 Jan",
+  "doi": "10.1177/27536386261496253",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43211350",
+  "title": "Multi-organ microvascular injury in heatstroke mice and endothelial phosphatidylserine externalization induced by heatstroke-associated intestinal bacterial extracellular vesicle-enriched preparations in vitro.",
+  "abstract": "BACKGROUND: Heatstroke causes endothelial dysfunction and organ injury. We separately examined multi-organ microvascular injury in heatstroke mice and in vitro endothelial responses to heatstroke-associated intestinal bacterial extracellular vesicle (BEV)-enriched preparations.\nMETHODS: Mice underwent heatstroke (42.0 °C) and 3-h recovery (HsR) for liver, lung, and kidney histopathology and TF, ICAM-1, VCAM-1, and TNF-α immunohistochemistry (n = 3 per group), with or without GSK-199 or benzbromarone (BBR). Preliminary SEC-NTA measured particle concentration in vesicle-enriched fecal fractions (n = 3 per group). Pooled ultracentrifuged preparations (5 donors per group) were added to C166 cells (n = 3 experiments) to compare annexin V-FITC binding between HsR-BEVs and Con-BEVs, qualitatively assess BBR effects on staining, and compare protein levels after HsR-BEVs against untreated control cells.\nRESULTS: In mice, heatstroke induced microvascular congestion, thrombus-like material, and elevated marker staining, attenuated by GSK-199 and BBR; preliminary SEC-NTA showed higher particle concentration in vesicle-enriched fractions during HsR (P = 0.0002), partially reduced by GSK-199 (P = 0.0234). Separately in C166 cells, HsR-BEVs increased annexin V-FITC binding compared with Con-BEVs (P = 0.0026), and BBR qualitatively reduced staining. Compared with untreated control cells (without Con-BEVs), HsR-BEVs elevated total TF, TNF-α, cleaved GSDMD, and a ~ 20 kDa caspase-11-immunoreactive band; BBR reduced total TF (P = 0.0053) and TNF-α (P = 0.0426).\nCONCLUSIONS: Heatstroke mice develop multi-organ microvascular injury, and pooled heatstroke-associated BEV-enriched preparations separately induce endothelial phosphatidylserine externalization and protein changes in vitro. Without functional coagulation, Con-BEV protein comparisons, or genetic assays, these findings remain exploratory.",
+  "authors": [
+   "Yang J",
+   "Yang W",
+   "Shi X",
+   "Liu A",
+   "Lin G",
+   "Zeng H",
+   "Kang H",
+   "Tong H"
+  ],
+  "journal": "Thromb Res",
+  "journal_full": "Thrombosis research",
+  "pubdate": "2026 Dec 17",
+  "doi": "10.1016/j.thromres.2026.109940",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43198780",
+  "title": "Potassium disorders after extracorporeal cardiopulmonary resuscitation for out-of-hospital cardiac Arrest.",
+  "abstract": "BACKGROUND: Potassium disorders frequently occur in intensive care unit (ICU) patients. However, evidence on potassium disorders in patients undergoing extracorporeal cardiopulmonary resuscitation (ECPR) for out-of-hospital cardiac arrest (OHCA) remains scarce. This study investigated associations of potassium disorders and trajectory with clinical outcomes in patients receiving ECPR for OHCA.\nMETHODS: We performed a secondary analysis of the retrospective multicenter SAVE-J II study, which included patients receiving ECPR for OHCA (2013-2018). Adult ICU patients were included. Hyperkalemia and hypokalemia were defined as serum potassium levels of ≥5.0 and < 3.5 mmol/L, respectively. In-hospital mortality was the primary outcome, whereas an unfavorable neurological outcome (cerebral performance category scores, 3-5) at discharge constituted the secondary outcome. To assess associations between potassium disorders and outcomes, multivariable logistic regression analysis with a generalized estimating equation was performed. Heatmap analysis examined the association between post-ICU potassium trajectory and in-hospital mortality. The mean serum potassium level during ICU stay was calculated from values measured on days 2, 3, and 4.\nRESULTS: Of the 1215 patients, 559 (46.0%), 369 (30.4%), and 190 (15.6%) developed potassium disorders, hypokalemia, and hyperkalemia on ICU admission, respectively. Multivariable analysis revealed that hyperkalemia on ICU admission was significantly associated with in-hospital mortality [odds ratio (OR), 2.31; 95% confidence interval (CI), 1.66-3.23; p < 0.001] and unfavorable neurological outcomes (OR, 2.08; 95% CI, 1.21-3.55; p = 0.008) compared with normokalemia. Heatmap analysis demonstrated that mortality risk was lower when mean potassium levels were within the 3.5-4.5 mmol/L range post-ICU admission, even among patients with hyperkalemia on ICU admission.\nCONCLUSIONS: This study revealed that potassium disorders were prevalent post-ECPR. Although hyperkalemia on ICU admission was significantly associated with poor outcomes, it may be advisable to maintain serum potassium levels between 3.5 and 4.5 mmol/L, while remaining vigilant for the onset of arrhythmias.",
+  "authors": [
+   "Taira T",
+   "Inoue A",
+   "Nishimura T",
+   "Ijuin S",
+   "Karakawa K",
+   "Kubota Y",
+   "Hifumi T",
+   "Sakamoto T",
+   "Kuroda Y",
+   "Kawakita K",
+   "Ishihara S",
+   "SAVE-J II Study Group"
+  ],
+  "journal": "J Cardiol",
+  "journal_full": "Journal of cardiology",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1016/j.jjcc.2026.12.004",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43197151",
+  "title": "Influence of intravenous and intraosseous anatomical insertion site on patient outcomes in out-of-hospital cardiac arrest.",
+  "abstract": "BACKGROUND: Several studies have compared intravenous(IV) and intraosseous(IO) routes for medication delivery during out-of-hospital arrest(OHCA), yet few have considered the influence of anatomical insertion site. Of those that have, most only examined differences in IO sites and treated diverse IV sites with clinical equipoise, rendering the influence of anatomical site on OHCA outcomes inconclusive.\nAIMS: To evaluate the influence of IV/IO anatomical insertion sites on return of spontaneous circulation(ROSC) and survival to hospital admission(SHA).\nMETHODS: We conducted a retrospective analysis of adults with non-traumatic OHCA using the 2022-2023 ESO Data Collaborative Annual Research datasets. Logistic regression was used to determine the influence of epinephrine delivery route and site (IV-antecubital[IV-AC]; IV-hand/wrist[IV-HW]; IV-external jugular[IV-EJ]; IV-foot/leg[IV-FL]; IO-femoral[IO-FEM]; IO-distal tibia[IO-DT]; IO-proximal tibia[IO-PT]; IO-humeral[IO-HUM]) on ROSC and SHA.\nRESULTS: Data were available for 72,847 patients, of which cardiac etiology was present in 82.4%. An initial shockable rhythm was present in 19.0%, while 44.2% had witnessed arrests, 25.6% received bystander CPR, and 29.3% attained ROSC. Compared to patients with epinephrine delivered via IV-AC, there was no difference in the likelihood of ROSC among patients receiving epinephrine via IV-HW (OR = 1.078, p = 0.14) or IV-EJ (OR = 0.994, p = 0.928) routes. In contrast, ROSC was less likely when the first epinephrine dose was delivered via IV-FL (OR = 0.568, p = 0.011), IO-DT (OR = 0.616, p < 0.001), IO-PT (OR = 0.700, p < 0.001), IO-FEM (OR = 0.652, p < 0.001), IO-HUM (OR = 0.752, p < 0.001) routes. Similar results were found for the SHA outcome.\nCONCLUSIONS: These data suggest an association exists between ROSC and SHA with the route (IV or IO) as well as the anatomical site of first epinephrine administration.",
+  "authors": [
+   "Hubble MW",
+   "Taylor SE",
+   "Marek GI",
+   "Kaplan GR"
+  ],
+  "journal": "Ir J Med Sci",
+  "journal_full": "Irish journal of medical science",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1007/s11845-026-04741-0",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43196628",
+  "title": "Baicalin Attenuates Exertional Heat Stroke-Induced Central Nervous System Injury Through HSP72-Associated Regulation of IL-17 Signaling.",
+  "abstract": "Exertional heat stroke (EHS) causes severe central nervous system (CNS) injury, but the molecular links between thermal stress and neuroinflammation remain incompletely defined. We aimed to identify convergent hippocampal injury pathways and evaluate baicalin as a mechanism-guided intervention. A murine EHS model was analyzed by hippocampal transcriptomics and proteomics and complemented by an HT22 heat-stress model. Baicalin pretreatment was evaluated using survival, behavioral, histological, inflammatory, and cell-survival endpoints. HSP72 and interleukin-17-related signaling were perturbed genetically or pharmacologically. Multiplex immunofluorescence assessed NeuN, IBA1, HSP72, and TRAF6 localization, and surface plasmon resonance (SPR) quantified direct baicalin-HSP72 binding. HSP72 increased after EHS at both transcript and protein levels, consistent with an endogenous stress response, while interleukin-17-associated signaling emerged as a convergent inflammatory pathway. Baicalin improved survival, cognition, neuronal preservation, and inflammatory indices and further increased HSP72. Multiplex imaging showed HSP72 and TRAF6 colocalization within NeuN-positive hippocampal neurons. SPR demonstrated concentration-dependent binding of baicalin to recombinant HSP72 in vitro (equilibrium dissociation constant, 0.196 μM); however, this biophysical interaction does not establish intracellular target engagement. HSP72 suppression or interleukin-17 activation attenuated baicalin-mediated protection. Baicalin interacts with HSP72 in vitro and provides neuroprotection in experimental EHS, potentially through HSP72-dependent suppression of IL-17 signaling.",
+  "authors": [
+   "Wang X",
+   "Xu X",
+   "Han Z",
+   "Liu J",
+   "Kang P",
+   "Li Y",
+   "Sun M",
+   "Zhao L",
+   "Shen Y",
+   "Zhou F"
+  ],
+  "journal": "Phytother Res",
+  "journal_full": "Phytotherapy research : PTR",
+  "pubdate": "2026 Dec 16",
+  "doi": "10.1002/ptr.70513",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43188412",
+  "title": "Repeated Observations and Patient-Level Inference in Exertional Heat Stroke.",
+  "abstract": "",
+  "authors": [
+   "Li J",
+   "Yaku Fu M"
+  ],
+  "journal": "Clin J Sport Med",
+  "journal_full": "Clinical journal of sport medicine : official journal of the Canadian Academy of Sport Medicine",
+  "pubdate": "2026 Dec 15",
+  "doi": "10.1097/JSM.0000000000001546",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43185910",
+  "title": "The Real-World Effects of Apps for Alerting Volunteer Responders in Out-of-Hospital Cardiac Arrest: Scoping Review.",
+  "abstract": "BACKGROUND: Out-of-hospital cardiac arrest (OHCA) is a time-critical medical emergency where early intervention is crucial for survival. App-based alerting systems that inform nearby volunteer responders may reduce the time to initiation of cardiopulmonary resuscitation (CPR). Although previous reviews have addressed broader bystander alert technologies, an up-to-date scoping review focusing on the real-world effectiveness of app-based alerting systems for volunteer responders is currently lacking.\nOBJECTIVE: This scoping review seeks to offer a thorough overview of evidence regarding the real-world impact of volunteer responder alerting systems using smartphones on response procedures, resuscitation efforts, consequences for volunteer responders, and clinical outcomes of patients with OHCA.\nMETHODS: Following PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines, we performed a systematic search in the databases Embase, PubMed, Scopus, and Web of Science on February 1, 2026. Eligible studies were full-text primary investigations published in English on smartphone apps for alerting volunteer responders in OHCA. Simulation studies, secondary literature, conference abstracts, and studies lacking sufficient data were excluded. Three reviewers independently screened titles and abstracts against predefined eligibility criteria based on population, concept, and context (PCC). Full-text eligibility was initially assessed by 1 reviewer; all excluded studies and a random sample of included studies were subsequently checked by a second reviewer. Data were charted by a single reviewer using a predefined extraction framework and synthesized in 4 thematic outcome clusters: response processes and early intervention, bystander interventions, clinical outcomes, and impacts on volunteer responders. No formal risk-of-bias assessment was undertaken, as this scoping review aimed to map the breadth and characteristics of the current evidence.\nRESULTS: Of 973 identified records, 435 (45%) remained for title and abstract screening after deduplication. A total of 102 articles (10%) were assessed in full text. Of these, 45 papers (5%) fulfilled the inclusion criteria. In addition, 28 studies examined dispatch-related processes and timings, 29 analyzed effects on resuscitation processes, 16 assessed clinical outcomes, and 17 examined the impact on volunteer responders. The majority documented reduced response times, and bystander CPR often increased. However, the evidence on defibrillator use and clinical outcomes, such as survival, was less definitive. Some studies reported improved survival, whereas others found no statistically significant difference. The outcomes varied based on system characteristics and regional factors. Overall, deploying volunteer responders led to reports of only a few instances of physical injuries or severe psychological effects.\nCONCLUSIONS: Apps for alerting volunteer responders are associated with shorter response times and more early resuscitation efforts in cases of OHCA. However, evidence regarding clinical outcomes is mixed and seems to depend on specific contexts and locations. Future studies should adopt standardized reporting methods to facilitate comparison and focus on currently underrepresented regions.",
+  "authors": [
+   "Gerdes R",
+   "Werle R",
+   "Stiehler H",
+   "Albrecht UV"
+  ],
+  "journal": "JMIR Cardio",
+  "journal_full": "JMIR cardio",
+  "pubdate": "2026 Dec 14",
+  "doi": "10.2196/96359",
+  "pub_types": [
+   "Journal Article",
+   "Scoping Review",
+   "Review"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43207735",
+  "title": "Heat acclimation reprograms hepatic tryptophan metabolism to preserve glycemic control during exertional heat stroke: a potential role for ACMSD.",
+  "abstract": "Active heat acclimation (AHA) improves exercise endurance during exertional heat stress, but the metabolic adaptations underlying this benefit remain unclear. We established a four-week AHA model using C57BL/6J mice and integrated serum metabolomic profiling with hepatic transcriptomic and proteomic analyses. On non-training days, AHA elevated the 24-h respiratory exchange ratio (RER), suggesting a relative shift toward carbohydrate use under resting and voluntary activity conditions. During an exertional heat stroke (EHS) challenge, AHA more than doubled exercise endurance, though this markedly prolonged effort resulted, as expected, in lower glycemia at exhaustion. The multi-omics analyses identified kynurenine-pathway tryptophan metabolism and its branch-point enzyme, α-amino-β-carboxymuconate-ϵ-semialdehyde decarboxylase (ACMSD), as candidates for functional study. Hepatic ACMSD overexpression in vivo also significantly prolonged exercise endurance during EHS; however, in contrast to AHA, it resulted in higher blood glucose and hepatic glycogen levels at exhaustion. Furthermore, EHS induced a 23-fold increase in serum quinolinic acid (QA), a neurotoxic kynurenine metabolite, which was attenuated by ACMSD overexpression. In primary hepatocytes, Acmsd overexpression increased glucose production and reduced heat-induced reactive oxygen species accumulation. Knockdown reduced glucose production and increased lactate dehydrogenase (LDH) release. These findings indicate that hepatic ACMSD sustains glucose availability at exhaustion during EHS and limits heat-induced hepatocyte stress, identifying ACMSD as a candidate metabolic node that requires in vivo loss-of-function validation.",
+  "authors": [
+   "Shen H",
+   "Zhou W",
+   "Li L",
+   "Li W",
+   "Zhou M",
+   "Rao X",
+   "He J",
+   "Qin Y",
+   "Yi L",
+   "Yang J",
+   "Mi M"
+  ],
+  "journal": "Front Physiol",
+  "journal_full": "Frontiers in physiology",
+  "pubdate": "2026",
+  "doi": "10.3389/fphys.2026.2022897",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43213451",
+  "title": "Paramedic experiences of interacting with residential aged-care staff: A descriptive phenomenological study.",
+  "abstract": "INTRODUCTION: Paramedics routinely respond to residential aged care facilities (RACF) for health issues. Paramedics then interact with RACF staff to obtain information regarding the resident and the health issue. There are few studies investigating the paramedic perspective of attending RACF and interacting with staff. Our study focuses on the Australian paramedic perspective of the inter-professional relationship and its potential influence on decision-making and resident outcomes.\nMETHODS: Seven paramedics, employed by four different Australian jurisdictional ambulance services, were interviewed online. Using a descriptive phenomenological methodology, the essential structure of the phenomenon was developed using the method described by Giorgi and Giorgi.\nRESULTS: The paramedic experiences of attending RACF are predicated on a preconception of an ideal encounter. This includes expectations of a valid reason for the call, that staff appropriately manage acute health issues and that handover of resident information was timely and accurate. Interactions not meeting these standards resulted in a loss of professional trust and sometimes a default decision to hospital transport, irrespective of clinical need. Extrinsic and intrinsic factors influenced paramedic decision-making, including other stakeholders wishes and an avoidance of conflict. Greater professional experience and training led to an adjustment of the ideal concept and a more positive experience.\nCONCLUSION: The inter-professional relationship that paramedics have with RACF staff is influenced by preconceived expectations that dictate what should happen during any interaction. This imagined ideal has a negative effect on the relationship and potentially impacts paramedic decision-making and, by extension, the outcomes of the resident.",
+  "authors": [
+   "Baldry S",
+   "Simpson P",
+   "Thyer L"
+  ],
+  "journal": "Paramedicine",
+  "journal_full": "Paramedicine",
+  "pubdate": "2026 Nov",
+  "doi": "10.1177/27536386261423050",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43213445",
+  "title": "Advanced paramedic agreement on 'inappropriate' emergency department attendances: Secondary data analysis from the better data, better planning study.",
+  "abstract": "BACKGROUND: Expansion of paramedic roles in the community could reduce non-urgent emergency department (ED) attendances. In Ireland a knowledge gap exists regarding the development of alternative care pathways that avoid ED conveyance. The aim of this research was to explore inter-rater agreement amongst advanced paramedics (AP) about the 'appropriateness' of attendances to the ED in Ireland utilising data from the Better Data, Better Planning (BDBP) Study.\nMETHODS: The BDBP study was a multi-centre study investigating factors influencing ED utilisation in Ireland. For this secondary data analysis, a chart review was conducted and adult patient summary files (n = 306) were assessed for measures of appropriateness by a national panel of six AP, including whether each presentation was considered an inappropriate use of ED resources and potentially could be managed by a General Practitioner (GP) within 24-48 h. A subset analysis compared outcomes for patients transported by ambulance with those that were transported to the ED by other means.\nRESULTS: The AP panellists determined that between 12% to 73% of ED attendances were considered an inappropriate use of ED resources (Inter-rater Agreement 19%, κ = 0.182, p < .001) and that between 12% to 79% of cases were suitable for management by a GP within 24-48 h (Inter-rater Agreement 11%, κ = 0.120, p < .001). Inter-rater agreement was higher for patients transported by ambulance who tended to be older (p < .001), live alone (p ≤ .01), have higher triage scores (p ≤ .01), and be admitted to hospital (p ≤ .01).\nCONCLUSIONS: APs did not reach agreement on what constitutes an 'inappropriate' attendance to the ED. The reasons for this are multifactorial but it highlights the complexities in developing alternative care pathways for ED avoidance in the community setting. The potential for development of alternative care pathways in Ireland is significant but requires appropriate supervision and governance to support decision-making for paramedic roles with an expanded scope of practice.",
+  "authors": [
+   "Cummins NM",
+   "Galvin R",
+   "Phillips JS",
+   "Barry LA",
+   "Byrne E",
+   "Devergie J",
+   "Hayes K",
+   "Henry K",
+   "O'Connor C",
+   "O'Toole M",
+   "Barry T"
+  ],
+  "journal": "Paramedicine",
+  "journal_full": "Paramedicine",
+  "pubdate": "2026 Nov",
+  "doi": "10.1177/27536386261453935",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43213378",
+  "title": "Challenges and lessons learned in conducting international paramedic research: A scholarly perspective.",
+  "abstract": "Over the past two decades, paramedicine research has expanded significantly. While much of this work has been conducted within individual countries, there is now a critical need to foster international collaboration to improve knowledge synthesis and dissemination. This perspective paper draws on the authors' experience conducting a multi-country study involving Canada, the USA, the UK, and Australia to reflect critically on the structural, methodological, and ethical challenges of international research in paramedicine. Rather than positioning the project as the central focus, it serves as a lens to explore broader issues that impact cross-jurisdictional research, such as differences in ethical review processes, variability in academic and regulatory infrastructures, and the complexity of designing context-sensitive methodologies across systems. These reflections highlight both tensions and opportunities for advancing paramedic research on a global scale. The paper underscores the importance of early engagement with partner organisations, flexible planning when working with operational clinicians, and deliberate strategies to foster mutual understanding within interdisciplinary teams.",
+  "authors": [
+   "Flanagan B",
+   "Fitzpatrick D",
+   "McEwan T",
+   "Debes H",
+   "Nudell NG"
+  ],
+  "journal": "Paramedicine",
+  "journal_full": "Paramedicine",
+  "pubdate": "2026 Nov",
+  "doi": "10.1177/27536386261421198",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43206717",
+  "title": "Prehospital emergency medical services in Somalia: ambulance use, access barriers, and factors associated with ambulance arrival among emergency patients at a tertiary referral hospital in Mogadishu.",
+  "abstract": "BACKGROUND: Prehospital emergency medical services (EMS) are an essential component of emergency care systems, yet remain underdeveloped in many low-income and conflict-affected settings. Evidence on ambulance utilization and access barriers in Somalia is limited.\nOBJECTIVE: To estimate the proportion of emergency patients arriving by ambulance, describe barriers to ambulance non-use, and identify factors associated with ambulance arrival among emergency patients presenting to a tertiary referral centre in Mogadishu, Somalia.\nMETHODS: A prospective hospital-based cross-sectional study was conducted at Mogadishu Somali Turkiye Training and Research Hospital between 28 September 2025 and 30 April 2026. Data were collected using a structured interviewer-administered questionnaire supported by emergency department records. The primary outcome was arrival by ambulance. Descriptive statistics and multivariable logistic regression were performed, with adjusted odds ratios (aORs) and 95% confidence intervals (CIs) reported.\nRESULTS: Among 339 analysed patients, median age was 38 years (IQR 28-56), 216 (63.7%) were male, and 116 (34.2%) arrived by ambulance. Among ambulance arrivals, 108 had valid reported request-to-arrival time data; the median reported interval was 27.5 min (IQR 20.0-45.0), and 37/108 (34.3%) exceeded 30 min. Seventy ambulance users (60.3%) received at least one recorded intervention during transport. Among 223 non-ambulance arrivals, the most frequent reported barriers were not knowing how to call an ambulance (33.2%), ambulance unavailability (26.5%), preference for other transport (26.5%), cost (26.0%), and traffic/poor roads (10.8%). Knowledge of the ambulance call number, previous ambulance use, male sex, altered mental status, facility referral, and night-time arrival were positively associated with ambulance arrival, while household vehicle ownership was inversely associated.\nCONCLUSION: Ambulance arrival was limited in this tertiary referral cohort. The findings identify information access, service availability, affordability, referral pathways, and transport alternatives as potentially important domains for EMS development. The observed associations should not be interpreted as causal, and proposed system changes require prospective evaluation.\nCLINICAL TRIAL REGISTRATION: Not applicable.",
+  "authors": [
+   "Mohamed MM",
+   "Adan HAA",
+   "Abdi RA",
+   "Isak AA",
+   "Çokay Y",
+   "Ahmed SA"
+  ],
+  "journal": "BMC Emerg Med",
+  "journal_full": "BMC emergency medicine",
+  "pubdate": "2026 Sep 29",
+  "doi": "10.1186/s12873-026-01801-7",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43199879",
+  "title": "Prevalence of and factors associated with heat-related illness in a super-aged society: a cross-sectional study of older adults in suburban Tokyo, Japan.",
+  "abstract": "BACKGROUND: The convergence of increasing extreme heat events due to climate change and rapid population aging poses a critical public health challenge. While previous studies have identified risk factors for heat-related health outcomes, most have been conducted in Western countries and have relied on indicators that require resource-intensive surveys. This study aims to identify factors associated with heat-related illness among the elderly in Japan using practical, policy-relevant indicators.\nMETHODS: A cross-sectional study using a self-administered questionnaire was conducted in a suburban area of Tokyo, Japan, from September to November 2017. Elderly residents were recruited from two distinct populations: a large public housing complex and a socially active community club. The primary outcome was the self-reported history of heat-related illness within five years, defined as episodes requiring ambulance transport or hospital visits. Univariate and multivariable logistic regression analyses were performed to identify associated factors (Significance level: p < 0.10).\nRESULTS: Of the 743 participants included in the analysis (mean age: 73.01, SD: 10.23), 31 (4.17%, 95% CI: 2.86%-5.87%) reported having experienced heat-related illness. In the univariate analysis (p < 0.10), heat-related illness was associated with long-term care certification (Crude OR 2.64, 90% CI 1.13-5.56), suspected dementia (Crude OR 8.24, 90% CI 2.33-24.14), and living alone (Crude OR 2.10, 90% CI 1.11-4.05). AC ownership was inversely associated with heat-related illness (Crude OR 0.30, 90% CI 0.13-0.84). In the multivariable analysis (N = 583), factors that remained associated with heat-related illness (p < 0.10) were advanced age (75 or above; Adjusted OR 2.49, 90% CI 1.09-5.94), living alone (Adjusted OR 2.38, 90% CI 1.03-5.69), and AC ownership (Adjusted OR 0.13, 90% CI 0.01-0.83).\nCONCLUSIONS: Advanced age and living alone were strongly associated with heat-related illness, while air conditioning ownership was inversely associated. Utilizing easily accessible administrative data-such as age, household composition, and long-term care status-is a feasible strategy to identify vulnerable older adults and target proactive interventions in super-aged societies.",
+  "authors": [
+   "Ogusu T",
+   "Sekiyama M",
+   "Hashimoto Y",
+   "Ihara R",
+   "Ihara T"
+  ],
+  "journal": "BMC Geriatr",
+  "journal_full": "BMC geriatrics",
+  "pubdate": "2026 Sep 28",
+  "doi": "10.1186/s12877-026-08345-2",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43206824",
+  "title": "Self-reported heat-related illness and its association with perception of health risks and adaptation behavior to heat waves in Bangladesh.",
+  "abstract": "BACKGROUND: Climate change has increased the frequency and severity of heat waves, leading to a relatively high risk of heat-related illness. This study explores the heat-related illness risk in Bangladesh, focusing on the connection between perception of health risks, adaptation behaviors, and heat-related illness.\nMETHODS: Using face-to-face surveys, data were gathered from 491 participants through multi-stage sampling techniques across six areas in Dhaka in 2024. The survey examined demographic factors, heat-related illness, perception of health risk, and adaptive behaviors. Binary logistic regression examined factors associated with heat-related illness, ordinal logistic regression assessed determinants of perception of health risk, and Poisson regression identified factors associated with adaptation behaviors. A significance value of p < 0.05 was considered for all analyses.\nRESULTS: Results showed that participants perceived heat waves as posing low (34%), moderate (24%), and high (42%) health risks, based on a 7-point Likert scale, where scores of 1-2 were classified as low risk perception, 3-5 as moderate, and 6-7 as high. Almost (99.8%) used at least one adaptation behavior. Heat-related illness was significantly higher among older adults, males, residents of the Dhaka North City Corporation, and those with lower family income. Binary logistic regression further showed that perceived high risk (AOR: 7. 77) and higher adaptation behavior (AOR: 1. 19) was associated with greater likelihood of reporting heat-related illness.\nCONCLUSION: This study provides novel evidence on the relationship between heat-related illness, perception of health risk, and adaptation behaviors in an urban climate-vulnerable setting in Bangladesh. These findings enhance understanding of heatwave vulnerability in this context and support the development of targeted, risk-informed public health interventions in rapidly urbanizing cities.",
+  "authors": [
+   "Sakib MN",
+   "Mouli NJ",
+   "Rahman MM",
+   "Hossain MT",
+   "Alam E"
+  ],
+  "journal": "BMC Public Health",
+  "journal_full": "BMC public health",
+  "pubdate": "2026 Sep 08",
+  "doi": "10.1186/s12889-026-29219-7",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43213377",
+  "title": "Academic predictors of paramedic program completion: Fisdap subscales and GPA.",
+  "abstract": "Attrition and certification failure remain persistent challenges in paramedic education, reducing workforce readiness and straining training programs. Despite widespread use of selective admissions criteria, little empirical evidence exists regarding the predictive validity of selective admissions examinations in paramedicine. The aim of this study is to evaluate whether preadmission academic performance and scores on the Fisdap Paramedic Entrance Exam predict successful program completion and first-attempt certification. A repeated cross-sectional study was conducted using records from one paramedic program (N = 109). Program completion was defined as on-time graduation with first-attempt success on the NREMT examination. Three logistic regression models were tested: academic predictors, Fisdap entrance exam subscales, and a combined model. Model performance was evaluated using likelihood-ratio chi-square tests, Nagelkerke R2, and AUC. Both the academic model (R2 = 0.15; AUC = 0.69, 95% CI [0.57-0.81]; LR χ2(4) = 11.19, p = 0.025) and the Fisdap model (R2 = 0.28; AUC = 0.77, 95% CI [0.68-0.87]; LR χ2(3) = 21.59, p < 0.001) were statistically significant. Institutional grade point average (GPA) and anatomy grade positively predicted completion in the academic model, while only the reading subscale was a significant positive predictor in the Fisdap model. In the combined model (R2 = 0.26; AUC = 0.77, 95% CI [0.68-0.86]; LR χ2(2) = 19.79, p < 0.001), the Fisdap composite score remained a significant positive predictor, whereas the GPA did not. The combined model demonstrated a sensitivity of 0.81 and a specificity of 0.43. Entrance exam performance, particularly reading comprehension, demonstrated moderate predictive validity beyond prior academic achievement and showed stronger associations with program completion than did institutional GPA. These findings support using cognitive entrance exam data to assess readiness and complement holistic admissions processes in paramedic education. Multi-site studies are needed to confirm generalizability and refine evidence-based selection and support practices.",
+  "authors": [
+   "McTaggart JM"
+  ],
+  "journal": "Paramedicine",
+  "journal_full": "Paramedicine",
+  "pubdate": "2026 Sep",
+  "doi": "10.1177/27536386261442252",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43213400",
+  "title": "Experiences, challenges, perceptions and facilitators associated with paramedic medication prescribing: A scoping review.",
+  "abstract": "INTRODUCTION: The evolving role of paramedics now encompasses the ability to prescribe medication. The development and further implementation of this capability should be informed by existing experiences of paramedics capable of medication prescribing and relevant literature.\nAIMS: This scoping review aims to explore paramedic experiences and perceptions of medication prescribing, identifying challenges and facilitators to inform future policy and practice.\nMETHODS: A scoping review methodology was employed, adhering to the JBI's framework. A search of six electronic databases, and grey literature sources was conducted. Inclusion criteria focused on studies exploring paramedic prescribing experiences, perceptions, and impacts on the healthcare system. Data extraction and descriptive content analysis was performed.\nRESULTS: The database search yielded 193 non-duplicate articles, with 36 meeting the inclusion criteria. Grey literature searches found four additional documents. Key categories generated included the importance of mentoring, a sense of vulnerability and frustration and the importance of supportive systems and role understanding. Mentorship was crucial for building confidence and competence, while role ambiguity and systemic barriers were challenges. Systemic barriers included difficulties in accessing patient histories and outdated or incompatible IT systems. Administrative hurdles, including cumbersome regulatory requirements and limited recognition of their prescribing role, further complicated practice. The fear of litigation was a concern, heightened by inadequate guidelines and support systems. Robust organisational policies and comprehensive legal frameworks were highlighted as crucial, though often perceived as insufficient. Facilitators included strategic leads and multidisciplinary collaboration, enhancing skill integration, and support within organisations.\nCONCLUSION: This review highlights the critical need for structured support, clear role definitions, and robust legal frameworks to empower paramedic prescribers. Addressing technological and systemic barriers will be essential for the successful integration of prescribing roles within paramedic practice.",
+  "authors": [
+   "Allman K",
+   "Martin L",
+   "Eaton G",
+   "Collen A",
+   "Butler S",
+   "Usmani A",
+   "Burnside A",
+   "Shannon B"
+  ],
+  "journal": "Paramedicine",
+  "journal_full": "Paramedicine",
+  "pubdate": "2026 Jul",
+  "doi": "10.1177/27536386251405906",
+  "pub_types": [
+   "Journal Article"
   ],
   "tier": "any"
  }
