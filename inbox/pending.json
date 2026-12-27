@@ -1,1 +1,605 @@
-[]
+[
+ {
+  "pmid": "43219512",
+  "title": "One million chest compressions in one day!",
+  "abstract": "",
+  "authors": [
+   "Gheno G",
+   "Chauvat D",
+   "Bizouard T",
+   "Descatha A",
+   "Savary D"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2027 Jan",
+  "doi": "10.1016/j.resplu.2026.101572",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43219510",
+  "title": "Foot-based chest compressions as a fatigue-sparing switch during simulated cardiopulmonary resuscitation: a randomized trial.",
+  "abstract": "INTRODUCTION: Rescuer fatigue degrades chest-compression quality within minutes. When rotation of rescuers is impossible, foot-based compressions could be an alternative. This study aimed to investigate the effects of transitioning to foot-based compressions during ongoing CPR on rescuer fatigue, heart-rate dynamics and quality of chest compressions.\nMETHODS: This prospective, single-center, randomized, parallel-group simulation study compared continued manual chest compressions with a transition to foot-based compressions following an initial 2-min period of manual CPR. Participants were allocated in a 1:1 ratio to either a control group, which continued manual compressions, or an experimental group, which switched to foot-based compressions. Both groups completed a second 2-min compression cycle following a standardized 10-s pause.\nRESULTS: A total of 96 participants were included in the analysis, with 48 allocated to each group. All participants performed manual chest compressions during the initial two-minute cycle. During the second two-minute cycle, the control group continued manual compressions, whereas the study group switched to foot-based compressions. The composite CPR Quality Index (which is a parameter provided by the software) did not differ significantly between control and study group (respectively 77.83 ± 15.74 vs. 77.56 ± 14.20, p = 0.94). Compression rate, mean compression depth, and the proportion of compressions within the target depth also did not differ significantly. Complete chest-wall recoil was lower in the foot-compression group (66.79 ± 38.81% vs. 79.92 ± 30.28%, p = 0.04). The foot-compression group had a smaller change in heart rate from baseline (21.85 ± 13.68 vs. 30.81 ± 13.02 beats/min, p = 0.003) and lower self-rated fatigue (3.35 ± 1.95 vs. 4.02 ± 1.70, p = 0.04). Exploratory subgroup comparisons showed smaller heart rate change and lower self-rated fatigue in the study group among CPR-experienced participants, whereas these differences were not statistically significant among CPR-naïve participants.\nCONCLUSIONS: Switching to foot-based compressions after an initial two-minute period of manual CPR was associated with smaller change in heart rate and lower perceived fatigue, but also with a lower proportion of complete chest-wall recoil. The overall device-derived CPR Quality Index did not differ significantly between groups. These findings support further investigation of foot-based compressions as a possible contingency technique in selected circumstances; they do not establish equivalence or non-inferiority to manual CPR.",
+  "authors": [
+   "Muża M",
+   "Rabijewski M",
+   "Radkowski P",
+   "Frączek Z",
+   "Rabijewski M",
+   "Grabarczyk Ł"
+  ],
+  "journal": "Resusc Plus",
+  "journal_full": "Resuscitation plus",
+  "pubdate": "2027 Jan",
+  "doi": "10.1016/j.resplu.2026.101574",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43241788",
+  "title": "When no one is watching, could AI recognise cardiac arrest?",
+  "abstract": "",
+  "authors": [
+   "Semeraro F",
+   "Ristagno G",
+   "Scapigliati A",
+   "Montomoli J",
+   "Gamberini L"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 25",
+  "doi": "10.1016/j.resuscitation.2026.111446",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43241787",
+  "title": "CPR or CPCR? Revisiting Safar's Vision of Brain-Oriented Resuscitation.",
+  "abstract": "",
+  "authors": [
+   "Fijačko N",
+   "Djärv T",
+   "Cazorla-Calderón S",
+   "Greif R"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 25",
+  "doi": "10.1016/j.resuscitation.2026.111447",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43241786",
+  "title": "Measuring manual ventilation during cardiac arrest: from target adherence to clinical effectiveness.",
+  "abstract": "",
+  "authors": [
+   "Khoury A",
+   "Daya M",
+   "Böttiger B",
+   "Pretalli JB"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 25",
+  "doi": "10.1016/j.resuscitation.2026.111448",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43240739",
+  "title": "Does defibrillation pad polarity matter?",
+  "abstract": "Whether reversing defibrillation pad polarity affects transthoracic impedance (TTI) during biphasic external defibrillation remains unclear. In three anaesthetized pigs, TTI was measured with conventional and reversed pad polarity, maintaining the same antero-lateral pad position. Mean TTI was 58.7 and 58.9 Ω, respectively, with differences ranging from -0.3 to +0.5 Ω. These pilot observations suggest that polarity reversal does not materially affect TTI. Further studies should establish whether polarity influences defibrillation efficacy.",
+  "authors": [
+   "Ristagno G",
+   "Nehme Z",
+   "Zani D",
+   "Zani D",
+   "Magliocca A"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 24",
+  "doi": "10.1016/j.resuscitation.2026.111445",
+  "pub_types": [
+   "Letter"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43233393",
+  "title": "Effect of vibrotactile stimulation on sleep and blood pressure during on-shift nap opportunities and post-night shift recovery sleep: A randomized proof-of-concept crossover trial.",
+  "abstract": "OBJECTIVES: Night shift workers, like emergency medical services clinicians, are at greater risk of poor sleep, abnormal blood pressure (BP), and cardiovascular disease (CVD) than non-shift workers. We tested the impact of vibrotactile stimulation (VTS) on sleep duration and BP during a simulated night shift and recovery.\nMETHODS: We used a laboratory-based experimental, two-condition, randomized crossover study design with a 30-minute nap and 5-hour recovery sleep opportunity. Eligible participants were ≥18 years of age and working shifts in a public safety or health care setting. Participants completed two 58-hour conditions, each comprised of 24 hours at-home, a 24-hour in-lab shift, and 10-hour in-lab recovery. Wrist-worn VTS was activated during the intervention condition and was inactive during the control condition. Non-invasive beat-to-beat BP was assessed during wake and sleep to determine VTS impact on BP dipping. Lapses in attention (performance) were assessed with psychomotor vigilance testing (PVT). Sleep duration was our primary outcome. Secondary outcomes included BP dipping, PVT lapses, and heart rate. Goal enrollment was 20 participants with complete sleep duration data derived from non-invasive electroencephalogram.\nRESULTS: Of the 44 screened, 26 consented, and 21 completed both conditions. Complete data were available for 17-21 participants depending on comparison. Most participants were female (52%) and 48% were certified as an emergency medical technician or paramedic. Sleep duration in minutes did not differ by condition (30-minute nap: VTS 16.3 (SD5.6) vs. control 15.9 (SD6.7) p = 0.79; 5-hour recovery: VTS 293.0 (SD8.8) vs. control 295.1 (SD6.1) p = 0.35). Mean dip in SBP during the nap was greater for the VTS condition (15.4%, 95% CI 14.1-16.8) vs. control (95% CI 10.5-13.0; p < 0.001). Mean dip in DBP was greater for the VTS condition (14.4%, 95% CI 13.1-15.8) vs. control (10.3%, 95% CI 9.0-11.6; p = 0.001). Mean PVT performance immediately before and after sleep opportunities were similar between conditions.\nCONCLUSIONS: In a laboratory setting, with a proof-of-concept simulated shift work study design, VTS is a potentially impactful non-invasive intervention for enhancing the dip often seen in BP during sleep periods. Our findings also suggest that VTS may have limited impact on sleep duration in this setting under these conditions.",
+  "authors": [
+   "Patterson PD",
+   "Denton NE",
+   "Weaver MD",
+   "Jain D",
+   "Navani VS",
+   "Case N",
+   "Vora J",
+   "Key KL",
+   "Weiss LS",
+   "Shibata LA",
+   "Smith CN",
+   "Patterson CG",
+   "Hostler D",
+   "Reis SE"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 23",
+  "doi": "10.1080/10903127.2026.2783653",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43233390",
+  "title": "Epinephrine Versus Advanced Airway Management as the First Post-Defibrillation Intervention in Shockable Out-of-Hospital Cardiac Arrest.",
+  "abstract": "OBJECTIVES: To examine outcomes according to whether epinephrine or advanced airway management (AAM) was recorded first after defibrillation in adults with initially shockable out-of-hospital cardiac arrest (OHCA).\nMETHODS: This observational retrospective cohort study used the All-Japan Utstein Registry (2015-2023). Time zero (T0) was the first defibrillation by emergency medical services. Eligible adults had neither intervention recorded at or before T0 and at least one recorded strictly afterward, before return of spontaneous circulation (ROSC) or hospital arrival. Propensity score matching was exact on calendar year and elapsed minute to the first recorded intervention. The primary outcome was 1-month survival with favorable neurological outcome (Cerebral Performance Category 1 or 2); secondary outcomes were 1-month survival and prehospital ROSC. Risk differences (RDs; AAM-first minus epinephrine-first) were pooled across five imputations.\nRESULTS: Matching retained an average of 6,441 per group from 28,914 eligible patients. Before matching, neurological outcome and survival proportions were numerically higher with AAM-first. After matching, favorable neurological outcome occurred in 7.2% of AAM-first patients versus 10.0% of epinephrine-first patients (RD, -2.7 percentage points; 95% confidence interval [CI], -3.9 to -1.6). The RDs were -4.4 percentage points (95% CI, -6.0 to -2.9) for 1-month survival and -8.3 (95% CI, -9.7 to -6.9) for prehospital ROSC.\nCONCLUSIONS: Among matched adults with initially shockable OHCA who remained in arrest until the first recorded intervention, 1-month survival with favorable neurological outcome was more frequent with epinephrine recorded first than with AAM recorded first. This association does not establish which intervention should be prioritized.",
+  "authors": [
+   "Endo S",
+   "Kasuya I",
+   "Suzuki K"
+  ],
+  "journal": "Prehosp Emerg Care",
+  "journal_full": "Prehospital emergency care",
+  "pubdate": "2026 Dec 23",
+  "doi": "10.1080/10903127.2026.2783808",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43228556",
+  "title": "Emergency department observation unit admission while awaiting inpatient beds and 30-day mortality: a propensity-matched cohort study.",
+  "abstract": "BACKGROUND: Emergency department (ED) overcrowding and limited inpatient bed capacity frequently lead to prolonged boarding of patients awaiting hospital admission. ED observation units (EDOUs) are designed for short-term monitoring of selected patients but are increasingly used to accommodate patients requiring inpatient hospitalisation when no beds are available. The impact of this practice on patient outcomes remains poorly documented. This study assessed the association between EDOU admission due to lack of inpatient bed availability and 30-day mortality.\nMETHODS: We conducted a retrospective observational study in the ED of the University Hospital of Rennes between 15 September and 15 November 2023. Adult patients requiring hospitalisation were included. Two groups were compared: patients admitted to the EDOU solely due to lack of available inpatient beds (EDOU group) and patients directly admitted to a conventional ward (control group). The primary outcome was 30-day all-cause mortality. Secondary outcomes included hospital length of stay and ED reconsultation within 30 days. Propensity score matching (1:2) was performed using age, sex and diagnosis-related group variables. Survival analysis was conducted using Kaplan-Meier curves and Cox models.\nRESULTS: Among 4786 ED visits, 2625 (54.8%) required hospitalisation or an observation period. After exclusions, 1727 patients were included (median age, 74 (58-85) years), including 325 (19%) in the EDOU group. After propensity score matching, 30-day mortality was 10.5% (95% CI 7.4% to 14.3%) in the EDOU group and 6.0% (95% CI 4.2% to 8.2%) in the matched control group. EDOU admission was associated with an increased risk of 30-day mortality (HR 1.80, 95% CI 1.13 to 2.88; p=0.014). Median hospital length of stay was longer in the EDOU group (10 vs 7 days).\nCONCLUSION: Admission to an EDOU due to lack of inpatient bed availability was associated with increased 30-day mortality and prolonged hospital stay compared with direct admission.",
+  "authors": [
+   "Saget F",
+   "Garzuel O",
+   "Paulhet E",
+   "Holstein J",
+   "Soulat L",
+   "Le Pabic E",
+   "Douillet D",
+   "Reuter PG"
+  ],
+  "journal": "Emerg Med J",
+  "journal_full": "Emergency medicine journal : EMJ",
+  "pubdate": "2026 Dec 22",
+  "doi": "10.1136/emermed-2026-216097",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43223444",
+  "title": "Serial ETCO2 Measurements During Cardiopulmonary Resuscitation: Association with ROSC and Prognostic Relevance to Termination of Resuscitation - A Multicentre Prospective Observational Study.",
+  "abstract": "OBJECTIVES: To investigate the association between serial end-tidal carbon dioxide (ETCO2) measurements and return of spontaneous circulation (ROSC) during cardiopulmonary resuscitation (CPR), and their potential prognostic relevance to termination of resuscitation (TOR).\nMETHODS: This prospective multicentre observational study included adults with nontraumatic cardiac arrest. We monitored ETCO2 after intubation and recorded it every minute until ROSC or resuscitation termination. Discrimination was assessed using receiver operating characteristic curves. Additional analyses assessed measurement timing and the incremental value of ETCO2 change at 10 minutes.\nRESULTS: Among 516 patients, 246 had in-hospital, and 270 had out-of-hospital cardiac arrest; 151(29.3%) achieved ROSC. Initial ETCO2 was not significantly associated with ROSC in the adjusted model. Outcome-group differences remained significant from minute 3 through minute 30 after Holm adjustment. Unadjusted AUCs at 10,20,and 30 minutes were 0.748,0.803,and 0.899,respectively,with corresponding negative predictive values of 86.5%, 95.3%,and 99.6%. The 30-minute estimate was based on only 10 ROSC events and decreased to 0.793 after excluding terminal-minute measurements. None of the 66 patients with ETCO2 <10 mmHg at minute 20 achieved ROSC (95% CI,0-5.4%). In an exploratory 10-minute analysis, models including current ETCO2, ΔETCO2, and both variables yielded mean internally cross-validated AUCs of 0.704,0.765,and 0.767,respectively.\nCONCLUSIONS: Serial ETCO2 monitoring may provide prognostic information beyond a single initial measurement. However, the unknown interval between cardiac arrest and monitoring initiation precludes interpretation of time-specific thresholds as absolute resuscitation time points. Serial ETCO2 changes may complement clinical assessment of ROSC likelihood. External prospective validation is required before incorporation into TOR decision algorithms.",
+  "authors": [
+   "Yılmaz G",
+   "Özer MR",
+   "Köylü R",
+   "Bora ES",
+   "Aksu ŞH",
+   "Arıkan C",
+   "Çekmen B",
+   "Ataş İ",
+   "İnan G",
+   "Arslan M",
+   "Bol O",
+   "Demir O",
+   "Şahin N",
+   "Şahin H",
+   "Erdoğan A",
+   "Demir HA",
+   "Küçükceran K",
+   "Ayrancı MK",
+   "Akıllı NB",
+   "Güler EE",
+   "Coşkun F",
+   "Torun A",
+   "Ersunan G",
+   "Bilir Ö",
+   "Baykan N",
+   "Toker İ",
+   "Salt Ö",
+   "Çelik A",
+   "Hür İ",
+   "Gönüllü H",
+   "Bekfelavi A",
+   "Kadıoğlu E",
+   "Can O",
+   "Özkaya E",
+   "Gedik S",
+   "Sarbay İ",
+   "Çalık M",
+   "Aktaş İ"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 21",
+  "doi": "10.1016/j.resuscitation.2026.111444",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43223443",
+  "title": "Temporal Trends in CPR Quality Across Canada Among Adults with Out-of-Hospital Cardiac Arrest: Insights from the Canadian Resuscitation Outcomes Consortium (CanROC).",
+  "abstract": "BACKGROUND: High-quality cardiopulmonary resuscitation (CPR) is a key determinant of out-of-hospital cardiac arrest (OHCA) survival, yet longitudinal trends in CPR quality metrics remain poorly described. We examined temporal trends in CPR quality among non-traumatic OHCA patients treated by Canadian paramedic services using Canadian Resuscitation Outcomes Consortium (CanROC) registry data.\nMETHODS: We conducted a retrospective cohort study of adult OHCA cases of presumed cardiac etiology in CanROC between January 1, 2016 and December 31, 2023. Primary outcomes were chest compression fraction (CCF), compression rate, and compression depth, summarized as mean ± standard deviation (SD). Temporal trends were assessed using generalized estimating equation models adjusted for clustering by paramedic service.\nRESULTS: A total of 30,745 adult OHCA cases were included. Overall mean CCF was 0.80 (+/- 0.17), compression rate 109 (+/- 10.8) compressions/minute, and compression depth 5.48 cm (+/- 2.55). Across the study period, mean CPR quality remained stable and within guideline-recommended targets. Small but statistically significant declines were observed in CCF (β = -0.0026/year, 95% CI -0.0038 to -0.0014; p < 0.001) and compression rate (β = -0.51 compressions/min/year, 95% CI -0.57 to -0.44; p < 0.001). Compression depth did not change significantly over time (β = -0.022 cm/year, 95% CI -0.05 to 0.00; p = 0.086).\nCONCLUSION: Across eight years of Canadian OHCA data, mean CPR quality metrics remained within guideline targets, with statistically significant but clinically negligible changes over time. Further research examining CPR quality at the patient-level may clarify the need for ongoing CPR quality surveillance in this population.",
+  "authors": [
+   "Khattab N",
+   "Truong C",
+   "Drennan I",
+   "Grunau B",
+   "Christenson J",
+   "Austin MA",
+   "Chandra K",
+   "Cournoyer A",
+   "Goldstein J",
+   "Fordyce C",
+   "Cheskes S"
+  ],
+  "journal": "Resuscitation",
+  "journal_full": "Resuscitation",
+  "pubdate": "2026 Dec 21",
+  "doi": "10.1016/j.resuscitation.2026.111443",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43229248",
+  "title": "Sex-based differences in prehospital analgesia among children and adolescents: a nationwide retrospective cohort study of physician-staffed HEMS missions.",
+  "abstract": "BACKGROUND: Sex-based disparities in pain management are well documented in adults but remain understudied in pediatric prehospital care. This study examined sex-specific differences in analgesic administration among children and adolescents and explored whether physician sex influenced treatment patterns.\nMETHODS: In this retrospective cohort study, pediatric patients (0-17 years) with documented pain treated by German physician-staffed helicopter emergency medical services between January 2012 and June 2025 were analyzed. Primary outcomes were administration of any analgesia and opioid analgesia. Pain intensity was assessed on a 0-10 pain scale at first contact and handover. Analyses were stratified by sex and age, and interaction effects with physician sex were evaluated. Multivariable logistic regression was used to adjust for age, illness severity (NACA score), diagnosis group, and initial pain intensity.\nRESULTS: Among 14,148 patients, pain intensity at first contact was comparable between girls and boys. Nevertheless, girls were less likely to receive any analgesia (56.6% vs. 60.1%; p < 0.001) and opioid analgesia (36.6% vs. 41.7%; p < 0.001). After adjustment, the difference persisted for opioid analgesia (adjusted odds ratio [aOR] for boys 1.17; 95% CI 1.08-1.28) but not for any analgesia (aOR 1.06; 95% CI 0.96-1.16). Differences were most pronounced in adolescents aged 12-17 years. No significant interaction between patient sex and physician sex was observed. Pain scores at handover were similar in both groups.\nCONCLUSIONS: Female pediatric patients were less likely to receive analgesia, particularly opioids, despite reporting similar pain intensity. For opioids, this difference was not explained by age, illness severity, or diagnosis. The absence of an association with physician sex suggests that broader structural or implicit biases may contribute to these disparities. These findings highlight the need to further improve equity in prehospital pediatric pain management.\nTRIAL REGISTRATION: Retrospectively registered with the German Clinical Trials Register (DRKS00037729) on 19 August 2025.",
+  "authors": [
+   "Ganter J",
+   "Hübsch L",
+   "Schmidt A",
+   "Busch HJ",
+   "Reifferscheid F",
+   "Rudolph M",
+   "Heinrich S"
+  ],
+  "journal": "Scand J Trauma Resusc Emerg Med",
+  "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "pubdate": "2026 Dec 19",
+  "doi": "10.1186/s13049-026-01724-z",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "all"
+ },
+ {
+  "pmid": "43238910",
+  "title": "Interventions During Chest Compression Pauses and Interruption Duration in Cardiac Arrest: A Video Review Study.",
+  "abstract": "STUDY OBJECTIVE: We assessed associations between the duration of pauses during cardiopulmonary resuscitation and the number and type of interventions performed during those pauses.\nMETHODS: We conducted a retrospective cohort study using a prospectively collected video review registry of adult, nontraumatic cardiac arrest patients at a single emergency department from January 2018 to December 2024. Patients with return of spontaneous circulation before the video were excluded. Reviewers collected the duration and interventions performed during compression interruptions ≥3 seconds. Linear mixed-effects models were used to determine least squares mean interruption duration.\nRESULTS: We analyzed 2,372 interruptions among 330 patients (median age 78 years; 46.1% female). Compared with pulse/rhythm check interruptions (mean 10.2 seconds [95% confidence interval {CI} 9.5 to 11]), each additional intervention was associated with progressively longer interruptions: +1 intervention (mean 14.7 seconds, ratio of means 1.44 [95%CI 1.36 to 1.52]); +2 interventions (mean 17.2 seconds ratio of means, 1.68 [95%CI 1.53 to 1.84]); +3 interventions (mean 20.7 seconds, ratio of means 2.03 [95% CI 1.60 to 2.57]). Among additional interventions, mechanical chest compression device placement/adjustment was associated with the greatest duration (mean 17.7 seconds, ratio of means 1.76 [95% CI 1.61 to 1.91]) and was significantly longer than all other interventions on pairwise comparison. Ultrasound was the most common additional intervention, occurring in 32.5% of all interruptions (mean 14.2 seconds, ratio of means 1.41 [95% CI 1.32 to 1.45). Defibrillation, intubation, and other interventions also increased duration.\nCONCLUSION: Each additional nonpulse/rhythm check intervention during a compression interruption was associated with longer duration, with mechanical chest compression device being the longest and ultrasound the most common. Limiting additional interventions per pause may reduce interruption duration; however, the effect on patient outcomes requires prospective evaluation.",
+  "authors": [
+   "Jafari D",
+   "Sneddon A",
+   "Huang X",
+   "Haddad G",
+   "Larson J",
+   "Li T",
+   "McCann-Pineo M",
+   "Mital P",
+   "Cohen A",
+   "Becker L",
+   "Rolston DM"
+  ],
+  "journal": "Ann Emerg Med",
+  "journal_full": "Annals of emergency medicine",
+  "pubdate": "2026 Dec 23",
+  "doi": "10.1016/j.annemergmed.2026.09.027",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43235442",
+  "title": "Resuscitative thoracotomy for combat traumatic cardiac arrest: a retrospective cohort study from the Role 2 and Role 3 deployed hospitals in Russia‑Ukraine war.",
+  "abstract": "BACKGROUND: Resuscitative thoracotomy (RT) is an extreme, open‑chest intervention for patients with acute traumatic cardiac arrest (TCA). While infrequently applied due to its invasiveness and historically poor overall survival, RT may be life‑saving in selected combat casualties. This study evaluated the utility, indications, and outcomes of emergent RT in deployed Ukrainian Role 2/3 field hospitals during the Russia-Ukraine war.\nPATIENTS AND METHODS: Retrospective analysis was performed for 406 male combat patients with TCA treated at Role 2/3 military field hospitals in Eastern Ukraine. Fifty‑nine (14.5%) underwent RT per ATLS guidelines, and 347 (85.5%) received closed‑chest CPR. Injury patterns, transport times, survival outcomes, and short‑term follow‑up were assessed. Fisher's exact test was used to determine significance (p < 0.05).\nRESULTS: Injuries included penetrating cardiac wounds (55.9%), chest/lung injuries (15.3%), abdominal organ damage (20.3%), and extremity vascular/bone injuries (8.5%). All patients presented with signs of life. In the CPR group, 96/347 (27.7%, [95% CI 0.2322, 0.3260]) survived, which was lower than the RT group 21/59 (36% [95% CI 0.5162, 0.7543]), but without statistical significance. However, 3‑day survival favored RT 10/21 (48%, [95% CI 0.2834, 0.6763]), as compared to the CPR group 8/96 (8.3%, [95% CI 0.0407, 0.1580]), p < 0.0001. RT effectiveness correlated strongly with time to care: survival was 85.3% for admission within 10 min, 11.6% within 30 min, and 3.1% within 60 min. Most deaths resulted from progressive shock.\nCONCLUSIONS: In high‑intensity combat settings, resuscitative thoracotomy should be considered in selected cases as a potentially life‑saving intervention, particularly for penetrating cardiac injuries and patients with objective signs of life when transport to definitive care is extremely rapid. Optimal application requires trained teams, rapid evacuation pathways, and integration of military-civil trauma systems.\nCLINICAL TRIAL NUMBER: Not applicable.",
+  "authors": [
+   "Lurin I",
+   "Khoroshun E",
+   "Panasenko S",
+   "Nehoduiko V",
+   "Shypilov S",
+   "Bunin Y",
+   "Dinets A"
+  ],
+  "journal": "Crit Care",
+  "journal_full": "Critical care (London, England)",
+  "pubdate": "2026 Oct 06",
+  "doi": "10.1186/s13054-026-06375-1",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43218512",
+  "title": "Portable 0.23-T MRI for acute brain injury after extracorporeal cardiopulmonary resuscitation: a prospective cohort study.",
+  "abstract": "BACKGROUND: Acute brain injury (ABI) after extracorporeal cardiopulmonary resuscitation (ECPR) is difficult to characterise early because conventional MRI is rarely feasible during extracorporeal membrane oxygenation. We assessed the feasibility and safety of protocolised portable 0.23-T MRI within 72 h after return of spontaneous circulation (ROSC) and described ABI phenotypes and 90-day neurological outcomes.\nMETHODS: In this prospective cohort study, adults with out-of-hospital cardiac arrest who remained comatose underwent portable 0.23-T MRI within 72 h after ROSC. The primary outcome was MRI completion without serious adverse events. Secondary outcomes were image quality, MRI-defined ABI phenotypes adjudicated by blinded neuroradiologists, and 90-day Cerebral Performance Category (CPC).\nRESULTS: Of 58 screened patients, 36 were included. MRI was completed in all patients (36/36, 100%; exact 95% CI 90.3-100.0) at a median of 1.8 days after ROSC. One transient decrease in extracorporeal membrane oxygenation flow occurred because of cannula compression by the scanner cover (1/36, 2.8%; 95% CI 0.1-14.5); no serious adverse events occurred. MRI identified ABI in 28 patients (77.8%; 95% CI 60.8-89.9): hypoxic-ischaemic brain injury in 20 (55.6%), ischaemic stroke in 7 (19.4%), and intracranial haemorrhage in 1 (2.8%). Favourable neurological outcome (CPC 1-2) occurred in 7 patients. Overall, 25 of 36 patients (69.4%) died, with multiple organ failure being the leading cause in the non-ABI group (2/3, 66.7%) and brain death in the ABI group (11/22, 50.0%). Specific lesion imaging characteristics were associated with unfavorable neurological outcomes.\nCONCLUSIONS: Protocolised portable 0.23-T MRI was feasible in comatose ECPR patients. Early MRI revealed a high ABI burden, predominantly hypoxic-ischaemic injury. Identifying specific imaging features of these heterogeneous lesions may provide exploratory information for prognostic assessment.",
+  "authors": [
+   "Shao R",
+   "Wang X",
+   "Zhao X",
+   "Hang C",
+   "An L",
+   "Zhang L",
+   "Cheng W",
+   "Jiang Z",
+   "Yan G",
+   "Yu J",
+   "Shan Z",
+   "Zhong Z",
+   "Lu A",
+   "Zhang G",
+   "Ren L",
+   "Yang Y",
+   "Yu C",
+   "Li H",
+   "Yang Q",
+   "Tang Z"
+  ],
+  "journal": "Crit Care",
+  "journal_full": "Critical care (London, England)",
+  "pubdate": "2026 Sep 30",
+  "doi": "10.1186/s13054-026-06367-1",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "filtered"
+ },
+ {
+  "pmid": "43241969",
+  "title": "Heat-related illness and associated risk factors among migrant agricultural workers in Southern Europe.",
+  "abstract": "OBJECTIVES: Occupational heat exposure places migrant agricultural workers (MAW) at risk of heat-related illnesses (HRI). Therefore, this study aimed to assess HRI among MAW and its association with demographics, working conditions and behavioural characteristics in Italy and Spain.\nMETHODS: This participatory, cross-sectional study used a purposive sampling strategy to recruit MAW across four major agricultural settings in Spain and Italy between 2024 and 2025. The questionnaire was codesigned together with local stakeholders and administered face-to-face. The prevalence of HRI, defined as self-reported presence of at least three symptoms, was estimated. Logistic regression analysis was conducted to assess the association between HRI and sociodemographic, employment and behaviour-related factors.\nRESULTS: Among 710 participants, 285 (40.1%) reported HRI. The most frequent symptoms were headache (n=463; 65.2%), extreme thirst (n=313; 44.1%) and muscle cramps (n=255; 35.9%). In the combined multivariable analysis, female sex (aOR 2.12, 95% CI 1.11 to 4.04), heat-relevant chronic disease and/or chronic medication use (3.40, 1.80 to 6.42), intense physical effort (1.93, 1.22 to 3.07), hours of occupational heat exposure (1.21, 1.07 to 1.37), headwear use when hot (1.68, 1.04 to 2.72) and energy drink consumption (1.89, 1.17 to 3.05) were associated with higher HRI odds. Recruitment in the host country (0.51, 0.27 to 0.98), consistent workplace drinking water provision (0.59, 0.39 to 0.89) and supervisor-provided heat instructions (0.61, 0.42 to 0.90) were associated with lower odds. Compared with Almeria, HRI odds were lower in Huelva (0.34, 0.17 to 0.67) and Lleida (0.26, 0.10 to 0.65), but not significantly different in Foggia (0.56, 0.23 to 1.36).\nCONCLUSIONS: HRI was frequently found among MAW, particularly in Southern Spain and in women. With increasing temperatures, HRI becomes more frequent among farmworkers and MAW will be among those most affected. Occupational heat-related prevention guidance needs to take into account MAW and their specific vulnerabilities and needs.",
+  "authors": [
+   "van Selm L",
+   "Williams S",
+   "Guido G",
+   "De Sario M",
+   "Martí-Soler H",
+   "Rodríguez-Guerrero LA",
+   "González-Rodríguez JA",
+   "Diabate K",
+   "Izuzquiza-Regalado D",
+   "Notario-Gallego S",
+   "Diop S",
+   "Briones-Vozmediano E",
+   "Di Gennaro F",
+   "de'Donato F",
+   "Requena-Méndez A"
+  ],
+  "journal": "Occup Environ Med",
+  "journal_full": "Occupational and environmental medicine",
+  "pubdate": "2026 Dec 25",
+  "doi": "10.1136/oemed-2026-111075",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43240466",
+  "title": "Novel prognostic utility of 24-hour lactate burden for predicting mortality after out-of-hospital cardiac arrest.",
+  "abstract": "BACKGROUND: Out-of-hospital cardiac arrest (OHCA) is the leading cause of cardiovascular mortality with ∼10% survival rates. The 24-h lactate area under the curve (lactate AUC0-24) integrates both magnitude and duration of hyperlactataemia and may be a more robust prognostic marker than traditional markers.\nMETHODS: A retrospective multicentre cohort study was performed using data for consecutive adults admitted to two large health services after resuscitated OHCA with an initially shockable rhythm between 2014 and 2024. Lactate AUC0-24 was calculated using trapezoidal integration. Associations with in-hospital mortality were evaluated using multivariable logistic and multinomial regression.\nRESULTS: Among 390 patients, the median age was 60.1 years, and 310 (79.5%) were male. In-hospital mortality occurred in 141 (36.2%), comprising 46 circulatory deaths (32.6%) and 95 neurological deaths (67.4%). The median number of lactate measurements was nine (interquartile range: 6-11.2). Nonsurvivors had higher initial lactate (6.4 [3.9-9.2] vs 3.4 [2.0-5.9] mmol/L) and greater lactate AUC0-24 (82 [54-155] vs 45 [32-73] mmol·h/L) (all p < 0.05) than survivors. Per 1-standard deviation increase, lactate AUC0-24 was associated with mortality in the primary adjusted analysis (adjusted odds ratio: 1.94, 95% confidence interval [CI]: 1.07-3.58, p = 0.030), whereas admission lactate was not. Discrimination was numerically higher for lactate AUC0-24 than for admission lactate (ROC AUC: 0.759 vs 0.714; p = 0.061). Adding lactate AUC0-24 to admission lactate improved model fit (Δdeviance = 19.43, p < 0.001). A higher lactate AUC0-24 was strongly associated with circulatory but not neurological death (relative risk ratio: 4.06 vs 1.11 per 1-standard deviation increase). After excluding eight patients who died within 24 h, the association with all-cause mortality was attenuated (aOR: 1.40, 95% CI: 0.75-2.61; p = 0.290), but the association with circulatory death persisted (relative risk ratio: 2.46, 95% CI: 1.43-4.25; p = 0.001).\nCONCLUSION: Lactate AUC0-24 provided incremental prognostic information beyond admission lactate, predominantly for circulatory death. Serial lactate measurements, particularly AUC0-24, may improve early risk stratification after OHCA.",
+  "authors": [
+   "Ma JR",
+   "Li D",
+   "Li S",
+   "Du F",
+   "Pillutla V",
+   "Zheng WC",
+   "Taylor AJ",
+   "Comella A",
+   "Batchelor R",
+   "Haji K",
+   "Cox N",
+   "Kaye D",
+   "Yang Y",
+   "Chan W"
+  ],
+  "journal": "Aust Crit Care",
+  "journal_full": "Australian critical care : official journal of the Confederation of Australian Critical Care Nurses",
+  "pubdate": "2026 Dec 24",
+  "doi": "10.1016/j.aucc.2026.101740",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43241685",
+  "title": "Kynurenine pathway metabolomics in heatstroke: a validated LC-MS/MS method reveals compartment-specific neurochemical disruption in a murine model.",
+  "abstract": "Heatstroke is characterized by profound central nervous system dysfunction and vascular abnormalities. Previous studies have demonstrated the marked vulnerability of the CNS to thermal stress, resulting in neuronal injury and glial activation. However, the metabolic mechanisms linking acute injury to chronic neurological long-term effects remain incompletely understood. The neuropathological changes are closely associated with neuroinflammatory and metabolic disturbances, including dysregulation of the kynurenine pathway, whose metabolites modulate neurotoxicity, neuroprotection, and immune responses. Here, we present a comprehensive characterization of kynurenine pathway metabolomic profile across both plasma and brain tissue in a mouse model of heat stroke. Using a validated and sensitive LC-MS/MS method, we simultaneously measured and quantified 13 analytes (kynurenine, kynurenic acid, quinolinic acid, nicotinic acid, picolinic acid, xanthurenic acid, anthranilic acid, 3-hydroxykynurenine, 3-hydroxyanthranilic acid, indole-3-acetic acid, indole-3-lactic acid, 5-hydroxyindoleacetic acid and neopterin). The findings reveal a biphasic metabolic response, with acute serotonin-related alterations, followed by persistent changes in kynurenine activity and indole metabolism. The acute phase is marked by a transient imbalance favoring potentially neurotoxic kynurenine pathway metabolites, whereas the chronic phase reflects sustained pathway activation. Notably, the plasma-brain dissociation of 5-hydroxyindoleacetic acid emerged as the most prominent cross-compartment finding, suggesting a potential biomarker of altered central serotonin metabolism and a mechanistic link between peripheral and central metabolic changes, with implications for therapeutic targeting during the subacute recovery phase.",
+  "authors": [
+   "Majerova P",
+   "Wasike D",
+   "Piestansky J",
+   "Kovac A"
+  ],
+  "journal": "J Therm Biol",
+  "journal_full": "Journal of thermal biology",
+  "pubdate": "2026 Dec 23",
+  "doi": "10.1016/j.jtherbio.2026.104654",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43228590",
+  "title": "How exertional heat stroke from marathon running led to a critical illness and a life-changing diagnosis.",
+  "abstract": "",
+  "authors": [
+   "Laing M"
+  ],
+  "journal": "Br J Sports Med",
+  "journal_full": "British journal of sports medicine",
+  "pubdate": "2026 Dec 22",
+  "doi": "10.1136/bjsports-2026-112386",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43226037",
+  "title": "Trends in paediatric out-of-hospital cardiac arrest in South Korea, 2009-2023: a nationwide registry-based cross-sectional study.",
+  "abstract": "INTRODUCTION: Although global out-of-hospital cardiac arrest survival has improved, paediatric evidence is limited.\nMETHODS: We conducted a nationwide registry-based study using the Korea Out-of-Hospital Cardiac Arrest Registry (2009-2023). The study population comprised patients younger than 18 years who experienced out-of-hospital cardiac arrest and were transported to a medical facility by emergency medical services. Participants were categorised as infants (<1 year), preschool children(1-5 years), school-aged children (6-12 years), and adolescents (13-17 years). The primary outcome was survival to emergency department discharge. Temporal trends were assessed using linear regression, and associations with survival were evaluated using mixed-effects logistic regression, with results reported as adjusted odds ratios and 95% confidence intervals.\nRESULTS: Among 8,591 individuals (61.4% male), adolescents comprised the largest proportion (33.4%). Pre-pandemic survival showed a non-significant increasing trend (β, 0.28 [95% confidence interval, -0.03 to 0.58]). Overall survival reached its lowest level of 13.04% in 2023, although the temporal trends during the pandemic were not statistically significant. Survival in public locations decreased during the mid-pandemic period (β, -7.99 [95% confidence interval, -14.66 to -1.31]) and rose in the late-pandemic period (16.79 [4.09 to 29.49]), whereas survival in non-public locations fell in the late-pandemic period (-6.99 [-11.73 to -2.24]). Asphyxia was associated with higher survival, whereas falls and transport-related injuries were associated with lower survival among preschool children, school-aged children, and adolescents.\nCONCLUSIONS: Paediatric and adolescent out-of-hospital cardiac arrest survival in South Korea increased during the pre-pandemic period and reached its lowest observed level in 2023, although overall temporal trends during the pandemic were not statistically significant.",
+  "authors": [
+   "Song H",
+   "Jo Y",
+   "Shin H",
+   "Kong J",
+   "Lee Y",
+   "Hong S",
+   "Jeong J",
+   "Hwangbo G",
+   "López-Gil JF",
+   "Rahmati M",
+   "Yang JM",
+   "Park J",
+   "Yon DK"
+  ],
+  "journal": "Cardiol Young",
+  "journal_full": "Cardiology in the young",
+  "pubdate": "2026 Dec 22",
+  "doi": "10.1017/S1047951126125530",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43229892",
+  "title": "Bystander Cardiopulmonary Resuscitation and Neurological Outcomes in Drowning-Induced Out-of-Hospital Cardiac Arrest: A Systematic Review.",
+  "abstract": "BACKGROUND: Drowning-induced out-of-hospital cardiac arrest (OHCA) is primarily hypoxic. The optimal bystander cardiopulmonary resuscitation (BCPR) approach, compression-only CPR versus conventional CPR, remains debated.\nMETHODS: This systematic review followed Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) guidelines. We searched PubMed, Embase, Web of Science, and Cochrane Library through March 2026. Observational studies assessing BCPR's impact on neurological outcomes (Cerebral Performance Category 1-2) in drowning-induced OHCA were included. Risk of bias was assessed using the Newcastle-Ottawa Scale.\nRESULTS: Five observational studies (34,627 patients) were included. Three studies reported that any BCPR was associated with better neurological outcomes than no BCPR. No meta-analysis was performed due to heterogeneity in outcome definitions and effect estimates. Among three comparative studies, two suggested a potential association between conventional CPR and better outcomes in specific subgroups (younger patients and nonmedical drowning in one study; children aged 5-15 years in the other), while one found no statistically significant difference.\nCONCLUSION: Any BCPR may be associated with improved neurological outcomes compared with no resuscitation. The direction of evidence suggests that conventional CPR may be associated with better outcomes than compression-only CPR in specific populations, though findings are not entirely consistent. Further high-quality research is warranted.",
+  "authors": [
+   "Gu H",
+   "Shi X",
+   "Zhang J"
+  ],
+  "journal": "Emerg Med Int",
+  "journal_full": "Emergency medicine international",
+  "pubdate": "2026",
+  "doi": "10.1155/emmi/2622008",
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43228685",
+  "title": "Mechanism-specific prognostic performance of cardiac arrest and critical illness severity scores in out-of-hospital cardiac arrest related to acute coronary syndrome.",
+  "abstract": "BACKGROUND: Out-of-hospital cardiac arrest (OHCA) related to acute coronary syndrome (ACS) remains associated with high mortality rates despite improvement in post-arrest care. Early prognostic assessment is challenging, and the performance of OHCA-specific scores compared with general intensive care unit (ICU) severity scores in this population remains insufficiently explored.\nAIM: To compare the prognostic performance of OHCA-specific scores and ICU severity scores for predicting in-hospital and 90-day mortality in patients resuscitated from OHCA due to ACS.\nMETHODS: We conducted a retrospective observational study using the prospective PROCAT registry, including consecutive adults successfully resuscitated from OHCA due to ACS and treated with emergent coronary angiography and percutaneous coronary intervention between 2011 and 2024. Prognostic performance of OHCA-specific scores (OHCA score and TOMAHAWK) and ICU severity scores (SAPS II and SOFA) was evaluated for predicting in-hospital and 90-day all-cause mortality. Receiver operating characteristic curves were generated and areas under the curve (AUROC) were compared using DeLong's test. Additional analyses assessed score performance according to the mechanism of in-hospital death.\nRESULTS: A total of 310 patients were included; mean age was 60.4±12.0 years and 78.7% were male. In-hospital mortality was 41.0% and 90-day mortality was 42.4%. The OHCA score showed the highest discriminative performance for in-hospital mortality (AUROC 0.84, 95% CI 0.79-0.89), outperforming TOMAHAWK (AUROC 0.79), SAPS II (AUROC 0.73) and SOFA (AUROC 0.57) (all P≤0.05). Similar results were observed for 90-day mortality. Mechanism-specific analyses demonstrated superior performance of OHCA-specific scores for neurological-related death, while SAPS II showed better discrimination for refractory shock-related mortality.\nCONCLUSIONS: In patients resuscitated from OHCA due to ACS, OHCA-specific prognostic scores outperform general ICU severity scores for mortality prediction. Prognostic accuracy varies according to the mechanism of death, supporting a mechanism-oriented and complementary use of prognostic tools after OHCA.",
+  "authors": [
+   "Pham V",
+   "Geri G",
+   "Harfouche Y",
+   "Simon N",
+   "Laga C",
+   "Souquet A",
+   "Cariou A",
+   "Varenne O",
+   "Singh M",
+   "Picard F"
+  ],
+  "journal": "Arch Cardiovasc Dis",
+  "journal_full": "Archives of cardiovascular diseases",
+  "pubdate": "2026 Nov 30",
+  "doi": "10.1016/j.acvd.2026.08.005",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43229137",
+  "title": "Healthcare professionals' experiences of implementing paramedic-staffed prehospital assessment units in acute care: a mixed-methods study.",
+  "abstract": "BACKGROUND: Emergency medical services are increasingly using non-conveyance models to expand capacity and provide patient-centred care. In Denmark, Prehospital Assessment Units were introduced to strengthen acute care pathways, with sustainable implementation dependent upon cross-sector cooperation. The aim of this study was to examine healthcare professionals' experiences with the Prehospital Assessment Unit model across emergency medical service, emergency departments, general practice, and municipal acute care, with a focus on acceptability, appropriateness, and feasibility, and identify positive and negative implementation determinants.\nMETHODS: A convergent parallel mixed-methods design combined quantitative questionnaire data collected using previously published and validated outcome measures with qualitative focus groups across emergency medical services, emergency departments, municipal care, and general practice. Data were collected April-August 2024 in the Region of Southern Denmark. Quantitative results were analysed descriptively, while qualitative data were examined using Reflexive Thematic Analysis. Integration used a joint display to align ratings with positive and negative implementation determinants.\nRESULTS: 231 healthcare professionals responded to the questionnaire (51.7%), with 166 included after prespecified exclusions. Three focus groups (n = 18) captured cross-sector experiences. Quantitative ratings were positive with median scores on a 1-5 scale: Acceptability of Intervention Measure: 5.00 (IQR:4.00-5.00), Intervention Appropriateness Measure: 4.13 (IQR: 4.00-5.00), and Feasibility of Intervention Measure: 4.25 (IQR: 3.75-5.00). The qualitative analysis generated three themes: (1) The contested work of patient selection (2), Integration in acute care, and (3) Building understanding through shared narratives. Qualitative narratives reinforced the quantitative analysis, legitimising Prehospital Assessment Units and highlighting the contribution across sectors and positive implementation determinants. In contrast, variability in feasibility scores and accounts of patient selection, role negotiation, and integration revealed some negative implementation determinants.\nCONCLUSIONS: Healthcare professionals reported predominantly positive experiences of the acceptability, appropriateness, and feasibility of the PAU model. The integrated analysis revealed positive implementation determinants, including the contribution of PAUs across sectors and the role of shared experiences in building understanding of the service. At the same time, challenges related to patient selection and the integration of PAUs within acute care services revealed important negative implementation determinants, reflecting contextual factors and unclear boundaries that may hinder consistent implementation.",
+  "authors": [
+   "Rasmussen HM",
+   "Løkke A",
+   "Biesenbach P",
+   "Lassen A",
+   "Christensen AF",
+   "Hoffmann E",
+   "Mikkelsen S",
+   "Elkjaer M"
+  ],
+  "journal": "BMC Health Serv Res",
+  "journal_full": "BMC health services research",
+  "pubdate": "2026 Oct 01",
+  "doi": "10.1186/s12913-026-15764-9",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43235455",
+  "title": "Effectiveness of the fordyce happiness programme on occupational stress, job burnout, and happiness among emergency medical services personnel in Chalus, Abbasabad and Nowshahr, Iran: a quasi-experimental study.",
+  "abstract": "BACKGROUND: Emergency Medical Services (EMS) personnel experience high occupational stress, yet evidence for culturally adapted interventions in Middle Eastern prehospital settings remains limited. This study evaluated the Fordyce Happiness Program on occupational stress, job burnout, and happiness among Iranian EMS personnel.\nMETHODS: A quasi-experimental pretest-posttest design with 2-month follow-up and non-equivalent control group was conducted from September to December 2025. Seventy EMS personnel completed the study (intervention = 35, control = 35). Participants were allocated using matched allocation based on age and work experience. The intervention group received eight weekly 90-minute Fordyce Program sessions. Outcomes were assessed using validated instruments at three time points. Mixed-design ANOVA with Greenhouse-Geisser correction was used for analysis.\nRESULTS: The intervention group showed significant improvements in occupational stress (F(1.74, 118.32) = 15.34, p < .001, η²p = .21) and happiness (F(1.82, 123.76) = 22.56, p < .001, η²p = .28) with large effect sizes. No significant reduction was observed for job burnout (F(1.81, 123.1) = 1.45, p = .241, η²p = .021), indicating dissociation between stress/happiness and burnout. Within-group analyses revealed significant pre-to-post improvements in both stress and happiness (p < .001), sustained at 2-month follow-up.\nCONCLUSION: The Fordyce Program effectively reduced stress and increased happiness but did not reduce burnout, suggesting burnout is distinct from stress and requires organizational-level interventions. The program should be a complementary well-being strategy, not a standalone burnout intervention. Due to the quasi-experimental design, causal conclusions cannot be drawn; randomized controlled trials are needed.",
+  "authors": [
+   "Masoudi R",
+   "Mousavi SR",
+   "Harsjian A",
+   "Vaziri MH",
+   "Rabiei L"
+  ],
+  "journal": "BMC Psychol",
+  "journal_full": "BMC psychology",
+  "pubdate": "2026 Aug 24",
+  "doi": "10.1186/s40359-026-05374-9",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ },
+ {
+  "pmid": "43219982",
+  "title": "Adult-Pediatric Collaboration in Extracorporeal CPR for Pediatric Out-of-Hospital Cardiac Arrest.",
+  "abstract": "",
+  "authors": [
+   "Maki S",
+   "Hosoya M",
+   "Suzuki H",
+   "Taguchi S",
+   "Niitsu T",
+   "Ueta I"
+  ],
+  "journal": "Pediatr Int",
+  "journal_full": "Pediatrics international : official journal of the Japan Pediatric Society",
+  "pubdate": "2026",
+  "doi": "10.1111/ped.70651",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "tier": "any"
+ }
+]
